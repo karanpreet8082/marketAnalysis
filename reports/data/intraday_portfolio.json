@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-01",
     "total_iterations": 14,
-    "iterations_run": 1,
+    "iterations_run": 2,
     "iteration_log": [
       {
         "iteration": 1,
@@ -12,9 +12,18 @@
         "invested_today_after": 8124.0,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 2
+      },
+      {
+        "iteration": 2,
+        "time": "2026-12-01 01:07:51",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 13497.95,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 4
       }
     ],
-    "invested_today": 8124.0001220703125,
+    "invested_today": 13497.950164794922,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -45,6 +54,36 @@
           "rsi": 83.4,
           "vol_factor": 2.0,
           "score": 5.062
+        }
+      },
+      {
+        "symbol": "ICICIBANK",
+        "qty": 1,
+        "buy_price": 1685.1,
+        "buy_time": "2026-12-01 01:07:51",
+        "iteration": 2,
+        "score_info": {
+          "last": 1685.1,
+          "mom_30m_pct": 3.254,
+          "intraday_pct": 5.755,
+          "rsi": 88.0,
+          "vol_factor": 2.0,
+          "score": 6.107
+        }
+      },
+      {
+        "symbol": "NTPC",
+        "qty": 11,
+        "buy_price": 335.35,
+        "buy_time": "2026-12-01 01:07:51",
+        "iteration": 2,
+        "score_info": {
+          "last": 335.35,
+          "mom_30m_pct": 3.232,
+          "intraday_pct": 4.879,
+          "rsi": 89.2,
+          "vol_factor": 2.0,
+          "score": 5.812
         }
       }
     ],
@@ -81,6 +120,40 @@
           "rsi": 83.4,
           "vol_factor": 2.0,
           "score": 5.062
+        }
+      },
+      {
+        "time": "2026-12-01 01:07:51",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "ICICIBANK",
+        "qty": 1,
+        "price": 1685.1,
+        "cost": 1685.1,
+        "score": {
+          "last": 1685.1,
+          "mom_30m_pct": 3.254,
+          "intraday_pct": 5.755,
+          "rsi": 88.0,
+          "vol_factor": 2.0,
+          "score": 6.107
+        }
+      },
+      {
+        "time": "2026-12-01 01:07:51",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "NTPC",
+        "qty": 11,
+        "price": 335.35,
+        "cost": 3688.85,
+        "score": {
+          "last": 335.35,
+          "mom_30m_pct": 3.232,
+          "intraday_pct": 4.879,
+          "rsi": 89.2,
+          "vol_factor": 2.0,
+          "score": 5.812
         }
       }
     ],
