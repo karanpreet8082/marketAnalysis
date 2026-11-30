@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-01",
     "total_iterations": 14,
-    "iterations_run": 4,
+    "iterations_run": 3,
     "iteration_log": [
       {
         "iteration": 1,
@@ -30,18 +30,9 @@
         "invested_today_after": 19207.25,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 6
-      },
-      {
-        "iteration": 4,
-        "time": "2026-12-01 02:00:40",
-        "n_bought": 3,
-        "n_sold": 0,
-        "invested_today_after": 27062.85,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 9
       }
     ],
-    "invested_today": 27062.850311279297,
+    "invested_today": 19207.250213623047,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -132,51 +123,6 @@
           "rsi": 89.2,
           "vol_factor": 2.0,
           "score": 5.812
-        }
-      },
-      {
-        "symbol": "ICICIBANK",
-        "qty": 1,
-        "buy_price": 1685.1,
-        "buy_time": "2026-12-01 02:00:40",
-        "iteration": 4,
-        "score_info": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "symbol": "NTPC",
-        "qty": 12,
-        "buy_price": 335.35,
-        "buy_time": "2026-12-01 02:00:40",
-        "iteration": 4,
-        "score_info": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
-        "symbol": "BHARTIARTL",
-        "qty": 1,
-        "buy_price": 2146.3,
-        "buy_time": "2026-12-01 02:00:40",
-        "iteration": 4,
-        "score_info": {
-          "last": 2146.3,
-          "mom_30m_pct": 2.95,
-          "intraday_pct": 3.791,
-          "rsi": 83.4,
-          "vol_factor": 2.0,
-          "score": 5.062
         }
       }
     ],
@@ -281,57 +227,6 @@
           "rsi": 89.2,
           "vol_factor": 2.0,
           "score": 5.812
-        }
-      },
-      {
-        "time": "2026-12-01 02:00:40",
-        "iteration": 4,
-        "action": "BUY",
-        "symbol": "ICICIBANK",
-        "qty": 1,
-        "price": 1685.1,
-        "cost": 1685.1,
-        "score": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "time": "2026-12-01 02:00:40",
-        "iteration": 4,
-        "action": "BUY",
-        "symbol": "NTPC",
-        "qty": 12,
-        "price": 335.35,
-        "cost": 4024.2,
-        "score": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
-        "time": "2026-12-01 02:00:40",
-        "iteration": 4,
-        "action": "BUY",
-        "symbol": "BHARTIARTL",
-        "qty": 1,
-        "price": 2146.3,
-        "cost": 2146.3,
-        "score": {
-          "last": 2146.3,
-          "mom_30m_pct": 2.95,
-          "intraday_pct": 3.791,
-          "rsi": 83.4,
-          "vol_factor": 2.0,
-          "score": 5.062
         }
       }
     ],
