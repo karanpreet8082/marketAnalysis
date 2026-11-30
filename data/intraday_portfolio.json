@@ -1,72 +1,27 @@
 {
   "current_day": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "total_iterations": 14,
-    "iterations_run": 6,
+    "iterations_run": 1,
     "iteration_log": [
       {
         "iteration": 1,
-        "time": "2026-11-30 20:01:18",
-        "n_bought": 3,
-        "n_sold": 0,
-        "invested_today_after": 7520.25,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 3
-      },
-      {
-        "iteration": 2,
-        "time": "2026-11-30 20:31:15",
+        "time": "2026-12-01 00:28:39",
         "n_bought": 2,
         "n_sold": 0,
-        "invested_today_after": 12894.2,
+        "invested_today_after": 8124.0,
         "realized_pnl_today_after": 0.0,
-        "open_positions_after": 5
-      },
-      {
-        "iteration": 3,
-        "time": "2026-11-30 21:21:14",
-        "n_bought": 2,
-        "n_sold": 0,
-        "invested_today_after": 18603.5,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 7
-      },
-      {
-        "iteration": 4,
-        "time": "2026-11-30 21:43:51",
-        "n_bought": 2,
-        "n_sold": 0,
-        "invested_today_after": 24648.15,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 9
-      },
-      {
-        "iteration": 5,
-        "time": "2026-11-30 22:17:59",
-        "n_bought": 2,
-        "n_sold": 0,
-        "invested_today_after": 31028.15,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 11
-      },
-      {
-        "iteration": 6,
-        "time": "2026-11-30 22:52:47",
-        "n_bought": 2,
-        "n_sold": 0,
-        "invested_today_after": 37751.85,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 13
+        "open_positions_after": 2
       }
     ],
-    "invested_today": 37751.8503112793,
+    "invested_today": 8124.0001220703125,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
         "symbol": "ICICIBANK",
         "qty": 1,
         "buy_price": 1685.1,
-        "buy_time": "2026-11-30 20:01:18",
+        "buy_time": "2026-12-01 00:28:39",
         "iteration": 1,
         "score_info": {
           "last": 1685.1,
@@ -78,25 +33,10 @@
         }
       },
       {
-        "symbol": "NTPC",
-        "qty": 11,
-        "buy_price": 335.35,
-        "buy_time": "2026-11-30 20:01:18",
-        "iteration": 1,
-        "score_info": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
         "symbol": "BHARTIARTL",
-        "qty": 1,
+        "qty": 3,
         "buy_price": 2146.3,
-        "buy_time": "2026-11-30 20:01:18",
+        "buy_time": "2026-12-01 00:28:39",
         "iteration": 1,
         "score_info": {
           "last": 2146.3,
@@ -105,162 +45,12 @@
           "rsi": 83.4,
           "vol_factor": 2.0,
           "score": 5.062
-        }
-      },
-      {
-        "symbol": "ICICIBANK",
-        "qty": 1,
-        "buy_price": 1685.1,
-        "buy_time": "2026-11-30 20:31:15",
-        "iteration": 2,
-        "score_info": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "symbol": "NTPC",
-        "qty": 11,
-        "buy_price": 335.35,
-        "buy_time": "2026-11-30 20:31:15",
-        "iteration": 2,
-        "score_info": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
-        "symbol": "ICICIBANK",
-        "qty": 1,
-        "buy_price": 1685.1,
-        "buy_time": "2026-11-30 21:21:14",
-        "iteration": 3,
-        "score_info": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "symbol": "NTPC",
-        "qty": 12,
-        "buy_price": 335.35,
-        "buy_time": "2026-11-30 21:21:14",
-        "iteration": 3,
-        "score_info": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
-        "symbol": "ICICIBANK",
-        "qty": 1,
-        "buy_price": 1685.1,
-        "buy_time": "2026-11-30 21:43:51",
-        "iteration": 4,
-        "score_info": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "symbol": "NTPC",
-        "qty": 13,
-        "buy_price": 335.35,
-        "buy_time": "2026-11-30 21:43:51",
-        "iteration": 4,
-        "score_info": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
-        "symbol": "ICICIBANK",
-        "qty": 1,
-        "buy_price": 1685.1,
-        "buy_time": "2026-11-30 22:17:59",
-        "iteration": 5,
-        "score_info": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "symbol": "NTPC",
-        "qty": 14,
-        "buy_price": 335.35,
-        "buy_time": "2026-11-30 22:17:59",
-        "iteration": 5,
-        "score_info": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
-        "symbol": "ICICIBANK",
-        "qty": 2,
-        "buy_price": 1685.1,
-        "buy_time": "2026-11-30 22:52:47",
-        "iteration": 6,
-        "score_info": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "symbol": "NTPC",
-        "qty": 10,
-        "buy_price": 335.35,
-        "buy_time": "2026-11-30 22:52:47",
-        "iteration": 6,
-        "score_info": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
         }
       }
     ],
     "trades": [
       {
-        "time": "2026-11-30 20:01:18",
+        "time": "2026-12-01 00:28:39",
         "iteration": 1,
         "action": "BUY",
         "symbol": "ICICIBANK",
@@ -277,30 +67,13 @@
         }
       },
       {
-        "time": "2026-11-30 20:01:18",
-        "iteration": 1,
-        "action": "BUY",
-        "symbol": "NTPC",
-        "qty": 11,
-        "price": 335.35,
-        "cost": 3688.85,
-        "score": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
-        "time": "2026-11-30 20:01:18",
+        "time": "2026-12-01 00:28:39",
         "iteration": 1,
         "action": "BUY",
         "symbol": "BHARTIARTL",
-        "qty": 1,
+        "qty": 3,
         "price": 2146.3,
-        "cost": 2146.3,
+        "cost": 6438.9,
         "score": {
           "last": 2146.3,
           "mom_30m_pct": 2.95,
@@ -308,176 +81,6 @@
           "rsi": 83.4,
           "vol_factor": 2.0,
           "score": 5.062
-        }
-      },
-      {
-        "time": "2026-11-30 20:31:15",
-        "iteration": 2,
-        "action": "BUY",
-        "symbol": "ICICIBANK",
-        "qty": 1,
-        "price": 1685.1,
-        "cost": 1685.1,
-        "score": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "time": "2026-11-30 20:31:15",
-        "iteration": 2,
-        "action": "BUY",
-        "symbol": "NTPC",
-        "qty": 11,
-        "price": 335.35,
-        "cost": 3688.85,
-        "score": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
-        "time": "2026-11-30 21:21:14",
-        "iteration": 3,
-        "action": "BUY",
-        "symbol": "ICICIBANK",
-        "qty": 1,
-        "price": 1685.1,
-        "cost": 1685.1,
-        "score": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "time": "2026-11-30 21:21:14",
-        "iteration": 3,
-        "action": "BUY",
-        "symbol": "NTPC",
-        "qty": 12,
-        "price": 335.35,
-        "cost": 4024.2,
-        "score": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
-        "time": "2026-11-30 21:43:51",
-        "iteration": 4,
-        "action": "BUY",
-        "symbol": "ICICIBANK",
-        "qty": 1,
-        "price": 1685.1,
-        "cost": 1685.1,
-        "score": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "time": "2026-11-30 21:43:51",
-        "iteration": 4,
-        "action": "BUY",
-        "symbol": "NTPC",
-        "qty": 13,
-        "price": 335.35,
-        "cost": 4359.55,
-        "score": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
-        "time": "2026-11-30 22:17:59",
-        "iteration": 5,
-        "action": "BUY",
-        "symbol": "ICICIBANK",
-        "qty": 1,
-        "price": 1685.1,
-        "cost": 1685.1,
-        "score": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "time": "2026-11-30 22:17:59",
-        "iteration": 5,
-        "action": "BUY",
-        "symbol": "NTPC",
-        "qty": 14,
-        "price": 335.35,
-        "cost": 4694.9,
-        "score": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
-        }
-      },
-      {
-        "time": "2026-11-30 22:52:47",
-        "iteration": 6,
-        "action": "BUY",
-        "symbol": "ICICIBANK",
-        "qty": 2,
-        "price": 1685.1,
-        "cost": 3370.2,
-        "score": {
-          "last": 1685.1,
-          "mom_30m_pct": 3.254,
-          "intraday_pct": 5.755,
-          "rsi": 88.0,
-          "vol_factor": 2.0,
-          "score": 6.107
-        }
-      },
-      {
-        "time": "2026-11-30 22:52:47",
-        "iteration": 6,
-        "action": "BUY",
-        "symbol": "NTPC",
-        "qty": 10,
-        "price": 335.35,
-        "cost": 3353.5,
-        "score": {
-          "last": 335.35,
-          "mom_30m_pct": 3.232,
-          "intraday_pct": 4.879,
-          "rsi": 89.2,
-          "vol_factor": 2.0,
-          "score": 5.812
         }
       }
     ],
@@ -109658,20 +109261,406 @@
       "n_sells": 6,
       "feedback": "Day P&L \u20b90 on \u20b915897 deployed (0.00%). Profitable day \u2014 keep current parameters.",
       "profitable": false
+    },
+    {
+      "date": "2026-11-30",
+      "iterations_run": 6,
+      "invested": 37751.85,
+      "realized_pnl": 0.0,
+      "pnl_pct": 0.0,
+      "trades": [
+        {
+          "time": "2026-11-30 20:01:18",
+          "iteration": 1,
+          "action": "BUY",
+          "symbol": "ICICIBANK",
+          "qty": 1,
+          "price": 1685.1,
+          "cost": 1685.1,
+          "score": {
+            "last": 1685.1,
+            "mom_30m_pct": 3.254,
+            "intraday_pct": 5.755,
+            "rsi": 88.0,
+            "vol_factor": 2.0,
+            "score": 6.107
+          }
+        },
+        {
+          "time": "2026-11-30 20:01:18",
+          "iteration": 1,
+          "action": "BUY",
+          "symbol": "NTPC",
+          "qty": 11,
+          "price": 335.35,
+          "cost": 3688.85,
+          "score": {
+            "last": 335.35,
+            "mom_30m_pct": 3.232,
+            "intraday_pct": 4.879,
+            "rsi": 89.2,
+            "vol_factor": 2.0,
+            "score": 5.812
+          }
+        },
+        {
+          "time": "2026-11-30 20:01:18",
+          "iteration": 1,
+          "action": "BUY",
+          "symbol": "BHARTIARTL",
+          "qty": 1,
+          "price": 2146.3,
+          "cost": 2146.3,
+          "score": {
+            "last": 2146.3,
+            "mom_30m_pct": 2.95,
+            "intraday_pct": 3.791,
+            "rsi": 83.4,
+            "vol_factor": 2.0,
+            "score": 5.062
+          }
+        },
+        {
+          "time": "2026-11-30 20:31:15",
+          "iteration": 2,
+          "action": "BUY",
+          "symbol": "ICICIBANK",
+          "qty": 1,
+          "price": 1685.1,
+          "cost": 1685.1,
+          "score": {
+            "last": 1685.1,
+            "mom_30m_pct": 3.254,
+            "intraday_pct": 5.755,
+            "rsi": 88.0,
+            "vol_factor": 2.0,
+            "score": 6.107
+          }
+        },
+        {
+          "time": "2026-11-30 20:31:15",
+          "iteration": 2,
+          "action": "BUY",
+          "symbol": "NTPC",
+          "qty": 11,
+          "price": 335.35,
+          "cost": 3688.85,
+          "score": {
+            "last": 335.35,
+            "mom_30m_pct": 3.232,
+            "intraday_pct": 4.879,
+            "rsi": 89.2,
+            "vol_factor": 2.0,
+            "score": 5.812
+          }
+        },
+        {
+          "time": "2026-11-30 21:21:14",
+          "iteration": 3,
+          "action": "BUY",
+          "symbol": "ICICIBANK",
+          "qty": 1,
+          "price": 1685.1,
+          "cost": 1685.1,
+          "score": {
+            "last": 1685.1,
+            "mom_30m_pct": 3.254,
+            "intraday_pct": 5.755,
+            "rsi": 88.0,
+            "vol_factor": 2.0,
+            "score": 6.107
+          }
+        },
+        {
+          "time": "2026-11-30 21:21:14",
+          "iteration": 3,
+          "action": "BUY",
+          "symbol": "NTPC",
+          "qty": 12,
+          "price": 335.35,
+          "cost": 4024.2,
+          "score": {
+            "last": 335.35,
+            "mom_30m_pct": 3.232,
+            "intraday_pct": 4.879,
+            "rsi": 89.2,
+            "vol_factor": 2.0,
+            "score": 5.812
+          }
+        },
+        {
+          "time": "2026-11-30 21:43:51",
+          "iteration": 4,
+          "action": "BUY",
+          "symbol": "ICICIBANK",
+          "qty": 1,
+          "price": 1685.1,
+          "cost": 1685.1,
+          "score": {
+            "last": 1685.1,
+            "mom_30m_pct": 3.254,
+            "intraday_pct": 5.755,
+            "rsi": 88.0,
+            "vol_factor": 2.0,
+            "score": 6.107
+          }
+        },
+        {
+          "time": "2026-11-30 21:43:51",
+          "iteration": 4,
+          "action": "BUY",
+          "symbol": "NTPC",
+          "qty": 13,
+          "price": 335.35,
+          "cost": 4359.55,
+          "score": {
+            "last": 335.35,
+            "mom_30m_pct": 3.232,
+            "intraday_pct": 4.879,
+            "rsi": 89.2,
+            "vol_factor": 2.0,
+            "score": 5.812
+          }
+        },
+        {
+          "time": "2026-11-30 22:17:59",
+          "iteration": 5,
+          "action": "BUY",
+          "symbol": "ICICIBANK",
+          "qty": 1,
+          "price": 1685.1,
+          "cost": 1685.1,
+          "score": {
+            "last": 1685.1,
+            "mom_30m_pct": 3.254,
+            "intraday_pct": 5.755,
+            "rsi": 88.0,
+            "vol_factor": 2.0,
+            "score": 6.107
+          }
+        },
+        {
+          "time": "2026-11-30 22:17:59",
+          "iteration": 5,
+          "action": "BUY",
+          "symbol": "NTPC",
+          "qty": 14,
+          "price": 335.35,
+          "cost": 4694.9,
+          "score": {
+            "last": 335.35,
+            "mom_30m_pct": 3.232,
+            "intraday_pct": 4.879,
+            "rsi": 89.2,
+            "vol_factor": 2.0,
+            "score": 5.812
+          }
+        },
+        {
+          "time": "2026-11-30 22:52:47",
+          "iteration": 6,
+          "action": "BUY",
+          "symbol": "ICICIBANK",
+          "qty": 2,
+          "price": 1685.1,
+          "cost": 3370.2,
+          "score": {
+            "last": 1685.1,
+            "mom_30m_pct": 3.254,
+            "intraday_pct": 5.755,
+            "rsi": 88.0,
+            "vol_factor": 2.0,
+            "score": 6.107
+          }
+        },
+        {
+          "time": "2026-11-30 22:52:47",
+          "iteration": 6,
+          "action": "BUY",
+          "symbol": "NTPC",
+          "qty": 10,
+          "price": 335.35,
+          "cost": 3353.5,
+          "score": {
+            "last": 335.35,
+            "mom_30m_pct": 3.232,
+            "intraday_pct": 4.879,
+            "rsi": 89.2,
+            "vol_factor": 2.0,
+            "score": 5.812
+          }
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "ICICIBANK",
+          "qty": 1,
+          "price": 1685.1,
+          "buy_price": 1685.1,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "NTPC",
+          "qty": 11,
+          "price": 335.35,
+          "buy_price": 335.35,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "BHARTIARTL",
+          "qty": 1,
+          "price": 2146.3,
+          "buy_price": 2146.3,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "ICICIBANK",
+          "qty": 1,
+          "price": 1685.1,
+          "buy_price": 1685.1,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "NTPC",
+          "qty": 11,
+          "price": 335.35,
+          "buy_price": 335.35,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "ICICIBANK",
+          "qty": 1,
+          "price": 1685.1,
+          "buy_price": 1685.1,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "NTPC",
+          "qty": 12,
+          "price": 335.35,
+          "buy_price": 335.35,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "ICICIBANK",
+          "qty": 1,
+          "price": 1685.1,
+          "buy_price": 1685.1,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "NTPC",
+          "qty": 13,
+          "price": 335.35,
+          "buy_price": 335.35,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "ICICIBANK",
+          "qty": 1,
+          "price": 1685.1,
+          "buy_price": 1685.1,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "NTPC",
+          "qty": 14,
+          "price": 335.35,
+          "buy_price": 335.35,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "ICICIBANK",
+          "qty": 2,
+          "price": 1685.1,
+          "buy_price": 1685.1,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-01 00:28:31",
+          "iteration": 7,
+          "action": "SELL",
+          "symbol": "NTPC",
+          "qty": 10,
+          "price": 335.35,
+          "buy_price": 335.35,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        }
+      ],
+      "n_buys": 13,
+      "n_sells": 13,
+      "feedback": "Day P&L \u20b90 on \u20b937752 deployed (0.00%). Profitable day \u2014 keep current parameters.",
+      "profitable": false
     }
   ],
   "stats": {
-    "total_days": 142,
+    "total_days": 143,
     "winning_days": 67,
     "losing_days": 49,
     "total_realized_pnl": 2134.4,
     "best_day_pnl": 702.7,
     "worst_day_pnl": -764.95,
     "feedback_notes": [
-      {
-        "date": "2026-11-02",
-        "note": "Day P&L \u20b90 on \u20b989111 deployed (0.00%). Profitable day \u2014 keep current parameters."
-      },
       {
         "date": "2026-11-03",
         "note": "Day P&L \u20b929 on \u20b999543 deployed (0.03%). Worst trade: TATASTEEL (P&L \u20b9-15, -0.49%). Consider tighter stop on entries with weaker momentum scores. Profitable day \u2014 keep current parameters."
@@ -109787,6 +109776,10 @@
       {
         "date": "2026-11-28",
         "note": "Day P&L \u20b90 on \u20b915897 deployed (0.00%). Profitable day \u2014 keep current parameters."
+      },
+      {
+        "date": "2026-11-30",
+        "note": "Day P&L \u20b90 on \u20b937752 deployed (0.00%). Profitable day \u2014 keep current parameters."
       }
     ]
   }
