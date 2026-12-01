@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-02",
     "total_iterations": 14,
-    "iterations_run": 1,
+    "iterations_run": 2,
     "iteration_log": [
       {
         "iteration": 1,
@@ -12,9 +12,18 @@
         "invested_today_after": 8178.2,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 3
+      },
+      {
+        "iteration": 2,
+        "time": "2026-12-02 03:51:13",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 15914.55,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 6
       }
     ],
-    "invested_today": 8178.199951171875,
+    "invested_today": 15914.549865722656,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -60,6 +69,51 @@
           "rsi": 71.5,
           "vol_factor": 2.0,
           "score": 1.271
+        }
+      },
+      {
+        "symbol": "ASIANPAINT",
+        "qty": 1,
+        "buy_price": 2586.4,
+        "buy_time": "2026-12-02 03:51:13",
+        "iteration": 2,
+        "score_info": {
+          "last": 2586.4,
+          "mom_30m_pct": 0.19,
+          "intraday_pct": 1.583,
+          "rsi": 62.4,
+          "vol_factor": 2.0,
+          "score": 1.76
+        }
+      },
+      {
+        "symbol": "TATACONSUM",
+        "qty": 2,
+        "buy_price": 1133.4,
+        "buy_time": "2026-12-02 03:51:13",
+        "iteration": 2,
+        "score_info": {
+          "last": 1133.4,
+          "mom_30m_pct": -0.026,
+          "intraday_pct": 1.906,
+          "rsi": 64.8,
+          "vol_factor": 2.0,
+          "score": 1.532
+        }
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "qty": 3,
+        "buy_price": 961.05,
+        "buy_time": "2026-12-02 03:51:13",
+        "iteration": 2,
+        "score_info": {
+          "last": 961.05,
+          "mom_30m_pct": 0.676,
+          "intraday_pct": 1.312,
+          "rsi": 72.6,
+          "vol_factor": 1.1,
+          "score": 1.51
         }
       }
     ],
@@ -113,6 +167,57 @@
           "rsi": 71.5,
           "vol_factor": 2.0,
           "score": 1.271
+        }
+      },
+      {
+        "time": "2026-12-02 03:51:13",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "ASIANPAINT",
+        "qty": 1,
+        "price": 2586.4,
+        "cost": 2586.4,
+        "score": {
+          "last": 2586.4,
+          "mom_30m_pct": 0.19,
+          "intraday_pct": 1.583,
+          "rsi": 62.4,
+          "vol_factor": 2.0,
+          "score": 1.76
+        }
+      },
+      {
+        "time": "2026-12-02 03:51:13",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "TATACONSUM",
+        "qty": 2,
+        "price": 1133.4,
+        "cost": 2266.8,
+        "score": {
+          "last": 1133.4,
+          "mom_30m_pct": -0.026,
+          "intraday_pct": 1.906,
+          "rsi": 64.8,
+          "vol_factor": 2.0,
+          "score": 1.532
+        }
+      },
+      {
+        "time": "2026-12-02 03:51:13",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "INDUSINDBK",
+        "qty": 3,
+        "price": 961.05,
+        "cost": 2883.15,
+        "score": {
+          "last": 961.05,
+          "mom_30m_pct": 0.676,
+          "intraday_pct": 1.312,
+          "rsi": 72.6,
+          "vol_factor": 1.1,
+          "score": 1.51
         }
       }
     ],
