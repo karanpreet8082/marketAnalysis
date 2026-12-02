@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-02",
     "total_iterations": 14,
-    "iterations_run": 10,
+    "iterations_run": 11,
     "iteration_log": [
       {
         "iteration": 1,
@@ -93,10 +93,19 @@
         "invested_today_after": 80843.95,
         "realized_pnl_today_after": -762.15,
         "open_positions_after": 13
+      },
+      {
+        "iteration": 11,
+        "time": "2026-12-02 11:19:59",
+        "n_bought": 2,
+        "n_sold": 1,
+        "invested_today_after": 86891.55,
+        "realized_pnl_today_after": -804.35,
+        "open_positions_after": 14
       }
     ],
-    "invested_today": 80843.94952392578,
-    "realized_pnl_today": -762.1508544921874,
+    "invested_today": 86891.54962158203,
+    "realized_pnl_today": -804.3507568359375,
     "open_positions": [
       {
         "symbol": "TATACONSUM",
@@ -249,21 +258,6 @@
         }
       },
       {
-        "symbol": "HINDALCO",
-        "qty": 4,
-        "buy_price": 924.2,
-        "buy_time": "2026-12-02 09:46:37",
-        "iteration": 9,
-        "score_info": {
-          "last": 924.2,
-          "mom_30m_pct": 0.473,
-          "intraday_pct": 0.708,
-          "rsi": 62.3,
-          "vol_factor": 0.13,
-          "score": 0.055
-        }
-      },
-      {
         "symbol": "ADANIPORTS",
         "qty": 1,
         "buy_price": 1895.5,
@@ -291,6 +285,36 @@
           "rsi": 56.0,
           "vol_factor": 0.33,
           "score": -0.252
+        }
+      },
+      {
+        "symbol": "HAVELLS",
+        "qty": 2,
+        "buy_price": 1122.5,
+        "buy_time": "2026-12-02 11:19:59",
+        "iteration": 11,
+        "score_info": {
+          "last": 1122.5,
+          "mom_30m_pct": 0.205,
+          "intraday_pct": 0.178,
+          "rsi": 51.1,
+          "vol_factor": 2.0,
+          "score": 1.362
+        }
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "qty": 2,
+        "buy_price": 1901.3,
+        "buy_time": "2026-12-02 11:19:59",
+        "iteration": 11,
+        "score_info": {
+          "last": 1901.3,
+          "mom_30m_pct": 0.348,
+          "intraday_pct": 2.176,
+          "rsi": 56.5,
+          "vol_factor": 1.03,
+          "score": 1.202
         }
       }
     ],
@@ -978,6 +1002,52 @@
           "rsi": 56.0,
           "vol_factor": 0.33,
           "score": -0.252
+        }
+      },
+      {
+        "time": "2026-12-02 11:19:59",
+        "iteration": 11,
+        "action": "SELL",
+        "symbol": "HINDALCO",
+        "qty": 4,
+        "price": 913.65,
+        "buy_price": 924.2,
+        "pnl": -42.2,
+        "pnl_pct": -1.14,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-02 11:19:59",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "HAVELLS",
+        "qty": 2,
+        "price": 1122.5,
+        "cost": 2245.0,
+        "score": {
+          "last": 1122.5,
+          "mom_30m_pct": 0.205,
+          "intraday_pct": 0.178,
+          "rsi": 51.1,
+          "vol_factor": 2.0,
+          "score": 1.362
+        }
+      },
+      {
+        "time": "2026-12-02 11:19:59",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "ADANIPORTS",
+        "qty": 2,
+        "price": 1901.3,
+        "cost": 3802.6,
+        "score": {
+          "last": 1901.3,
+          "mom_30m_pct": 0.348,
+          "intraday_pct": 2.176,
+          "rsi": 56.5,
+          "vol_factor": 1.03,
+          "score": 1.202
         }
       }
     ],
