@@ -1,5 +1,41 @@
 [
   {
+    "timestamp": "2026-10-26 19:06 IST",
+    "budget": 50000.0,
+    "allocated": 42057.27,
+    "positions": 6,
+    "summary": {
+      "total_positions": 6,
+      "total_invested": 42057.27,
+      "cash_reserve": 7942.73,
+      "avg_confidence": 0.52,
+      "bucket_allocation": {
+        "conservative": {
+          "amount": 24983.04,
+          "percent": 50.0,
+          "positions": 3
+        },
+        "moderate": {
+          "amount": 9960.3,
+          "percent": 19.9,
+          "positions": 1
+        },
+        "aggressive": {
+          "amount": 7113.93,
+          "percent": 14.2,
+          "positions": 2
+        }
+      },
+      "expected_gain_percent": 5.5,
+      "max_loss_percent": 3.8,
+      "sector_distribution": {
+        "Financial Services": 1,
+        "Unknown": 4,
+        "Energy": 1
+      }
+    }
+  },
+  {
     "timestamp": "2026-10-27 16:27 IST",
     "budget": 50000.0,
     "allocated": 49310.090000000004,
@@ -1786,44 +1822,6 @@
       "sector_distribution": {
         "Unknown": 3,
         "Financial Services": 3,
-        "Consumer Defensive": 1
-      }
-    }
-  },
-  {
-    "timestamp": "2026-12-02 10:28 IST",
-    "budget": 50000.0,
-    "allocated": 49406.920000000006,
-    "positions": 8,
-    "summary": {
-      "total_positions": 8,
-      "total_invested": 49406.92,
-      "cash_reserve": 593.08,
-      "avg_confidence": 0.52,
-      "bucket_allocation": {
-        "conservative": {
-          "amount": 24913.65,
-          "percent": 49.8,
-          "positions": 3
-        },
-        "moderate": {
-          "amount": 17173.07,
-          "percent": 34.3,
-          "positions": 3
-        },
-        "aggressive": {
-          "amount": 7320.200000000001,
-          "percent": 14.6,
-          "positions": 2
-        }
-      },
-      "expected_gain_percent": 5.2,
-      "max_loss_percent": 3.7,
-      "sector_distribution": {
-        "Financial Services": 3,
-        "Unknown": 1,
-        "Industrials": 1,
-        "Basic Materials": 2,
         "Consumer Defensive": 1
       }
     }
