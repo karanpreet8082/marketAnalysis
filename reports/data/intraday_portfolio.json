@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-02",
     "total_iterations": 14,
-    "iterations_run": 12,
+    "iterations_run": 13,
     "iteration_log": [
       {
         "iteration": 1,
@@ -111,26 +111,20 @@
         "invested_today_after": 97859.15,
         "realized_pnl_today_after": -1013.95,
         "open_positions_after": 8
+      },
+      {
+        "iteration": 13,
+        "time": "2026-12-02 12:32:54",
+        "n_bought": 0,
+        "n_sold": 1,
+        "invested_today_after": 97859.15,
+        "realized_pnl_today_after": -975.85,
+        "open_positions_after": 7
       }
     ],
     "invested_today": 97859.14971923828,
-    "realized_pnl_today": -1013.949975585939,
+    "realized_pnl_today": -975.849877929689,
     "open_positions": [
-      {
-        "symbol": "TRENT",
-        "qty": 1,
-        "buy_price": 3325.0,
-        "buy_time": "2026-12-02 03:28:33",
-        "iteration": 1,
-        "score_info": {
-          "last": 3325.0,
-          "mom_30m_pct": 0.084,
-          "intraday_pct": 0.484,
-          "rsi": 71.5,
-          "vol_factor": 2.0,
-          "score": 1.271
-        }
-      },
       {
         "symbol": "ADANIPORTS",
         "qty": 1,
@@ -1098,6 +1092,18 @@
           "vol_factor": 0.68,
           "score": 0.186
         }
+      },
+      {
+        "time": "2026-12-02 12:32:54",
+        "iteration": 13,
+        "action": "SELL",
+        "symbol": "TRENT",
+        "qty": 1,
+        "price": 3363.1,
+        "buy_price": 3325.0,
+        "pnl": 38.1,
+        "pnl_pct": 1.15,
+        "reason": "TAKE_PROFIT"
       }
     ],
     "closed": false
