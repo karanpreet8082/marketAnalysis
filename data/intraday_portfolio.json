@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-03",
     "total_iterations": 14,
-    "iterations_run": 1,
+    "iterations_run": 2,
     "iteration_log": [
       {
         "iteration": 1,
@@ -12,9 +12,18 @@
         "invested_today_after": 6856.4,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 1
+      },
+      {
+        "iteration": 2,
+        "time": "2026-12-03 09:01:49",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 13712.8,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 2
       }
     ],
-    "invested_today": 6856.39990234375,
+    "invested_today": 13712.7998046875,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -31,12 +40,44 @@
           "vol_factor": 2.0,
           "score": 1.868
         }
+      },
+      {
+        "symbol": "M&M",
+        "qty": 2,
+        "buy_price": 3428.2,
+        "buy_time": "2026-12-03 09:01:49",
+        "iteration": 2,
+        "score_info": {
+          "last": 3428.2,
+          "mom_30m_pct": 0.466,
+          "intraday_pct": 0.563,
+          "rsi": 67.9,
+          "vol_factor": 2.0,
+          "score": 1.868
+        }
       }
     ],
     "trades": [
       {
         "time": "2026-12-03 08:40:52",
         "iteration": 1,
+        "action": "BUY",
+        "symbol": "M&M",
+        "qty": 2,
+        "price": 3428.2,
+        "cost": 6856.4,
+        "score": {
+          "last": 3428.2,
+          "mom_30m_pct": 0.466,
+          "intraday_pct": 0.563,
+          "rsi": 67.9,
+          "vol_factor": 2.0,
+          "score": 1.868
+        }
+      },
+      {
+        "time": "2026-12-03 09:01:49",
+        "iteration": 2,
         "action": "BUY",
         "symbol": "M&M",
         "qty": 2,
