@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-03",
     "total_iterations": 14,
-    "iterations_run": 4,
+    "iterations_run": 5,
     "iteration_log": [
       {
         "iteration": 1,
@@ -39,41 +39,20 @@
         "invested_today_after": 30175.75,
         "realized_pnl_today_after": -31.0,
         "open_positions_after": 7
+      },
+      {
+        "iteration": 5,
+        "time": "2026-12-03 10:20:23",
+        "n_bought": 1,
+        "n_sold": 2,
+        "invested_today_after": 38644.75,
+        "realized_pnl_today_after": -193.0,
+        "open_positions_after": 6
       }
     ],
-    "invested_today": 30175.75,
-    "realized_pnl_today": -30.999951171875182,
+    "invested_today": 38644.75,
+    "realized_pnl_today": -193.00014648437445,
     "open_positions": [
-      {
-        "symbol": "M&M",
-        "qty": 2,
-        "buy_price": 3428.2,
-        "buy_time": "2026-12-03 08:40:52",
-        "iteration": 1,
-        "score_info": {
-          "last": 3428.2,
-          "mom_30m_pct": 0.466,
-          "intraday_pct": 0.563,
-          "rsi": 67.9,
-          "vol_factor": 2.0,
-          "score": 1.868
-        }
-      },
-      {
-        "symbol": "M&M",
-        "qty": 2,
-        "buy_price": 3428.2,
-        "buy_time": "2026-12-03 09:01:49",
-        "iteration": 2,
-        "score_info": {
-          "last": 3428.2,
-          "mom_30m_pct": 0.466,
-          "intraday_pct": 0.563,
-          "rsi": 67.9,
-          "vol_factor": 2.0,
-          "score": 1.868
-        }
-      },
       {
         "symbol": "HDFCBANK",
         "qty": 3,
@@ -147,6 +126,21 @@
           "rsi": 56.4,
           "vol_factor": 1.0,
           "score": 0.369
+        }
+      },
+      {
+        "symbol": "AXISBANK",
+        "qty": 6,
+        "buy_price": 1411.5,
+        "buy_time": "2026-12-03 10:20:23",
+        "iteration": 5,
+        "score_info": {
+          "last": 1411.5,
+          "mom_30m_pct": 0.241,
+          "intraday_pct": 0.764,
+          "rsi": 54.8,
+          "vol_factor": 1.0,
+          "score": 0.591
         }
       }
     ],
@@ -297,6 +291,47 @@
           "rsi": 56.4,
           "vol_factor": 1.0,
           "score": 0.369
+        }
+      },
+      {
+        "time": "2026-12-03 10:20:23",
+        "iteration": 5,
+        "action": "SELL",
+        "symbol": "M&M",
+        "qty": 2,
+        "price": 3387.7,
+        "buy_price": 3428.2,
+        "pnl": -81.0,
+        "pnl_pct": -1.18,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-03 10:20:23",
+        "iteration": 5,
+        "action": "SELL",
+        "symbol": "M&M",
+        "qty": 2,
+        "price": 3387.7,
+        "buy_price": 3428.2,
+        "pnl": -81.0,
+        "pnl_pct": -1.18,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-03 10:20:23",
+        "iteration": 5,
+        "action": "BUY",
+        "symbol": "AXISBANK",
+        "qty": 6,
+        "price": 1411.5,
+        "cost": 8469.0,
+        "score": {
+          "last": 1411.5,
+          "mom_30m_pct": 0.241,
+          "intraday_pct": 0.764,
+          "rsi": 54.8,
+          "vol_factor": 1.0,
+          "score": 0.591
         }
       }
     ],
