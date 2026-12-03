@@ -1,5 +1,914 @@
 {
-  "current_day": null,
+  "current_day": {
+    "date": "2026-12-03",
+    "total_iterations": 14,
+    "iterations_run": 13,
+    "iteration_log": [
+      {
+        "iteration": 1,
+        "time": "2026-12-03 08:40:52",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 6856.4,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 1
+      },
+      {
+        "iteration": 2,
+        "time": "2026-12-03 09:01:49",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 13712.8,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 2
+      },
+      {
+        "iteration": 3,
+        "time": "2026-12-03 09:31:53",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 22125.95,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 5
+      },
+      {
+        "iteration": 4,
+        "time": "2026-12-03 09:50:37",
+        "n_bought": 3,
+        "n_sold": 1,
+        "invested_today_after": 30175.75,
+        "realized_pnl_today_after": -31.0,
+        "open_positions_after": 7
+      },
+      {
+        "iteration": 5,
+        "time": "2026-12-03 10:20:23",
+        "n_bought": 1,
+        "n_sold": 2,
+        "invested_today_after": 38644.75,
+        "realized_pnl_today_after": -193.0,
+        "open_positions_after": 6
+      },
+      {
+        "iteration": 6,
+        "time": "2026-12-03 11:02:10",
+        "n_bought": 2,
+        "n_sold": 2,
+        "invested_today_after": 47172.05,
+        "realized_pnl_today_after": -258.7,
+        "open_positions_after": 6
+      },
+      {
+        "iteration": 7,
+        "time": "2026-12-03 12:27:30",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 55075.35,
+        "realized_pnl_today_after": -258.7,
+        "open_positions_after": 8
+      },
+      {
+        "iteration": 8,
+        "time": "2026-12-03 13:31:38",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 63813.25,
+        "realized_pnl_today_after": -258.7,
+        "open_positions_after": 10
+      },
+      {
+        "iteration": 9,
+        "time": "2026-12-03 14:24:29",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 71181.39,
+        "realized_pnl_today_after": -258.7,
+        "open_positions_after": 13
+      },
+      {
+        "iteration": 10,
+        "time": "2026-12-03 14:55:45",
+        "n_bought": 2,
+        "n_sold": 1,
+        "invested_today_after": 79802.49,
+        "realized_pnl_today_after": -219.9,
+        "open_positions_after": 14
+      },
+      {
+        "iteration": 11,
+        "time": "2026-12-03 15:47:45",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 85600.09,
+        "realized_pnl_today_after": -219.9,
+        "open_positions_after": 16
+      },
+      {
+        "iteration": 12,
+        "time": "2026-12-03 16:13:45",
+        "n_bought": 3,
+        "n_sold": 1,
+        "invested_today_after": 98271.29,
+        "realized_pnl_today_after": -176.1,
+        "open_positions_after": 18
+      },
+      {
+        "iteration": 13,
+        "time": "2026-12-03 17:14:47",
+        "n_bought": 0,
+        "n_sold": 0,
+        "invested_today_after": 98271.29,
+        "realized_pnl_today_after": -176.1,
+        "open_positions_after": 18
+      }
+    ],
+    "invested_today": 98271.29006958008,
+    "realized_pnl_today": -176.1005981445307,
+    "open_positions": [
+      {
+        "symbol": "ASIANPAINT",
+        "qty": 1,
+        "buy_price": 2565.6,
+        "buy_time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "score_info": {
+          "last": 2565.6,
+          "mom_30m_pct": 0.004,
+          "intraday_pct": 1.592,
+          "rsi": 46.9,
+          "vol_factor": 1.0,
+          "score": 0.483
+        }
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "buy_price": 866.2,
+        "buy_time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "score_info": {
+          "last": 866.2,
+          "mom_30m_pct": 0.023,
+          "intraday_pct": 1.263,
+          "rsi": 69.4,
+          "vol_factor": 1.0,
+          "score": 0.413
+        }
+      },
+      {
+        "symbol": "AXISBANK",
+        "qty": 6,
+        "buy_price": 1411.5,
+        "buy_time": "2026-12-03 10:20:23",
+        "iteration": 5,
+        "score_info": {
+          "last": 1411.5,
+          "mom_30m_pct": 0.241,
+          "intraday_pct": 0.764,
+          "rsi": 54.8,
+          "vol_factor": 1.0,
+          "score": 0.591
+        }
+      },
+      {
+        "symbol": "AXISBANK",
+        "qty": 3,
+        "buy_price": 1412.1,
+        "buy_time": "2026-12-03 11:02:10",
+        "iteration": 6,
+        "score_info": {
+          "last": 1412.1,
+          "mom_30m_pct": -0.021,
+          "intraday_pct": 0.72,
+          "rsi": 66.1,
+          "vol_factor": 1.37,
+          "score": 0.555
+        }
+      },
+      {
+        "symbol": "ADANIENT",
+        "qty": 2,
+        "buy_price": 2582.3,
+        "buy_time": "2026-12-03 12:27:30",
+        "iteration": 7,
+        "score_info": {
+          "last": 2582.3,
+          "mom_30m_pct": 0.245,
+          "intraday_pct": 0.143,
+          "rsi": 44.8,
+          "vol_factor": 1.07,
+          "score": 0.483
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 912.9,
+        "buy_time": "2026-12-03 12:27:30",
+        "iteration": 7,
+        "score_info": {
+          "last": 912.9,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": -0.153,
+          "rsi": 43.3,
+          "vol_factor": 0.56,
+          "score": 0.037
+        }
+      },
+      {
+        "symbol": "TATACONSUM",
+        "qty": 5,
+        "buy_price": 1129.1,
+        "buy_time": "2026-12-03 13:31:38",
+        "iteration": 8,
+        "score_info": {
+          "last": 1129.1,
+          "mom_30m_pct": 0.445,
+          "intraday_pct": 0.894,
+          "rsi": 65.0,
+          "vol_factor": 0.25,
+          "score": 0.188
+        }
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "qty": 6,
+        "buy_price": 515.4,
+        "buy_time": "2026-12-03 13:31:38",
+        "iteration": 8,
+        "score_info": {
+          "last": 515.4,
+          "mom_30m_pct": 0.126,
+          "intraday_pct": -0.415,
+          "rsi": 53.0,
+          "vol_factor": 0.81,
+          "score": -0.127
+        }
+      },
+      {
+        "symbol": "TATASTEEL",
+        "qty": 18,
+        "buy_price": 160.98,
+        "buy_time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "score_info": {
+          "last": 160.98,
+          "mom_30m_pct": 0.087,
+          "intraday_pct": -0.365,
+          "rsi": 64.0,
+          "vol_factor": 1.56,
+          "score": 0.577
+        }
+      },
+      {
+        "symbol": "ASIANPAINT",
+        "qty": 1,
+        "buy_price": 2575.0,
+        "buy_time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "score_info": {
+          "last": 2575.0,
+          "mom_30m_pct": 0.027,
+          "intraday_pct": 0.331,
+          "rsi": 59.2,
+          "vol_factor": 1.22,
+          "score": 0.361
+        }
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "qty": 1,
+        "buy_price": 1895.5,
+        "buy_time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "score_info": {
+          "last": 1895.5,
+          "mom_30m_pct": 0.053,
+          "intraday_pct": 0.36,
+          "rsi": 51.7,
+          "vol_factor": 1.1,
+          "score": 0.283
+        }
+      },
+      {
+        "symbol": "CIPLA",
+        "qty": 2,
+        "buy_price": 1462.2,
+        "buy_time": "2026-12-03 14:55:45",
+        "iteration": 10,
+        "score_info": {
+          "last": 1462.2,
+          "mom_30m_pct": 1.26,
+          "intraday_pct": 2.109,
+          "rsi": 81.7,
+          "vol_factor": 1.0,
+          "score": 1.023
+        }
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "qty": 3,
+        "buy_price": 1898.9,
+        "buy_time": "2026-12-03 14:55:45",
+        "iteration": 10,
+        "score_info": {
+          "last": 1898.9,
+          "mom_30m_pct": 0.169,
+          "intraday_pct": 0.625,
+          "rsi": 66.2,
+          "vol_factor": 1.0,
+          "score": 0.441
+        }
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "qty": 1,
+        "buy_price": 2047.0,
+        "buy_time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "score_info": {
+          "last": 2047.0,
+          "mom_30m_pct": 0.506,
+          "intraday_pct": -0.049,
+          "rsi": 62.1,
+          "vol_factor": 1.77,
+          "score": 1.515
+        }
+      },
+      {
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "buy_price": 3750.6,
+        "buy_time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "score_info": {
+          "last": 3750.6,
+          "mom_30m_pct": 0.123,
+          "intraday_pct": 0.666,
+          "rsi": 62.1,
+          "vol_factor": 2.0,
+          "score": 1.384
+        }
+      },
+      {
+        "symbol": "DRREDDY",
+        "qty": 3,
+        "buy_price": 1405.0,
+        "buy_time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "score_info": {
+          "last": 1405.0,
+          "mom_30m_pct": 0.501,
+          "intraday_pct": 2.87,
+          "rsi": 64.9,
+          "vol_factor": 2.0,
+          "score": 2.612
+        }
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "qty": 2,
+        "buy_price": 1921.9,
+        "buy_time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "score_info": {
+          "last": 1921.9,
+          "mom_30m_pct": 0.655,
+          "intraday_pct": 0.892,
+          "rsi": 62.8,
+          "vol_factor": 2.0,
+          "score": 2.25
+        }
+      },
+      {
+        "symbol": "TITAN",
+        "qty": 1,
+        "buy_price": 4612.4,
+        "buy_time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "score_info": {
+          "last": 4612.4,
+          "mom_30m_pct": 0.436,
+          "intraday_pct": 0.254,
+          "rsi": 64.6,
+          "vol_factor": 2.0,
+          "score": 1.73
+        }
+      }
+    ],
+    "trades": [
+      {
+        "time": "2026-12-03 08:40:52",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "M&M",
+        "qty": 2,
+        "price": 3428.2,
+        "cost": 6856.4,
+        "score": {
+          "last": 3428.2,
+          "mom_30m_pct": 0.466,
+          "intraday_pct": 0.563,
+          "rsi": 67.9,
+          "vol_factor": 2.0,
+          "score": 1.868
+        }
+      },
+      {
+        "time": "2026-12-03 09:01:49",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "M&M",
+        "qty": 2,
+        "price": 3428.2,
+        "cost": 6856.4,
+        "score": {
+          "last": 3428.2,
+          "mom_30m_pct": 0.466,
+          "intraday_pct": 0.563,
+          "rsi": 67.9,
+          "vol_factor": 2.0,
+          "score": 1.868
+        }
+      },
+      {
+        "time": "2026-12-03 09:31:53",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "price": 869.9,
+        "cost": 2609.7,
+        "score": {
+          "last": 869.9,
+          "mom_30m_pct": 1.766,
+          "intraday_pct": 1.636,
+          "rsi": 74.9,
+          "vol_factor": 0.12,
+          "score": 2.261
+        }
+      },
+      {
+        "time": "2026-12-03 09:31:53",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "HAVELLS",
+        "qty": 2,
+        "price": 1146.4,
+        "cost": 2292.8,
+        "score": {
+          "last": 1146.4,
+          "mom_30m_pct": 2.394,
+          "intraday_pct": 1.595,
+          "rsi": 89.9,
+          "vol_factor": 0.44,
+          "score": 2.013
+        }
+      },
+      {
+        "time": "2026-12-03 09:31:53",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 13,
+        "price": 270.05,
+        "cost": 3510.65,
+        "score": {
+          "last": 270.05,
+          "mom_30m_pct": 1.408,
+          "intraday_pct": 0.353,
+          "rsi": 67.6,
+          "vol_factor": 0.23,
+          "score": 1.451
+        }
+      },
+      {
+        "time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "action": "SELL",
+        "symbol": "HAVELLS",
+        "qty": 2,
+        "price": 1130.9,
+        "buy_price": 1146.4,
+        "pnl": -31.0,
+        "pnl_pct": -1.35,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "ASIANPAINT",
+        "qty": 1,
+        "price": 2565.6,
+        "cost": 2565.6,
+        "score": {
+          "last": 2565.6,
+          "mom_30m_pct": 0.004,
+          "intraday_pct": 1.592,
+          "rsi": 46.9,
+          "vol_factor": 1.0,
+          "score": 0.483
+        }
+      },
+      {
+        "time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "price": 866.2,
+        "cost": 2598.6,
+        "score": {
+          "last": 866.2,
+          "mom_30m_pct": 0.023,
+          "intraday_pct": 1.263,
+          "rsi": 69.4,
+          "vol_factor": 1.0,
+          "score": 0.413
+        }
+      },
+      {
+        "time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "CIPLA",
+        "qty": 2,
+        "price": 1442.8,
+        "cost": 2885.6,
+        "score": {
+          "last": 1442.8,
+          "mom_30m_pct": 0.236,
+          "intraday_pct": 0.049,
+          "rsi": 56.4,
+          "vol_factor": 1.0,
+          "score": 0.369
+        }
+      },
+      {
+        "time": "2026-12-03 10:20:23",
+        "iteration": 5,
+        "action": "SELL",
+        "symbol": "M&M",
+        "qty": 2,
+        "price": 3387.7,
+        "buy_price": 3428.2,
+        "pnl": -81.0,
+        "pnl_pct": -1.18,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-03 10:20:23",
+        "iteration": 5,
+        "action": "SELL",
+        "symbol": "M&M",
+        "qty": 2,
+        "price": 3387.7,
+        "buy_price": 3428.2,
+        "pnl": -81.0,
+        "pnl_pct": -1.18,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-03 10:20:23",
+        "iteration": 5,
+        "action": "BUY",
+        "symbol": "AXISBANK",
+        "qty": 6,
+        "price": 1411.5,
+        "cost": 8469.0,
+        "score": {
+          "last": 1411.5,
+          "mom_30m_pct": 0.241,
+          "intraday_pct": 0.764,
+          "rsi": 54.8,
+          "vol_factor": 1.0,
+          "score": 0.591
+        }
+      },
+      {
+        "time": "2026-12-03 11:02:10",
+        "iteration": 6,
+        "action": "SELL",
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "price": 861.0,
+        "buy_price": 869.9,
+        "pnl": -26.7,
+        "pnl_pct": -1.02,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-03 11:02:10",
+        "iteration": 6,
+        "action": "SELL",
+        "symbol": "POWERGRID",
+        "qty": 13,
+        "price": 267.05,
+        "buy_price": 270.05,
+        "pnl": -39.0,
+        "pnl_pct": -1.11,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-03 11:02:10",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "HINDUNILVR",
+        "qty": 2,
+        "price": 2145.5,
+        "cost": 4291.0,
+        "score": {
+          "last": 2145.5,
+          "mom_30m_pct": 0.946,
+          "intraday_pct": 0.21,
+          "rsi": 72.9,
+          "vol_factor": 0.58,
+          "score": 1.061
+        }
+      },
+      {
+        "time": "2026-12-03 11:02:10",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "AXISBANK",
+        "qty": 3,
+        "price": 1412.1,
+        "cost": 4236.3,
+        "score": {
+          "last": 1412.1,
+          "mom_30m_pct": -0.021,
+          "intraday_pct": 0.72,
+          "rsi": 66.1,
+          "vol_factor": 1.37,
+          "score": 0.555
+        }
+      },
+      {
+        "time": "2026-12-03 12:27:30",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "ADANIENT",
+        "qty": 2,
+        "price": 2582.3,
+        "cost": 5164.6,
+        "score": {
+          "last": 2582.3,
+          "mom_30m_pct": 0.245,
+          "intraday_pct": 0.143,
+          "rsi": 44.8,
+          "vol_factor": 1.07,
+          "score": 0.483
+        }
+      },
+      {
+        "time": "2026-12-03 12:27:30",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 912.9,
+        "cost": 2738.7,
+        "score": {
+          "last": 912.9,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": -0.153,
+          "rsi": 43.3,
+          "vol_factor": 0.56,
+          "score": 0.037
+        }
+      },
+      {
+        "time": "2026-12-03 13:31:38",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "TATACONSUM",
+        "qty": 5,
+        "price": 1129.1,
+        "cost": 5645.5,
+        "score": {
+          "last": 1129.1,
+          "mom_30m_pct": 0.445,
+          "intraday_pct": 0.894,
+          "rsi": 65.0,
+          "vol_factor": 0.25,
+          "score": 0.188
+        }
+      },
+      {
+        "time": "2026-12-03 13:31:38",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "KOTAKBANK",
+        "qty": 6,
+        "price": 515.4,
+        "cost": 3092.4,
+        "score": {
+          "last": 515.4,
+          "mom_30m_pct": 0.126,
+          "intraday_pct": -0.415,
+          "rsi": 53.0,
+          "vol_factor": 0.81,
+          "score": -0.127
+        }
+      },
+      {
+        "time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "TATASTEEL",
+        "qty": 18,
+        "price": 160.98,
+        "cost": 2897.64,
+        "score": {
+          "last": 160.98,
+          "mom_30m_pct": 0.087,
+          "intraday_pct": -0.365,
+          "rsi": 64.0,
+          "vol_factor": 1.56,
+          "score": 0.577
+        }
+      },
+      {
+        "time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "ASIANPAINT",
+        "qty": 1,
+        "price": 2575.0,
+        "cost": 2575.0,
+        "score": {
+          "last": 2575.0,
+          "mom_30m_pct": 0.027,
+          "intraday_pct": 0.331,
+          "rsi": 59.2,
+          "vol_factor": 1.22,
+          "score": 0.361
+        }
+      },
+      {
+        "time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "SUNPHARMA",
+        "qty": 1,
+        "price": 1895.5,
+        "cost": 1895.5,
+        "score": {
+          "last": 1895.5,
+          "mom_30m_pct": 0.053,
+          "intraday_pct": 0.36,
+          "rsi": 51.7,
+          "vol_factor": 1.1,
+          "score": 0.283
+        }
+      },
+      {
+        "time": "2026-12-03 14:55:45",
+        "iteration": 10,
+        "action": "SELL",
+        "symbol": "CIPLA",
+        "qty": 2,
+        "price": 1462.2,
+        "buy_price": 1442.8,
+        "pnl": 38.8,
+        "pnl_pct": 1.34,
+        "reason": "TAKE_PROFIT"
+      },
+      {
+        "time": "2026-12-03 14:55:45",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "CIPLA",
+        "qty": 2,
+        "price": 1462.2,
+        "cost": 2924.4,
+        "score": {
+          "last": 1462.2,
+          "mom_30m_pct": 1.26,
+          "intraday_pct": 2.109,
+          "rsi": 81.7,
+          "vol_factor": 1.0,
+          "score": 1.023
+        }
+      },
+      {
+        "time": "2026-12-03 14:55:45",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "SUNPHARMA",
+        "qty": 3,
+        "price": 1898.9,
+        "cost": 5696.7,
+        "score": {
+          "last": 1898.9,
+          "mom_30m_pct": 0.169,
+          "intraday_pct": 0.625,
+          "rsi": 66.2,
+          "vol_factor": 1.0,
+          "score": 0.441
+        }
+      },
+      {
+        "time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "BHARTIARTL",
+        "qty": 1,
+        "price": 2047.0,
+        "cost": 2047.0,
+        "score": {
+          "last": 2047.0,
+          "mom_30m_pct": 0.506,
+          "intraday_pct": -0.049,
+          "rsi": 62.1,
+          "vol_factor": 1.77,
+          "score": 1.515
+        }
+      },
+      {
+        "time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "price": 3750.6,
+        "cost": 3750.6,
+        "score": {
+          "last": 3750.6,
+          "mom_30m_pct": 0.123,
+          "intraday_pct": 0.666,
+          "rsi": 62.1,
+          "vol_factor": 2.0,
+          "score": 1.384
+        }
+      },
+      {
+        "time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "action": "SELL",
+        "symbol": "HINDUNILVR",
+        "qty": 2,
+        "price": 2167.4,
+        "buy_price": 2145.5,
+        "pnl": 43.8,
+        "pnl_pct": 1.02,
+        "reason": "TAKE_PROFIT"
+      },
+      {
+        "time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "DRREDDY",
+        "qty": 3,
+        "price": 1405.0,
+        "cost": 4215.0,
+        "score": {
+          "last": 1405.0,
+          "mom_30m_pct": 0.501,
+          "intraday_pct": 2.87,
+          "rsi": 64.9,
+          "vol_factor": 2.0,
+          "score": 2.612
+        }
+      },
+      {
+        "time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "ADANIPORTS",
+        "qty": 2,
+        "price": 1921.9,
+        "cost": 3843.8,
+        "score": {
+          "last": 1921.9,
+          "mom_30m_pct": 0.655,
+          "intraday_pct": 0.892,
+          "rsi": 62.8,
+          "vol_factor": 2.0,
+          "score": 2.25
+        }
+      },
+      {
+        "time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "TITAN",
+        "qty": 1,
+        "price": 4612.4,
+        "cost": 4612.4,
+        "score": {
+          "last": 4612.4,
+          "mom_30m_pct": 0.436,
+          "intraday_pct": 0.254,
+          "rsi": 64.6,
+          "vol_factor": 2.0,
+          "score": 1.73
+        }
+      }
+    ],
+    "closed": false
+  },
   "history": [
     {
       "date": "2026-06-03",
@@ -111041,754 +111950,20 @@
       "n_sells": 33,
       "feedback": "Day P&L \u20b9-905 on \u20b997859 deployed (-0.92%). Worst trade: CIPLA (P&L \u20b9-60, -1.03%). Consider tighter stop on entries with weaker momentum scores. 7 EOD force-sells contributed \u20b971. Earlier intraday exits (lower take-profit threshold) might have preserved capital. More losing trades than winners \u2014 picks may have been chasing overbought stocks; tighten RSI filter (<70) for next day.",
       "profitable": false
-    },
-    {
-      "date": "2026-12-03",
-      "iterations_run": 14,
-      "invested": 98271.29,
-      "realized_pnl": -163.64,
-      "pnl_pct": -0.167,
-      "trades": [
-        {
-          "time": "2026-12-03 08:40:52",
-          "iteration": 1,
-          "action": "BUY",
-          "symbol": "M&M",
-          "qty": 2,
-          "price": 3428.2,
-          "cost": 6856.4,
-          "score": {
-            "last": 3428.2,
-            "mom_30m_pct": 0.466,
-            "intraday_pct": 0.563,
-            "rsi": 67.9,
-            "vol_factor": 2.0,
-            "score": 1.868
-          }
-        },
-        {
-          "time": "2026-12-03 09:01:49",
-          "iteration": 2,
-          "action": "BUY",
-          "symbol": "M&M",
-          "qty": 2,
-          "price": 3428.2,
-          "cost": 6856.4,
-          "score": {
-            "last": 3428.2,
-            "mom_30m_pct": 0.466,
-            "intraday_pct": 0.563,
-            "rsi": 67.9,
-            "vol_factor": 2.0,
-            "score": 1.868
-          }
-        },
-        {
-          "time": "2026-12-03 09:31:53",
-          "iteration": 3,
-          "action": "BUY",
-          "symbol": "HDFCBANK",
-          "qty": 3,
-          "price": 869.9,
-          "cost": 2609.7,
-          "score": {
-            "last": 869.9,
-            "mom_30m_pct": 1.766,
-            "intraday_pct": 1.636,
-            "rsi": 74.9,
-            "vol_factor": 0.12,
-            "score": 2.261
-          }
-        },
-        {
-          "time": "2026-12-03 09:31:53",
-          "iteration": 3,
-          "action": "BUY",
-          "symbol": "HAVELLS",
-          "qty": 2,
-          "price": 1146.4,
-          "cost": 2292.8,
-          "score": {
-            "last": 1146.4,
-            "mom_30m_pct": 2.394,
-            "intraday_pct": 1.595,
-            "rsi": 89.9,
-            "vol_factor": 0.44,
-            "score": 2.013
-          }
-        },
-        {
-          "time": "2026-12-03 09:31:53",
-          "iteration": 3,
-          "action": "BUY",
-          "symbol": "POWERGRID",
-          "qty": 13,
-          "price": 270.05,
-          "cost": 3510.65,
-          "score": {
-            "last": 270.05,
-            "mom_30m_pct": 1.408,
-            "intraday_pct": 0.353,
-            "rsi": 67.6,
-            "vol_factor": 0.23,
-            "score": 1.451
-          }
-        },
-        {
-          "time": "2026-12-03 09:50:37",
-          "iteration": 4,
-          "action": "SELL",
-          "symbol": "HAVELLS",
-          "qty": 2,
-          "price": 1130.9,
-          "buy_price": 1146.4,
-          "pnl": -31.0,
-          "pnl_pct": -1.35,
-          "reason": "STOP_LOSS"
-        },
-        {
-          "time": "2026-12-03 09:50:37",
-          "iteration": 4,
-          "action": "BUY",
-          "symbol": "ASIANPAINT",
-          "qty": 1,
-          "price": 2565.6,
-          "cost": 2565.6,
-          "score": {
-            "last": 2565.6,
-            "mom_30m_pct": 0.004,
-            "intraday_pct": 1.592,
-            "rsi": 46.9,
-            "vol_factor": 1.0,
-            "score": 0.483
-          }
-        },
-        {
-          "time": "2026-12-03 09:50:37",
-          "iteration": 4,
-          "action": "BUY",
-          "symbol": "HDFCBANK",
-          "qty": 3,
-          "price": 866.2,
-          "cost": 2598.6,
-          "score": {
-            "last": 866.2,
-            "mom_30m_pct": 0.023,
-            "intraday_pct": 1.263,
-            "rsi": 69.4,
-            "vol_factor": 1.0,
-            "score": 0.413
-          }
-        },
-        {
-          "time": "2026-12-03 09:50:37",
-          "iteration": 4,
-          "action": "BUY",
-          "symbol": "CIPLA",
-          "qty": 2,
-          "price": 1442.8,
-          "cost": 2885.6,
-          "score": {
-            "last": 1442.8,
-            "mom_30m_pct": 0.236,
-            "intraday_pct": 0.049,
-            "rsi": 56.4,
-            "vol_factor": 1.0,
-            "score": 0.369
-          }
-        },
-        {
-          "time": "2026-12-03 10:20:23",
-          "iteration": 5,
-          "action": "SELL",
-          "symbol": "M&M",
-          "qty": 2,
-          "price": 3387.7,
-          "buy_price": 3428.2,
-          "pnl": -81.0,
-          "pnl_pct": -1.18,
-          "reason": "STOP_LOSS"
-        },
-        {
-          "time": "2026-12-03 10:20:23",
-          "iteration": 5,
-          "action": "SELL",
-          "symbol": "M&M",
-          "qty": 2,
-          "price": 3387.7,
-          "buy_price": 3428.2,
-          "pnl": -81.0,
-          "pnl_pct": -1.18,
-          "reason": "STOP_LOSS"
-        },
-        {
-          "time": "2026-12-03 10:20:23",
-          "iteration": 5,
-          "action": "BUY",
-          "symbol": "AXISBANK",
-          "qty": 6,
-          "price": 1411.5,
-          "cost": 8469.0,
-          "score": {
-            "last": 1411.5,
-            "mom_30m_pct": 0.241,
-            "intraday_pct": 0.764,
-            "rsi": 54.8,
-            "vol_factor": 1.0,
-            "score": 0.591
-          }
-        },
-        {
-          "time": "2026-12-03 11:02:10",
-          "iteration": 6,
-          "action": "SELL",
-          "symbol": "HDFCBANK",
-          "qty": 3,
-          "price": 861.0,
-          "buy_price": 869.9,
-          "pnl": -26.7,
-          "pnl_pct": -1.02,
-          "reason": "STOP_LOSS"
-        },
-        {
-          "time": "2026-12-03 11:02:10",
-          "iteration": 6,
-          "action": "SELL",
-          "symbol": "POWERGRID",
-          "qty": 13,
-          "price": 267.05,
-          "buy_price": 270.05,
-          "pnl": -39.0,
-          "pnl_pct": -1.11,
-          "reason": "STOP_LOSS"
-        },
-        {
-          "time": "2026-12-03 11:02:10",
-          "iteration": 6,
-          "action": "BUY",
-          "symbol": "HINDUNILVR",
-          "qty": 2,
-          "price": 2145.5,
-          "cost": 4291.0,
-          "score": {
-            "last": 2145.5,
-            "mom_30m_pct": 0.946,
-            "intraday_pct": 0.21,
-            "rsi": 72.9,
-            "vol_factor": 0.58,
-            "score": 1.061
-          }
-        },
-        {
-          "time": "2026-12-03 11:02:10",
-          "iteration": 6,
-          "action": "BUY",
-          "symbol": "AXISBANK",
-          "qty": 3,
-          "price": 1412.1,
-          "cost": 4236.3,
-          "score": {
-            "last": 1412.1,
-            "mom_30m_pct": -0.021,
-            "intraday_pct": 0.72,
-            "rsi": 66.1,
-            "vol_factor": 1.37,
-            "score": 0.555
-          }
-        },
-        {
-          "time": "2026-12-03 12:27:30",
-          "iteration": 7,
-          "action": "BUY",
-          "symbol": "ADANIENT",
-          "qty": 2,
-          "price": 2582.3,
-          "cost": 5164.6,
-          "score": {
-            "last": 2582.3,
-            "mom_30m_pct": 0.245,
-            "intraday_pct": 0.143,
-            "rsi": 44.8,
-            "vol_factor": 1.07,
-            "score": 0.483
-          }
-        },
-        {
-          "time": "2026-12-03 12:27:30",
-          "iteration": 7,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 912.9,
-          "cost": 2738.7,
-          "score": {
-            "last": 912.9,
-            "mom_30m_pct": 0.346,
-            "intraday_pct": -0.153,
-            "rsi": 43.3,
-            "vol_factor": 0.56,
-            "score": 0.037
-          }
-        },
-        {
-          "time": "2026-12-03 13:31:38",
-          "iteration": 8,
-          "action": "BUY",
-          "symbol": "TATACONSUM",
-          "qty": 5,
-          "price": 1129.1,
-          "cost": 5645.5,
-          "score": {
-            "last": 1129.1,
-            "mom_30m_pct": 0.445,
-            "intraday_pct": 0.894,
-            "rsi": 65.0,
-            "vol_factor": 0.25,
-            "score": 0.188
-          }
-        },
-        {
-          "time": "2026-12-03 13:31:38",
-          "iteration": 8,
-          "action": "BUY",
-          "symbol": "KOTAKBANK",
-          "qty": 6,
-          "price": 515.4,
-          "cost": 3092.4,
-          "score": {
-            "last": 515.4,
-            "mom_30m_pct": 0.126,
-            "intraday_pct": -0.415,
-            "rsi": 53.0,
-            "vol_factor": 0.81,
-            "score": -0.127
-          }
-        },
-        {
-          "time": "2026-12-03 14:24:29",
-          "iteration": 9,
-          "action": "BUY",
-          "symbol": "TATASTEEL",
-          "qty": 18,
-          "price": 160.98,
-          "cost": 2897.64,
-          "score": {
-            "last": 160.98,
-            "mom_30m_pct": 0.087,
-            "intraday_pct": -0.365,
-            "rsi": 64.0,
-            "vol_factor": 1.56,
-            "score": 0.577
-          }
-        },
-        {
-          "time": "2026-12-03 14:24:29",
-          "iteration": 9,
-          "action": "BUY",
-          "symbol": "ASIANPAINT",
-          "qty": 1,
-          "price": 2575.0,
-          "cost": 2575.0,
-          "score": {
-            "last": 2575.0,
-            "mom_30m_pct": 0.027,
-            "intraday_pct": 0.331,
-            "rsi": 59.2,
-            "vol_factor": 1.22,
-            "score": 0.361
-          }
-        },
-        {
-          "time": "2026-12-03 14:24:29",
-          "iteration": 9,
-          "action": "BUY",
-          "symbol": "SUNPHARMA",
-          "qty": 1,
-          "price": 1895.5,
-          "cost": 1895.5,
-          "score": {
-            "last": 1895.5,
-            "mom_30m_pct": 0.053,
-            "intraday_pct": 0.36,
-            "rsi": 51.7,
-            "vol_factor": 1.1,
-            "score": 0.283
-          }
-        },
-        {
-          "time": "2026-12-03 14:55:45",
-          "iteration": 10,
-          "action": "SELL",
-          "symbol": "CIPLA",
-          "qty": 2,
-          "price": 1462.2,
-          "buy_price": 1442.8,
-          "pnl": 38.8,
-          "pnl_pct": 1.34,
-          "reason": "TAKE_PROFIT"
-        },
-        {
-          "time": "2026-12-03 14:55:45",
-          "iteration": 10,
-          "action": "BUY",
-          "symbol": "CIPLA",
-          "qty": 2,
-          "price": 1462.2,
-          "cost": 2924.4,
-          "score": {
-            "last": 1462.2,
-            "mom_30m_pct": 1.26,
-            "intraday_pct": 2.109,
-            "rsi": 81.7,
-            "vol_factor": 1.0,
-            "score": 1.023
-          }
-        },
-        {
-          "time": "2026-12-03 14:55:45",
-          "iteration": 10,
-          "action": "BUY",
-          "symbol": "SUNPHARMA",
-          "qty": 3,
-          "price": 1898.9,
-          "cost": 5696.7,
-          "score": {
-            "last": 1898.9,
-            "mom_30m_pct": 0.169,
-            "intraday_pct": 0.625,
-            "rsi": 66.2,
-            "vol_factor": 1.0,
-            "score": 0.441
-          }
-        },
-        {
-          "time": "2026-12-03 15:47:45",
-          "iteration": 11,
-          "action": "BUY",
-          "symbol": "BHARTIARTL",
-          "qty": 1,
-          "price": 2047.0,
-          "cost": 2047.0,
-          "score": {
-            "last": 2047.0,
-            "mom_30m_pct": 0.506,
-            "intraday_pct": -0.049,
-            "rsi": 62.1,
-            "vol_factor": 1.77,
-            "score": 1.515
-          }
-        },
-        {
-          "time": "2026-12-03 15:47:45",
-          "iteration": 11,
-          "action": "BUY",
-          "symbol": "SIEMENS",
-          "qty": 1,
-          "price": 3750.6,
-          "cost": 3750.6,
-          "score": {
-            "last": 3750.6,
-            "mom_30m_pct": 0.123,
-            "intraday_pct": 0.666,
-            "rsi": 62.1,
-            "vol_factor": 2.0,
-            "score": 1.384
-          }
-        },
-        {
-          "time": "2026-12-03 16:13:45",
-          "iteration": 12,
-          "action": "SELL",
-          "symbol": "HINDUNILVR",
-          "qty": 2,
-          "price": 2167.4,
-          "buy_price": 2145.5,
-          "pnl": 43.8,
-          "pnl_pct": 1.02,
-          "reason": "TAKE_PROFIT"
-        },
-        {
-          "time": "2026-12-03 16:13:45",
-          "iteration": 12,
-          "action": "BUY",
-          "symbol": "DRREDDY",
-          "qty": 3,
-          "price": 1405.0,
-          "cost": 4215.0,
-          "score": {
-            "last": 1405.0,
-            "mom_30m_pct": 0.501,
-            "intraday_pct": 2.87,
-            "rsi": 64.9,
-            "vol_factor": 2.0,
-            "score": 2.612
-          }
-        },
-        {
-          "time": "2026-12-03 16:13:45",
-          "iteration": 12,
-          "action": "BUY",
-          "symbol": "ADANIPORTS",
-          "qty": 2,
-          "price": 1921.9,
-          "cost": 3843.8,
-          "score": {
-            "last": 1921.9,
-            "mom_30m_pct": 0.655,
-            "intraday_pct": 0.892,
-            "rsi": 62.8,
-            "vol_factor": 2.0,
-            "score": 2.25
-          }
-        },
-        {
-          "time": "2026-12-03 16:13:45",
-          "iteration": 12,
-          "action": "BUY",
-          "symbol": "TITAN",
-          "qty": 1,
-          "price": 4612.4,
-          "cost": 4612.4,
-          "score": {
-            "last": 4612.4,
-            "mom_30m_pct": 0.436,
-            "intraday_pct": 0.254,
-            "rsi": 64.6,
-            "vol_factor": 2.0,
-            "score": 1.73
-          }
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ASIANPAINT",
-          "qty": 1,
-          "price": 2583.0,
-          "buy_price": 2565.6,
-          "pnl": 17.4,
-          "pnl_pct": 0.68,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HDFCBANK",
-          "qty": 3,
-          "price": 862.0,
-          "buy_price": 866.2,
-          "pnl": -12.6,
-          "pnl_pct": -0.48,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "AXISBANK",
-          "qty": 6,
-          "price": 1407.8,
-          "buy_price": 1411.5,
-          "pnl": -22.2,
-          "pnl_pct": -0.26,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "AXISBANK",
-          "qty": 3,
-          "price": 1407.8,
-          "buy_price": 1412.1,
-          "pnl": -12.9,
-          "pnl_pct": -0.3,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ADANIENT",
-          "qty": 2,
-          "price": 2597.1,
-          "buy_price": 2582.3,
-          "pnl": 29.6,
-          "pnl_pct": 0.57,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 913.0,
-          "buy_price": 912.9,
-          "pnl": 0.3,
-          "pnl_pct": 0.01,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TATACONSUM",
-          "qty": 5,
-          "price": 1122.1,
-          "buy_price": 1129.1,
-          "pnl": -35.0,
-          "pnl_pct": -0.62,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "KOTAKBANK",
-          "qty": 6,
-          "price": 517.35,
-          "buy_price": 515.4,
-          "pnl": 11.7,
-          "pnl_pct": 0.38,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TATASTEEL",
-          "qty": 18,
-          "price": 161.0,
-          "buy_price": 160.98,
-          "pnl": 0.36,
-          "pnl_pct": 0.01,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ASIANPAINT",
-          "qty": 1,
-          "price": 2583.0,
-          "buy_price": 2575.0,
-          "pnl": 8.0,
-          "pnl_pct": 0.31,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "SUNPHARMA",
-          "qty": 1,
-          "price": 1900.5,
-          "buy_price": 1895.5,
-          "pnl": 5.0,
-          "pnl_pct": 0.26,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "CIPLA",
-          "qty": 2,
-          "price": 1464.0,
-          "buy_price": 1462.2,
-          "pnl": 3.6,
-          "pnl_pct": 0.12,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "SUNPHARMA",
-          "qty": 3,
-          "price": 1900.5,
-          "buy_price": 1898.9,
-          "pnl": 4.8,
-          "pnl_pct": 0.08,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BHARTIARTL",
-          "qty": 1,
-          "price": 2047.0,
-          "buy_price": 2047.0,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "SIEMENS",
-          "qty": 1,
-          "price": 3765.0,
-          "buy_price": 3750.6,
-          "pnl": 14.4,
-          "pnl_pct": 0.38,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DRREDDY",
-          "qty": 3,
-          "price": 1405.0,
-          "buy_price": 1405.0,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ADANIPORTS",
-          "qty": 2,
-          "price": 1921.9,
-          "buy_price": 1921.9,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-03 17:34:57",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TITAN",
-          "qty": 1,
-          "price": 4612.4,
-          "buy_price": 4612.4,
-          "pnl": -0.0,
-          "pnl_pct": -0.0,
-          "reason": "EOD_FORCE_SELL"
-        }
-      ],
-      "n_buys": 25,
-      "n_sells": 25,
-      "feedback": "Day P&L \u20b9-164 on \u20b998271 deployed (-0.17%). Worst trade: M&M (P&L \u20b9-81, -1.18%). Consider tighter stop on entries with weaker momentum scores. 18 EOD force-sells contributed \u20b912. Earlier intraday exits (lower take-profit threshold) might have preserved capital.",
-      "profitable": false
     }
   ],
   "stats": {
-    "total_days": 146,
+    "total_days": 145,
     "winning_days": 67,
-    "losing_days": 51,
-    "total_realized_pnl": 1065.71,
+    "losing_days": 50,
+    "total_realized_pnl": 1229.35,
     "best_day_pnl": 702.7,
     "worst_day_pnl": -905.05,
     "feedback_notes": [
+      {
+        "date": "2026-11-04",
+        "note": "Day P&L \u20b90 on \u20b998519 deployed (0.00%). Profitable day \u2014 keep current parameters."
+      },
       {
         "date": "2026-11-05",
         "note": "Day P&L \u20b90 on \u20b999078 deployed (0.00%). Profitable day \u2014 keep current parameters."
@@ -111904,10 +112079,6 @@
       {
         "date": "2026-12-02",
         "note": "Day P&L \u20b9-905 on \u20b997859 deployed (-0.92%). Worst trade: CIPLA (P&L \u20b9-60, -1.03%). Consider tighter stop on entries with weaker momentum scores. 7 EOD force-sells contributed \u20b971. Earlier intraday exits (lower take-profit threshold) might have preserved capital. More losing trades than winners \u2014 picks may have been chasing overbought stocks; tighten RSI filter (<70) for next day."
-      },
-      {
-        "date": "2026-12-03",
-        "note": "Day P&L \u20b9-164 on \u20b998271 deployed (-0.17%). Worst trade: M&M (P&L \u20b9-81, -1.18%). Consider tighter stop on entries with weaker momentum scores. 18 EOD force-sells contributed \u20b912. Earlier intraday exits (lower take-profit threshold) might have preserved capital."
       }
     ]
   }
