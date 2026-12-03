@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-03",
     "total_iterations": 14,
-    "iterations_run": 9,
+    "iterations_run": 11,
     "iteration_log": [
       {
         "iteration": 1,
@@ -84,10 +84,28 @@
         "invested_today_after": 71181.39,
         "realized_pnl_today_after": -258.7,
         "open_positions_after": 13
+      },
+      {
+        "iteration": 10,
+        "time": "2026-12-03 14:55:45",
+        "n_bought": 2,
+        "n_sold": 1,
+        "invested_today_after": 79802.49,
+        "realized_pnl_today_after": -219.9,
+        "open_positions_after": 14
+      },
+      {
+        "iteration": 11,
+        "time": "2026-12-03 15:47:45",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 85600.09,
+        "realized_pnl_today_after": -219.9,
+        "open_positions_after": 16
       }
     ],
-    "invested_today": 71181.39004516602,
-    "realized_pnl_today": -258.7003051757808,
+    "invested_today": 85600.0901184082,
+    "realized_pnl_today": -219.9004028320307,
     "open_positions": [
       {
         "symbol": "ASIANPAINT",
@@ -117,21 +135,6 @@
           "rsi": 69.4,
           "vol_factor": 1.0,
           "score": 0.413
-        }
-      },
-      {
-        "symbol": "CIPLA",
-        "qty": 2,
-        "buy_price": 1442.8,
-        "buy_time": "2026-12-03 09:50:37",
-        "iteration": 4,
-        "score_info": {
-          "last": 1442.8,
-          "mom_30m_pct": 0.236,
-          "intraday_pct": 0.049,
-          "rsi": 56.4,
-          "vol_factor": 1.0,
-          "score": 0.369
         }
       },
       {
@@ -282,6 +285,66 @@
           "rsi": 51.7,
           "vol_factor": 1.1,
           "score": 0.283
+        }
+      },
+      {
+        "symbol": "CIPLA",
+        "qty": 2,
+        "buy_price": 1462.2,
+        "buy_time": "2026-12-03 14:55:45",
+        "iteration": 10,
+        "score_info": {
+          "last": 1462.2,
+          "mom_30m_pct": 1.26,
+          "intraday_pct": 2.109,
+          "rsi": 81.7,
+          "vol_factor": 1.0,
+          "score": 1.023
+        }
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "qty": 3,
+        "buy_price": 1898.9,
+        "buy_time": "2026-12-03 14:55:45",
+        "iteration": 10,
+        "score_info": {
+          "last": 1898.9,
+          "mom_30m_pct": 0.169,
+          "intraday_pct": 0.625,
+          "rsi": 66.2,
+          "vol_factor": 1.0,
+          "score": 0.441
+        }
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "qty": 1,
+        "buy_price": 2047.0,
+        "buy_time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "score_info": {
+          "last": 2047.0,
+          "mom_30m_pct": 0.506,
+          "intraday_pct": -0.049,
+          "rsi": 62.1,
+          "vol_factor": 1.77,
+          "score": 1.515
+        }
+      },
+      {
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "buy_price": 3750.6,
+        "buy_time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "score_info": {
+          "last": 3750.6,
+          "mom_30m_pct": 0.123,
+          "intraday_pct": 0.666,
+          "rsi": 62.1,
+          "vol_factor": 2.0,
+          "score": 1.384
         }
       }
     ],
@@ -650,6 +713,86 @@
           "rsi": 51.7,
           "vol_factor": 1.1,
           "score": 0.283
+        }
+      },
+      {
+        "time": "2026-12-03 14:55:45",
+        "iteration": 10,
+        "action": "SELL",
+        "symbol": "CIPLA",
+        "qty": 2,
+        "price": 1462.2,
+        "buy_price": 1442.8,
+        "pnl": 38.8,
+        "pnl_pct": 1.34,
+        "reason": "TAKE_PROFIT"
+      },
+      {
+        "time": "2026-12-03 14:55:45",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "CIPLA",
+        "qty": 2,
+        "price": 1462.2,
+        "cost": 2924.4,
+        "score": {
+          "last": 1462.2,
+          "mom_30m_pct": 1.26,
+          "intraday_pct": 2.109,
+          "rsi": 81.7,
+          "vol_factor": 1.0,
+          "score": 1.023
+        }
+      },
+      {
+        "time": "2026-12-03 14:55:45",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "SUNPHARMA",
+        "qty": 3,
+        "price": 1898.9,
+        "cost": 5696.7,
+        "score": {
+          "last": 1898.9,
+          "mom_30m_pct": 0.169,
+          "intraday_pct": 0.625,
+          "rsi": 66.2,
+          "vol_factor": 1.0,
+          "score": 0.441
+        }
+      },
+      {
+        "time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "BHARTIARTL",
+        "qty": 1,
+        "price": 2047.0,
+        "cost": 2047.0,
+        "score": {
+          "last": 2047.0,
+          "mom_30m_pct": 0.506,
+          "intraday_pct": -0.049,
+          "rsi": 62.1,
+          "vol_factor": 1.77,
+          "score": 1.515
+        }
+      },
+      {
+        "time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "price": 3750.6,
+        "cost": 3750.6,
+        "score": {
+          "last": 3750.6,
+          "mom_30m_pct": 0.123,
+          "intraday_pct": 0.666,
+          "rsi": 62.1,
+          "vol_factor": 2.0,
+          "score": 1.384
         }
       }
     ],
