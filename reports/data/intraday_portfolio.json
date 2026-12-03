@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-03",
     "total_iterations": 14,
-    "iterations_run": 5,
+    "iterations_run": 6,
     "iteration_log": [
       {
         "iteration": 1,
@@ -48,41 +48,20 @@
         "invested_today_after": 38644.75,
         "realized_pnl_today_after": -193.0,
         "open_positions_after": 6
+      },
+      {
+        "iteration": 6,
+        "time": "2026-12-03 11:02:10",
+        "n_bought": 2,
+        "n_sold": 2,
+        "invested_today_after": 47172.05,
+        "realized_pnl_today_after": -258.7,
+        "open_positions_after": 6
       }
     ],
-    "invested_today": 38644.75,
-    "realized_pnl_today": -193.00014648437445,
+    "invested_today": 47172.04992675781,
+    "realized_pnl_today": -258.7003051757808,
     "open_positions": [
-      {
-        "symbol": "HDFCBANK",
-        "qty": 3,
-        "buy_price": 869.9,
-        "buy_time": "2026-12-03 09:31:53",
-        "iteration": 3,
-        "score_info": {
-          "last": 869.9,
-          "mom_30m_pct": 1.766,
-          "intraday_pct": 1.636,
-          "rsi": 74.9,
-          "vol_factor": 0.12,
-          "score": 2.261
-        }
-      },
-      {
-        "symbol": "POWERGRID",
-        "qty": 13,
-        "buy_price": 270.05,
-        "buy_time": "2026-12-03 09:31:53",
-        "iteration": 3,
-        "score_info": {
-          "last": 270.05,
-          "mom_30m_pct": 1.408,
-          "intraday_pct": 0.353,
-          "rsi": 67.6,
-          "vol_factor": 0.23,
-          "score": 1.451
-        }
-      },
       {
         "symbol": "ASIANPAINT",
         "qty": 1,
@@ -141,6 +120,36 @@
           "rsi": 54.8,
           "vol_factor": 1.0,
           "score": 0.591
+        }
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "qty": 2,
+        "buy_price": 2145.5,
+        "buy_time": "2026-12-03 11:02:10",
+        "iteration": 6,
+        "score_info": {
+          "last": 2145.5,
+          "mom_30m_pct": 0.946,
+          "intraday_pct": 0.21,
+          "rsi": 72.9,
+          "vol_factor": 0.58,
+          "score": 1.061
+        }
+      },
+      {
+        "symbol": "AXISBANK",
+        "qty": 3,
+        "buy_price": 1412.1,
+        "buy_time": "2026-12-03 11:02:10",
+        "iteration": 6,
+        "score_info": {
+          "last": 1412.1,
+          "mom_30m_pct": -0.021,
+          "intraday_pct": 0.72,
+          "rsi": 66.1,
+          "vol_factor": 1.37,
+          "score": 0.555
         }
       }
     ],
@@ -332,6 +341,64 @@
           "rsi": 54.8,
           "vol_factor": 1.0,
           "score": 0.591
+        }
+      },
+      {
+        "time": "2026-12-03 11:02:10",
+        "iteration": 6,
+        "action": "SELL",
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "price": 861.0,
+        "buy_price": 869.9,
+        "pnl": -26.7,
+        "pnl_pct": -1.02,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-03 11:02:10",
+        "iteration": 6,
+        "action": "SELL",
+        "symbol": "POWERGRID",
+        "qty": 13,
+        "price": 267.05,
+        "buy_price": 270.05,
+        "pnl": -39.0,
+        "pnl_pct": -1.11,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-03 11:02:10",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "HINDUNILVR",
+        "qty": 2,
+        "price": 2145.5,
+        "cost": 4291.0,
+        "score": {
+          "last": 2145.5,
+          "mom_30m_pct": 0.946,
+          "intraday_pct": 0.21,
+          "rsi": 72.9,
+          "vol_factor": 0.58,
+          "score": 1.061
+        }
+      },
+      {
+        "time": "2026-12-03 11:02:10",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "AXISBANK",
+        "qty": 3,
+        "price": 1412.1,
+        "cost": 4236.3,
+        "score": {
+          "last": 1412.1,
+          "mom_30m_pct": -0.021,
+          "intraday_pct": 0.72,
+          "rsi": 66.1,
+          "vol_factor": 1.37,
+          "score": 0.555
         }
       }
     ],
