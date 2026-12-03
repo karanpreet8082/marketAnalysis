@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-03",
     "total_iterations": 14,
-    "iterations_run": 8,
+    "iterations_run": 9,
     "iteration_log": [
       {
         "iteration": 1,
@@ -75,9 +75,18 @@
         "invested_today_after": 63813.25,
         "realized_pnl_today_after": -258.7,
         "open_positions_after": 10
+      },
+      {
+        "iteration": 9,
+        "time": "2026-12-03 14:24:29",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 71181.39,
+        "realized_pnl_today_after": -258.7,
+        "open_positions_after": 13
       }
     ],
-    "invested_today": 63813.25012207031,
+    "invested_today": 71181.39004516602,
     "realized_pnl_today": -258.7003051757808,
     "open_positions": [
       {
@@ -228,6 +237,51 @@
           "rsi": 53.0,
           "vol_factor": 0.81,
           "score": -0.127
+        }
+      },
+      {
+        "symbol": "TATASTEEL",
+        "qty": 18,
+        "buy_price": 160.98,
+        "buy_time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "score_info": {
+          "last": 160.98,
+          "mom_30m_pct": 0.087,
+          "intraday_pct": -0.365,
+          "rsi": 64.0,
+          "vol_factor": 1.56,
+          "score": 0.577
+        }
+      },
+      {
+        "symbol": "ASIANPAINT",
+        "qty": 1,
+        "buy_price": 2575.0,
+        "buy_time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "score_info": {
+          "last": 2575.0,
+          "mom_30m_pct": 0.027,
+          "intraday_pct": 0.331,
+          "rsi": 59.2,
+          "vol_factor": 1.22,
+          "score": 0.361
+        }
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "qty": 1,
+        "buy_price": 1895.5,
+        "buy_time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "score_info": {
+          "last": 1895.5,
+          "mom_30m_pct": 0.053,
+          "intraday_pct": 0.36,
+          "rsi": 51.7,
+          "vol_factor": 1.1,
+          "score": 0.283
         }
       }
     ],
@@ -545,6 +599,57 @@
           "rsi": 53.0,
           "vol_factor": 0.81,
           "score": -0.127
+        }
+      },
+      {
+        "time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "TATASTEEL",
+        "qty": 18,
+        "price": 160.98,
+        "cost": 2897.64,
+        "score": {
+          "last": 160.98,
+          "mom_30m_pct": 0.087,
+          "intraday_pct": -0.365,
+          "rsi": 64.0,
+          "vol_factor": 1.56,
+          "score": 0.577
+        }
+      },
+      {
+        "time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "ASIANPAINT",
+        "qty": 1,
+        "price": 2575.0,
+        "cost": 2575.0,
+        "score": {
+          "last": 2575.0,
+          "mom_30m_pct": 0.027,
+          "intraday_pct": 0.331,
+          "rsi": 59.2,
+          "vol_factor": 1.22,
+          "score": 0.361
+        }
+      },
+      {
+        "time": "2026-12-03 14:24:29",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "SUNPHARMA",
+        "qty": 1,
+        "price": 1895.5,
+        "cost": 1895.5,
+        "score": {
+          "last": 1895.5,
+          "mom_30m_pct": 0.053,
+          "intraday_pct": 0.36,
+          "rsi": 51.7,
+          "vol_factor": 1.1,
+          "score": 0.283
         }
       }
     ],
