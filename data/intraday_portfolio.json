@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-03",
     "total_iterations": 14,
-    "iterations_run": 2,
+    "iterations_run": 3,
     "iteration_log": [
       {
         "iteration": 1,
@@ -21,9 +21,18 @@
         "invested_today_after": 13712.8,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 2
+      },
+      {
+        "iteration": 3,
+        "time": "2026-12-03 09:31:53",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 22125.95,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 5
       }
     ],
-    "invested_today": 13712.7998046875,
+    "invested_today": 22125.949768066406,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -54,6 +63,51 @@
           "rsi": 67.9,
           "vol_factor": 2.0,
           "score": 1.868
+        }
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "buy_price": 869.9,
+        "buy_time": "2026-12-03 09:31:53",
+        "iteration": 3,
+        "score_info": {
+          "last": 869.9,
+          "mom_30m_pct": 1.766,
+          "intraday_pct": 1.636,
+          "rsi": 74.9,
+          "vol_factor": 0.12,
+          "score": 2.261
+        }
+      },
+      {
+        "symbol": "HAVELLS",
+        "qty": 2,
+        "buy_price": 1146.4,
+        "buy_time": "2026-12-03 09:31:53",
+        "iteration": 3,
+        "score_info": {
+          "last": 1146.4,
+          "mom_30m_pct": 2.394,
+          "intraday_pct": 1.595,
+          "rsi": 89.9,
+          "vol_factor": 0.44,
+          "score": 2.013
+        }
+      },
+      {
+        "symbol": "POWERGRID",
+        "qty": 13,
+        "buy_price": 270.05,
+        "buy_time": "2026-12-03 09:31:53",
+        "iteration": 3,
+        "score_info": {
+          "last": 270.05,
+          "mom_30m_pct": 1.408,
+          "intraday_pct": 0.353,
+          "rsi": 67.6,
+          "vol_factor": 0.23,
+          "score": 1.451
         }
       }
     ],
@@ -90,6 +144,57 @@
           "rsi": 67.9,
           "vol_factor": 2.0,
           "score": 1.868
+        }
+      },
+      {
+        "time": "2026-12-03 09:31:53",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "price": 869.9,
+        "cost": 2609.7,
+        "score": {
+          "last": 869.9,
+          "mom_30m_pct": 1.766,
+          "intraday_pct": 1.636,
+          "rsi": 74.9,
+          "vol_factor": 0.12,
+          "score": 2.261
+        }
+      },
+      {
+        "time": "2026-12-03 09:31:53",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "HAVELLS",
+        "qty": 2,
+        "price": 1146.4,
+        "cost": 2292.8,
+        "score": {
+          "last": 1146.4,
+          "mom_30m_pct": 2.394,
+          "intraday_pct": 1.595,
+          "rsi": 89.9,
+          "vol_factor": 0.44,
+          "score": 2.013
+        }
+      },
+      {
+        "time": "2026-12-03 09:31:53",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 13,
+        "price": 270.05,
+        "cost": 3510.65,
+        "score": {
+          "last": 270.05,
+          "mom_30m_pct": 1.408,
+          "intraday_pct": 0.353,
+          "rsi": 67.6,
+          "vol_factor": 0.23,
+          "score": 1.451
         }
       }
     ],
