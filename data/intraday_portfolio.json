@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-03",
     "total_iterations": 14,
-    "iterations_run": 11,
+    "iterations_run": 12,
     "iteration_log": [
       {
         "iteration": 1,
@@ -102,10 +102,19 @@
         "invested_today_after": 85600.09,
         "realized_pnl_today_after": -219.9,
         "open_positions_after": 16
+      },
+      {
+        "iteration": 12,
+        "time": "2026-12-03 16:13:45",
+        "n_bought": 3,
+        "n_sold": 1,
+        "invested_today_after": 98271.29,
+        "realized_pnl_today_after": -176.1,
+        "open_positions_after": 18
       }
     ],
-    "invested_today": 85600.0901184082,
-    "realized_pnl_today": -219.9004028320307,
+    "invested_today": 98271.29006958008,
+    "realized_pnl_today": -176.1005981445307,
     "open_positions": [
       {
         "symbol": "ASIANPAINT",
@@ -150,21 +159,6 @@
           "rsi": 54.8,
           "vol_factor": 1.0,
           "score": 0.591
-        }
-      },
-      {
-        "symbol": "HINDUNILVR",
-        "qty": 2,
-        "buy_price": 2145.5,
-        "buy_time": "2026-12-03 11:02:10",
-        "iteration": 6,
-        "score_info": {
-          "last": 2145.5,
-          "mom_30m_pct": 0.946,
-          "intraday_pct": 0.21,
-          "rsi": 72.9,
-          "vol_factor": 0.58,
-          "score": 1.061
         }
       },
       {
@@ -345,6 +339,51 @@
           "rsi": 62.1,
           "vol_factor": 2.0,
           "score": 1.384
+        }
+      },
+      {
+        "symbol": "DRREDDY",
+        "qty": 3,
+        "buy_price": 1405.0,
+        "buy_time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "score_info": {
+          "last": 1405.0,
+          "mom_30m_pct": 0.501,
+          "intraday_pct": 2.87,
+          "rsi": 64.9,
+          "vol_factor": 2.0,
+          "score": 2.612
+        }
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "qty": 2,
+        "buy_price": 1921.9,
+        "buy_time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "score_info": {
+          "last": 1921.9,
+          "mom_30m_pct": 0.655,
+          "intraday_pct": 0.892,
+          "rsi": 62.8,
+          "vol_factor": 2.0,
+          "score": 2.25
+        }
+      },
+      {
+        "symbol": "TITAN",
+        "qty": 1,
+        "buy_price": 4612.4,
+        "buy_time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "score_info": {
+          "last": 4612.4,
+          "mom_30m_pct": 0.436,
+          "intraday_pct": 0.254,
+          "rsi": 64.6,
+          "vol_factor": 2.0,
+          "score": 1.73
         }
       }
     ],
@@ -793,6 +832,69 @@
           "rsi": 62.1,
           "vol_factor": 2.0,
           "score": 1.384
+        }
+      },
+      {
+        "time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "action": "SELL",
+        "symbol": "HINDUNILVR",
+        "qty": 2,
+        "price": 2167.4,
+        "buy_price": 2145.5,
+        "pnl": 43.8,
+        "pnl_pct": 1.02,
+        "reason": "TAKE_PROFIT"
+      },
+      {
+        "time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "DRREDDY",
+        "qty": 3,
+        "price": 1405.0,
+        "cost": 4215.0,
+        "score": {
+          "last": 1405.0,
+          "mom_30m_pct": 0.501,
+          "intraday_pct": 2.87,
+          "rsi": 64.9,
+          "vol_factor": 2.0,
+          "score": 2.612
+        }
+      },
+      {
+        "time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "ADANIPORTS",
+        "qty": 2,
+        "price": 1921.9,
+        "cost": 3843.8,
+        "score": {
+          "last": 1921.9,
+          "mom_30m_pct": 0.655,
+          "intraday_pct": 0.892,
+          "rsi": 62.8,
+          "vol_factor": 2.0,
+          "score": 2.25
+        }
+      },
+      {
+        "time": "2026-12-03 16:13:45",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "TITAN",
+        "qty": 1,
+        "price": 4612.4,
+        "cost": 4612.4,
+        "score": {
+          "last": 4612.4,
+          "mom_30m_pct": 0.436,
+          "intraday_pct": 0.254,
+          "rsi": 64.6,
+          "vol_factor": 2.0,
+          "score": 1.73
         }
       }
     ],
