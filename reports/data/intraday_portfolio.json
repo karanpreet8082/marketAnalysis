@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-03",
     "total_iterations": 14,
-    "iterations_run": 10,
+    "iterations_run": 11,
     "iteration_log": [
       {
         "iteration": 1,
@@ -93,9 +93,18 @@
         "invested_today_after": 79802.49,
         "realized_pnl_today_after": -219.9,
         "open_positions_after": 14
+      },
+      {
+        "iteration": 11,
+        "time": "2026-12-03 15:47:45",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 85600.09,
+        "realized_pnl_today_after": -219.9,
+        "open_positions_after": 16
       }
     ],
-    "invested_today": 79802.49002075195,
+    "invested_today": 85600.0901184082,
     "realized_pnl_today": -219.9004028320307,
     "open_positions": [
       {
@@ -306,6 +315,36 @@
           "rsi": 66.2,
           "vol_factor": 1.0,
           "score": 0.441
+        }
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "qty": 1,
+        "buy_price": 2047.0,
+        "buy_time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "score_info": {
+          "last": 2047.0,
+          "mom_30m_pct": 0.506,
+          "intraday_pct": -0.049,
+          "rsi": 62.1,
+          "vol_factor": 1.77,
+          "score": 1.515
+        }
+      },
+      {
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "buy_price": 3750.6,
+        "buy_time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "score_info": {
+          "last": 3750.6,
+          "mom_30m_pct": 0.123,
+          "intraday_pct": 0.666,
+          "rsi": 62.1,
+          "vol_factor": 2.0,
+          "score": 1.384
         }
       }
     ],
@@ -720,6 +759,40 @@
           "rsi": 66.2,
           "vol_factor": 1.0,
           "score": 0.441
+        }
+      },
+      {
+        "time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "BHARTIARTL",
+        "qty": 1,
+        "price": 2047.0,
+        "cost": 2047.0,
+        "score": {
+          "last": 2047.0,
+          "mom_30m_pct": 0.506,
+          "intraday_pct": -0.049,
+          "rsi": 62.1,
+          "vol_factor": 1.77,
+          "score": 1.515
+        }
+      },
+      {
+        "time": "2026-12-03 15:47:45",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "price": 3750.6,
+        "cost": 3750.6,
+        "score": {
+          "last": 3750.6,
+          "mom_30m_pct": 0.123,
+          "intraday_pct": 0.666,
+          "rsi": 62.1,
+          "vol_factor": 2.0,
+          "score": 1.384
         }
       }
     ],
