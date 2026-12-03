@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-03",
     "total_iterations": 14,
-    "iterations_run": 7,
+    "iterations_run": 8,
     "iteration_log": [
       {
         "iteration": 1,
@@ -66,9 +66,18 @@
         "invested_today_after": 55075.35,
         "realized_pnl_today_after": -258.7,
         "open_positions_after": 8
+      },
+      {
+        "iteration": 8,
+        "time": "2026-12-03 13:31:38",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 63813.25,
+        "realized_pnl_today_after": -258.7,
+        "open_positions_after": 10
       }
     ],
-    "invested_today": 55075.35009765625,
+    "invested_today": 63813.25012207031,
     "realized_pnl_today": -258.7003051757808,
     "open_positions": [
       {
@@ -189,6 +198,36 @@
           "rsi": 43.3,
           "vol_factor": 0.56,
           "score": 0.037
+        }
+      },
+      {
+        "symbol": "TATACONSUM",
+        "qty": 5,
+        "buy_price": 1129.1,
+        "buy_time": "2026-12-03 13:31:38",
+        "iteration": 8,
+        "score_info": {
+          "last": 1129.1,
+          "mom_30m_pct": 0.445,
+          "intraday_pct": 0.894,
+          "rsi": 65.0,
+          "vol_factor": 0.25,
+          "score": 0.188
+        }
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "qty": 6,
+        "buy_price": 515.4,
+        "buy_time": "2026-12-03 13:31:38",
+        "iteration": 8,
+        "score_info": {
+          "last": 515.4,
+          "mom_30m_pct": 0.126,
+          "intraday_pct": -0.415,
+          "rsi": 53.0,
+          "vol_factor": 0.81,
+          "score": -0.127
         }
       }
     ],
@@ -472,6 +511,40 @@
           "rsi": 43.3,
           "vol_factor": 0.56,
           "score": 0.037
+        }
+      },
+      {
+        "time": "2026-12-03 13:31:38",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "TATACONSUM",
+        "qty": 5,
+        "price": 1129.1,
+        "cost": 5645.5,
+        "score": {
+          "last": 1129.1,
+          "mom_30m_pct": 0.445,
+          "intraday_pct": 0.894,
+          "rsi": 65.0,
+          "vol_factor": 0.25,
+          "score": 0.188
+        }
+      },
+      {
+        "time": "2026-12-03 13:31:38",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "KOTAKBANK",
+        "qty": 6,
+        "price": 515.4,
+        "cost": 3092.4,
+        "score": {
+          "last": 515.4,
+          "mom_30m_pct": 0.126,
+          "intraday_pct": -0.415,
+          "rsi": 53.0,
+          "vol_factor": 0.81,
+          "score": -0.127
         }
       }
     ],
