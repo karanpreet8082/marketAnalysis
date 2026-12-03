@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-03",
     "total_iterations": 14,
-    "iterations_run": 3,
+    "iterations_run": 4,
     "iteration_log": [
       {
         "iteration": 1,
@@ -30,10 +30,19 @@
         "invested_today_after": 22125.95,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 5
+      },
+      {
+        "iteration": 4,
+        "time": "2026-12-03 09:50:37",
+        "n_bought": 3,
+        "n_sold": 1,
+        "invested_today_after": 30175.75,
+        "realized_pnl_today_after": -31.0,
+        "open_positions_after": 7
       }
     ],
-    "invested_today": 22125.949768066406,
-    "realized_pnl_today": 0.0,
+    "invested_today": 30175.75,
+    "realized_pnl_today": -30.999951171875182,
     "open_positions": [
       {
         "symbol": "M&M",
@@ -81,21 +90,6 @@
         }
       },
       {
-        "symbol": "HAVELLS",
-        "qty": 2,
-        "buy_price": 1146.4,
-        "buy_time": "2026-12-03 09:31:53",
-        "iteration": 3,
-        "score_info": {
-          "last": 1146.4,
-          "mom_30m_pct": 2.394,
-          "intraday_pct": 1.595,
-          "rsi": 89.9,
-          "vol_factor": 0.44,
-          "score": 2.013
-        }
-      },
-      {
         "symbol": "POWERGRID",
         "qty": 13,
         "buy_price": 270.05,
@@ -108,6 +102,51 @@
           "rsi": 67.6,
           "vol_factor": 0.23,
           "score": 1.451
+        }
+      },
+      {
+        "symbol": "ASIANPAINT",
+        "qty": 1,
+        "buy_price": 2565.6,
+        "buy_time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "score_info": {
+          "last": 2565.6,
+          "mom_30m_pct": 0.004,
+          "intraday_pct": 1.592,
+          "rsi": 46.9,
+          "vol_factor": 1.0,
+          "score": 0.483
+        }
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "buy_price": 866.2,
+        "buy_time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "score_info": {
+          "last": 866.2,
+          "mom_30m_pct": 0.023,
+          "intraday_pct": 1.263,
+          "rsi": 69.4,
+          "vol_factor": 1.0,
+          "score": 0.413
+        }
+      },
+      {
+        "symbol": "CIPLA",
+        "qty": 2,
+        "buy_price": 1442.8,
+        "buy_time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "score_info": {
+          "last": 1442.8,
+          "mom_30m_pct": 0.236,
+          "intraday_pct": 0.049,
+          "rsi": 56.4,
+          "vol_factor": 1.0,
+          "score": 0.369
         }
       }
     ],
@@ -195,6 +234,69 @@
           "rsi": 67.6,
           "vol_factor": 0.23,
           "score": 1.451
+        }
+      },
+      {
+        "time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "action": "SELL",
+        "symbol": "HAVELLS",
+        "qty": 2,
+        "price": 1130.9,
+        "buy_price": 1146.4,
+        "pnl": -31.0,
+        "pnl_pct": -1.35,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "ASIANPAINT",
+        "qty": 1,
+        "price": 2565.6,
+        "cost": 2565.6,
+        "score": {
+          "last": 2565.6,
+          "mom_30m_pct": 0.004,
+          "intraday_pct": 1.592,
+          "rsi": 46.9,
+          "vol_factor": 1.0,
+          "score": 0.483
+        }
+      },
+      {
+        "time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "price": 866.2,
+        "cost": 2598.6,
+        "score": {
+          "last": 866.2,
+          "mom_30m_pct": 0.023,
+          "intraday_pct": 1.263,
+          "rsi": 69.4,
+          "vol_factor": 1.0,
+          "score": 0.413
+        }
+      },
+      {
+        "time": "2026-12-03 09:50:37",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "CIPLA",
+        "qty": 2,
+        "price": 1442.8,
+        "cost": 2885.6,
+        "score": {
+          "last": 1442.8,
+          "mom_30m_pct": 0.236,
+          "intraday_pct": 0.049,
+          "rsi": 56.4,
+          "vol_factor": 1.0,
+          "score": 0.369
         }
       }
     ],
