@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-03",
     "total_iterations": 14,
-    "iterations_run": 6,
+    "iterations_run": 7,
     "iteration_log": [
       {
         "iteration": 1,
@@ -57,9 +57,18 @@
         "invested_today_after": 47172.05,
         "realized_pnl_today_after": -258.7,
         "open_positions_after": 6
+      },
+      {
+        "iteration": 7,
+        "time": "2026-12-03 12:27:30",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 55075.35,
+        "realized_pnl_today_after": -258.7,
+        "open_positions_after": 8
       }
     ],
-    "invested_today": 47172.04992675781,
+    "invested_today": 55075.35009765625,
     "realized_pnl_today": -258.7003051757808,
     "open_positions": [
       {
@@ -150,6 +159,36 @@
           "rsi": 66.1,
           "vol_factor": 1.37,
           "score": 0.555
+        }
+      },
+      {
+        "symbol": "ADANIENT",
+        "qty": 2,
+        "buy_price": 2582.3,
+        "buy_time": "2026-12-03 12:27:30",
+        "iteration": 7,
+        "score_info": {
+          "last": 2582.3,
+          "mom_30m_pct": 0.245,
+          "intraday_pct": 0.143,
+          "rsi": 44.8,
+          "vol_factor": 1.07,
+          "score": 0.483
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 912.9,
+        "buy_time": "2026-12-03 12:27:30",
+        "iteration": 7,
+        "score_info": {
+          "last": 912.9,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": -0.153,
+          "rsi": 43.3,
+          "vol_factor": 0.56,
+          "score": 0.037
         }
       }
     ],
@@ -399,6 +438,40 @@
           "rsi": 66.1,
           "vol_factor": 1.37,
           "score": 0.555
+        }
+      },
+      {
+        "time": "2026-12-03 12:27:30",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "ADANIENT",
+        "qty": 2,
+        "price": 2582.3,
+        "cost": 5164.6,
+        "score": {
+          "last": 2582.3,
+          "mom_30m_pct": 0.245,
+          "intraday_pct": 0.143,
+          "rsi": 44.8,
+          "vol_factor": 1.07,
+          "score": 0.483
+        }
+      },
+      {
+        "time": "2026-12-03 12:27:30",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 912.9,
+        "cost": 2738.7,
+        "score": {
+          "last": 912.9,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": -0.153,
+          "rsi": 43.3,
+          "vol_factor": 0.56,
+          "score": 0.037
         }
       }
     ],
