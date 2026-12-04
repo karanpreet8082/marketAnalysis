@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-04",
     "total_iterations": 14,
-    "iterations_run": 5,
+    "iterations_run": 6,
     "iteration_log": [
       {
         "iteration": 1,
@@ -48,10 +48,19 @@
         "invested_today_after": 36034.31,
         "realized_pnl_today_after": 53.55,
         "open_positions_after": 10
+      },
+      {
+        "iteration": 6,
+        "time": "2026-12-04 11:48:04",
+        "n_bought": 3,
+        "n_sold": 1,
+        "invested_today_after": 44550.21,
+        "realized_pnl_today_after": 24.95,
+        "open_positions_after": 12
       }
     ],
-    "invested_today": 36034.310119628906,
-    "realized_pnl_today": 53.55012207031223,
+    "invested_today": 44550.210205078125,
+    "realized_pnl_today": 24.950122070312318,
     "open_positions": [
       {
         "symbol": "HDFCBANK",
@@ -81,21 +90,6 @@
           "rsi": 73.1,
           "vol_factor": 1.0,
           "score": 1.336
-        }
-      },
-      {
-        "symbol": "ADANIENT",
-        "qty": 1,
-        "buy_price": 2641.6,
-        "buy_time": "2026-12-04 10:53:54",
-        "iteration": 3,
-        "score_info": {
-          "last": 2641.6,
-          "mom_30m_pct": 1.261,
-          "intraday_pct": 2.447,
-          "rsi": 68.7,
-          "vol_factor": 1.01,
-          "score": 2.634
         }
       },
       {
@@ -201,6 +195,51 @@
           "rsi": 72.6,
           "vol_factor": 0.05,
           "score": 1.001
+        }
+      },
+      {
+        "symbol": "HCLTECH",
+        "qty": 2,
+        "buy_price": 1431.3,
+        "buy_time": "2026-12-04 11:48:04",
+        "iteration": 6,
+        "score_info": {
+          "last": 1431.3,
+          "mom_30m_pct": 0.021,
+          "intraday_pct": 4.011,
+          "rsi": 47.1,
+          "vol_factor": 1.55,
+          "score": 1.782
+        }
+      },
+      {
+        "symbol": "CIPLA",
+        "qty": 2,
+        "buy_price": 1453.1,
+        "buy_time": "2026-12-04 11:48:04",
+        "iteration": 6,
+        "score_info": {
+          "last": 1453.1,
+          "mom_30m_pct": 0.214,
+          "intraday_pct": 1.516,
+          "rsi": 45.9,
+          "vol_factor": 2.0,
+          "score": 1.775
+        }
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "qty": 3,
+        "buy_price": 915.7,
+        "buy_time": "2026-12-04 11:48:04",
+        "iteration": 6,
+        "score_info": {
+          "last": 915.7,
+          "mom_30m_pct": 1.071,
+          "intraday_pct": -0.494,
+          "rsi": 45.9,
+          "vol_factor": 0.11,
+          "score": 0.566
         }
       }
     ],
@@ -489,6 +528,69 @@
           "rsi": 72.6,
           "vol_factor": 0.05,
           "score": 1.001
+        }
+      },
+      {
+        "time": "2026-12-04 11:48:03",
+        "iteration": 6,
+        "action": "SELL",
+        "symbol": "ADANIENT",
+        "qty": 1,
+        "price": 2613.0,
+        "buy_price": 2641.6,
+        "pnl": -28.6,
+        "pnl_pct": -1.08,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-04 11:48:04",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "HCLTECH",
+        "qty": 2,
+        "price": 1431.3,
+        "cost": 2862.6,
+        "score": {
+          "last": 1431.3,
+          "mom_30m_pct": 0.021,
+          "intraday_pct": 4.011,
+          "rsi": 47.1,
+          "vol_factor": 1.55,
+          "score": 1.782
+        }
+      },
+      {
+        "time": "2026-12-04 11:48:04",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "CIPLA",
+        "qty": 2,
+        "price": 1453.1,
+        "cost": 2906.2,
+        "score": {
+          "last": 1453.1,
+          "mom_30m_pct": 0.214,
+          "intraday_pct": 1.516,
+          "rsi": 45.9,
+          "vol_factor": 2.0,
+          "score": 1.775
+        }
+      },
+      {
+        "time": "2026-12-04 11:48:04",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "INDUSINDBK",
+        "qty": 3,
+        "price": 915.7,
+        "cost": 2747.1,
+        "score": {
+          "last": 915.7,
+          "mom_30m_pct": 1.071,
+          "intraday_pct": -0.494,
+          "rsi": 45.9,
+          "vol_factor": 0.11,
+          "score": 0.566
         }
       }
     ],
