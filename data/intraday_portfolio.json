@@ -1,5 +1,228 @@
 {
-  "current_day": null,
+  "current_day": {
+    "date": "2026-12-04",
+    "total_iterations": 14,
+    "iterations_run": 2,
+    "iteration_log": [
+      {
+        "iteration": 1,
+        "time": "2026-12-04 10:20:15",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 7600.9,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 3
+      },
+      {
+        "iteration": 2,
+        "time": "2026-12-04 10:31:49",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 14596.6,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 6
+      }
+    ],
+    "invested_today": 14596.600036621094,
+    "realized_pnl_today": 0.0,
+    "open_positions": [
+      {
+        "symbol": "KOTAKBANK",
+        "qty": 5,
+        "buy_price": 530.75,
+        "buy_time": "2026-12-04 10:20:15",
+        "iteration": 1,
+        "score_info": {
+          "last": 530.75,
+          "mom_30m_pct": 2.313,
+          "intraday_pct": 3.199,
+          "rsi": 76.5,
+          "vol_factor": 1.0,
+          "score": 2.929
+        }
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "buy_price": 864.45,
+        "buy_time": "2026-12-04 10:20:15",
+        "iteration": 1,
+        "score_info": {
+          "last": 864.45,
+          "mom_30m_pct": 1.307,
+          "intraday_pct": 0.035,
+          "rsi": 51.9,
+          "vol_factor": 1.0,
+          "score": 1.97
+        }
+      },
+      {
+        "symbol": "INFY",
+        "qty": 2,
+        "buy_price": 1176.9,
+        "buy_time": "2026-12-04 10:20:15",
+        "iteration": 1,
+        "score_info": {
+          "last": 1176.9,
+          "mom_30m_pct": 0.495,
+          "intraday_pct": 1.976,
+          "rsi": 73.1,
+          "vol_factor": 1.0,
+          "score": 1.336
+        }
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "qty": 5,
+        "buy_price": 529.0,
+        "buy_time": "2026-12-04 10:31:49",
+        "iteration": 2,
+        "score_info": {
+          "last": 529.0,
+          "mom_30m_pct": 2.679,
+          "intraday_pct": 2.679,
+          "rsi": 67.9,
+          "vol_factor": 0.16,
+          "score": 3.982
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 2,
+        "buy_price": 1077.9,
+        "buy_time": "2026-12-04 10:31:49",
+        "iteration": 2,
+        "score_info": {
+          "last": 1077.9,
+          "mom_30m_pct": 1.717,
+          "intraday_pct": -0.351,
+          "rsi": 46.7,
+          "vol_factor": 0.06,
+          "score": 1.526
+        }
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "qty": 1,
+        "buy_price": 2194.9,
+        "buy_time": "2026-12-04 10:31:49",
+        "iteration": 2,
+        "score_info": {
+          "last": 2194.9,
+          "mom_30m_pct": 0.665,
+          "intraday_pct": 3.27,
+          "rsi": 47.3,
+          "vol_factor": 0.01,
+          "score": 0.989
+        }
+      }
+    ],
+    "trades": [
+      {
+        "time": "2026-12-04 10:20:15",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "KOTAKBANK",
+        "qty": 5,
+        "price": 530.75,
+        "cost": 2653.75,
+        "score": {
+          "last": 530.75,
+          "mom_30m_pct": 2.313,
+          "intraday_pct": 3.199,
+          "rsi": 76.5,
+          "vol_factor": 1.0,
+          "score": 2.929
+        }
+      },
+      {
+        "time": "2026-12-04 10:20:15",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "price": 864.45,
+        "cost": 2593.35,
+        "score": {
+          "last": 864.45,
+          "mom_30m_pct": 1.307,
+          "intraday_pct": 0.035,
+          "rsi": 51.9,
+          "vol_factor": 1.0,
+          "score": 1.97
+        }
+      },
+      {
+        "time": "2026-12-04 10:20:15",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "INFY",
+        "qty": 2,
+        "price": 1176.9,
+        "cost": 2353.8,
+        "score": {
+          "last": 1176.9,
+          "mom_30m_pct": 0.495,
+          "intraday_pct": 1.976,
+          "rsi": 73.1,
+          "vol_factor": 1.0,
+          "score": 1.336
+        }
+      },
+      {
+        "time": "2026-12-04 10:31:49",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "KOTAKBANK",
+        "qty": 5,
+        "price": 529.0,
+        "cost": 2645.0,
+        "score": {
+          "last": 529.0,
+          "mom_30m_pct": 2.679,
+          "intraday_pct": 2.679,
+          "rsi": 67.9,
+          "vol_factor": 0.16,
+          "score": 3.982
+        }
+      },
+      {
+        "time": "2026-12-04 10:31:49",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 2,
+        "price": 1077.9,
+        "cost": 2155.8,
+        "score": {
+          "last": 1077.9,
+          "mom_30m_pct": 1.717,
+          "intraday_pct": -0.351,
+          "rsi": 46.7,
+          "vol_factor": 0.06,
+          "score": 1.526
+        }
+      },
+      {
+        "time": "2026-12-04 10:31:49",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "HINDUNILVR",
+        "qty": 1,
+        "price": 2194.9,
+        "cost": 2194.9,
+        "score": {
+          "last": 2194.9,
+          "mom_30m_pct": 0.665,
+          "intraday_pct": 3.27,
+          "rsi": 47.3,
+          "vol_factor": 0.01,
+          "score": 0.989
+        }
+      }
+    ],
+    "closed": false
+  },
   "history": [
     {
       "date": "2026-06-03",
