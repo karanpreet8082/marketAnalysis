@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-04",
     "total_iterations": 14,
-    "iterations_run": 2,
+    "iterations_run": 3,
     "iteration_log": [
       {
         "iteration": 1,
@@ -21,9 +21,18 @@
         "invested_today_after": 14596.6,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 6
+      },
+      {
+        "iteration": 3,
+        "time": "2026-12-04 10:53:54",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 22636.25,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 9
       }
     ],
-    "invested_today": 14596.600036621094,
+    "invested_today": 22636.250091552734,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -114,6 +123,51 @@
           "rsi": 47.3,
           "vol_factor": 0.01,
           "score": 0.989
+        }
+      },
+      {
+        "symbol": "ADANIENT",
+        "qty": 1,
+        "buy_price": 2641.6,
+        "buy_time": "2026-12-04 10:53:54",
+        "iteration": 3,
+        "score_info": {
+          "last": 2641.6,
+          "mom_30m_pct": 1.261,
+          "intraday_pct": 2.447,
+          "rsi": 68.7,
+          "vol_factor": 1.01,
+          "score": 2.634
+        }
+      },
+      {
+        "symbol": "COALINDIA",
+        "qty": 7,
+        "buy_price": 391.15,
+        "buy_time": "2026-12-04 10:53:54",
+        "iteration": 3,
+        "score_info": {
+          "last": 391.15,
+          "mom_30m_pct": 0.604,
+          "intraday_pct": 0.166,
+          "rsi": 68.1,
+          "vol_factor": 1.61,
+          "score": 1.564
+        }
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "qty": 5,
+        "buy_price": 532.0,
+        "buy_time": "2026-12-04 10:53:54",
+        "iteration": 3,
+        "score_info": {
+          "last": 532.0,
+          "mom_30m_pct": 0.872,
+          "intraday_pct": 3.261,
+          "rsi": 70.8,
+          "vol_factor": 0.2,
+          "score": 1.491
         }
       }
     ],
@@ -218,6 +272,57 @@
           "rsi": 47.3,
           "vol_factor": 0.01,
           "score": 0.989
+        }
+      },
+      {
+        "time": "2026-12-04 10:53:54",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "ADANIENT",
+        "qty": 1,
+        "price": 2641.6,
+        "cost": 2641.6,
+        "score": {
+          "last": 2641.6,
+          "mom_30m_pct": 1.261,
+          "intraday_pct": 2.447,
+          "rsi": 68.7,
+          "vol_factor": 1.01,
+          "score": 2.634
+        }
+      },
+      {
+        "time": "2026-12-04 10:53:54",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "COALINDIA",
+        "qty": 7,
+        "price": 391.15,
+        "cost": 2738.05,
+        "score": {
+          "last": 391.15,
+          "mom_30m_pct": 0.604,
+          "intraday_pct": 0.166,
+          "rsi": 68.1,
+          "vol_factor": 1.61,
+          "score": 1.564
+        }
+      },
+      {
+        "time": "2026-12-04 10:53:54",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "KOTAKBANK",
+        "qty": 5,
+        "price": 532.0,
+        "cost": 2660.0,
+        "score": {
+          "last": 532.0,
+          "mom_30m_pct": 0.872,
+          "intraday_pct": 3.261,
+          "rsi": 70.8,
+          "vol_factor": 0.2,
+          "score": 1.491
         }
       }
     ],
