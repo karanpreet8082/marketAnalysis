@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-08",
     "total_iterations": 14,
-    "iterations_run": 1,
+    "iterations_run": 2,
     "iteration_log": [
       {
         "iteration": 1,
@@ -12,9 +12,18 @@
         "invested_today_after": 8220.2,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 2
+      },
+      {
+        "iteration": 2,
+        "time": "2026-12-08 01:33:11",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 15832.9,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 5
       }
     ],
-    "invested_today": 8220.199951171875,
+    "invested_today": 15832.89990234375,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -45,6 +54,51 @@
           "rsi": 73.7,
           "vol_factor": 2.0,
           "score": 1.387
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 2,
+        "buy_price": 1080.1,
+        "buy_time": "2026-12-08 01:33:11",
+        "iteration": 2,
+        "score_info": {
+          "last": 1080.1,
+          "mom_30m_pct": 0.615,
+          "intraday_pct": 1.048,
+          "rsi": 73.1,
+          "vol_factor": 1.6,
+          "score": 1.839
+        }
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "qty": 3,
+        "buy_price": 931.5,
+        "buy_time": "2026-12-08 01:33:11",
+        "iteration": 2,
+        "score_info": {
+          "last": 931.5,
+          "mom_30m_pct": 0.129,
+          "intraday_pct": 0.937,
+          "rsi": 63.0,
+          "vol_factor": 2.0,
+          "score": 1.475
+        }
+      },
+      {
+        "symbol": "TCS",
+        "qty": 1,
+        "buy_price": 2658.0,
+        "buy_time": "2026-12-08 01:33:11",
+        "iteration": 2,
+        "score_info": {
+          "last": 2658.0,
+          "mom_30m_pct": 0.019,
+          "intraday_pct": 1.59,
+          "rsi": 51.4,
+          "vol_factor": 1.89,
+          "score": 1.399
         }
       }
     ],
@@ -81,6 +135,57 @@
           "rsi": 73.7,
           "vol_factor": 2.0,
           "score": 1.387
+        }
+      },
+      {
+        "time": "2026-12-08 01:33:11",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 2,
+        "price": 1080.1,
+        "cost": 2160.2,
+        "score": {
+          "last": 1080.1,
+          "mom_30m_pct": 0.615,
+          "intraday_pct": 1.048,
+          "rsi": 73.1,
+          "vol_factor": 1.6,
+          "score": 1.839
+        }
+      },
+      {
+        "time": "2026-12-08 01:33:11",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "INDUSINDBK",
+        "qty": 3,
+        "price": 931.5,
+        "cost": 2794.5,
+        "score": {
+          "last": 931.5,
+          "mom_30m_pct": 0.129,
+          "intraday_pct": 0.937,
+          "rsi": 63.0,
+          "vol_factor": 2.0,
+          "score": 1.475
+        }
+      },
+      {
+        "time": "2026-12-08 01:33:11",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "TCS",
+        "qty": 1,
+        "price": 2658.0,
+        "cost": 2658.0,
+        "score": {
+          "last": 2658.0,
+          "mom_30m_pct": 0.019,
+          "intraday_pct": 1.59,
+          "rsi": 51.4,
+          "vol_factor": 1.89,
+          "score": 1.399
         }
       }
     ],
