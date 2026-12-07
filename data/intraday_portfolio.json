@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-08",
     "total_iterations": 14,
-    "iterations_run": 2,
+    "iterations_run": 3,
     "iteration_log": [
       {
         "iteration": 1,
@@ -21,9 +21,18 @@
         "invested_today_after": 15832.9,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 5
+      },
+      {
+        "iteration": 3,
+        "time": "2026-12-08 02:11:32",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 23582.1,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 7
       }
     ],
-    "invested_today": 15832.89990234375,
+    "invested_today": 23582.099853515625,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -99,6 +108,36 @@
           "rsi": 51.4,
           "vol_factor": 1.89,
           "score": 1.399
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 2,
+        "buy_price": 1080.1,
+        "buy_time": "2026-12-08 02:11:32",
+        "iteration": 3,
+        "score_info": {
+          "last": 1080.1,
+          "mom_30m_pct": 0.615,
+          "intraday_pct": 1.048,
+          "rsi": 73.1,
+          "vol_factor": 1.6,
+          "score": 1.839
+        }
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "qty": 6,
+        "buy_price": 931.5,
+        "buy_time": "2026-12-08 02:11:32",
+        "iteration": 3,
+        "score_info": {
+          "last": 931.5,
+          "mom_30m_pct": 0.129,
+          "intraday_pct": 0.937,
+          "rsi": 63.0,
+          "vol_factor": 2.0,
+          "score": 1.475
         }
       }
     ],
@@ -186,6 +225,40 @@
           "rsi": 51.4,
           "vol_factor": 1.89,
           "score": 1.399
+        }
+      },
+      {
+        "time": "2026-12-08 02:11:32",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 2,
+        "price": 1080.1,
+        "cost": 2160.2,
+        "score": {
+          "last": 1080.1,
+          "mom_30m_pct": 0.615,
+          "intraday_pct": 1.048,
+          "rsi": 73.1,
+          "vol_factor": 1.6,
+          "score": 1.839
+        }
+      },
+      {
+        "time": "2026-12-08 02:11:32",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "INDUSINDBK",
+        "qty": 6,
+        "price": 931.5,
+        "cost": 5589.0,
+        "score": {
+          "last": 931.5,
+          "mom_30m_pct": 0.129,
+          "intraday_pct": 0.937,
+          "rsi": 63.0,
+          "vol_factor": 2.0,
+          "score": 1.475
         }
       }
     ],
