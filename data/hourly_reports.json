@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-10-28 19:03 IST",
+    "budget": 50000.0,
+    "allocated": 49657.22,
+    "positions": 6,
+    "summary": {
+      "total_positions": 6,
+      "total_invested": 49657.22,
+      "cash_reserve": 342.78,
+      "avg_confidence": 0.52,
+      "bucket_allocation": {
+        "conservative": {
+          "amount": 24924.82,
+          "percent": 49.8,
+          "positions": 3
+        },
+        "moderate": {
+          "amount": 17337.4,
+          "percent": 34.7,
+          "positions": 2
+        },
+        "aggressive": {
+          "amount": 7395.0,
+          "percent": 14.8,
+          "positions": 1
+        }
+      },
+      "expected_gain_percent": 6.2,
+      "max_loss_percent": 4.3,
+      "sector_distribution": {
+        "Financial Services": 2,
+        "Basic Materials": 1,
+        "Energy": 1,
+        "Unknown": 1,
+        "Communication Services": 1
+      }
+    }
+  },
+  {
     "timestamp": "2026-10-29 17:14 IST",
     "budget": 50000.0,
     "allocated": 34927.270000000004,
@@ -1782,43 +1820,6 @@
       "sector_distribution": {
         "Unknown": 3,
         "Utilities": 1,
-        "Basic Materials": 1,
-        "Communication Services": 1
-      }
-    }
-  },
-  {
-    "timestamp": "2026-12-07 19:43 IST",
-    "budget": 50000.0,
-    "allocated": 42017.7,
-    "positions": 6,
-    "summary": {
-      "total_positions": 6,
-      "total_invested": 42017.7,
-      "cash_reserve": 7982.3,
-      "avg_confidence": 0.51,
-      "bucket_allocation": {
-        "conservative": {
-          "amount": 24852.1,
-          "percent": 49.7,
-          "positions": 3
-        },
-        "moderate": {
-          "amount": 9904.88,
-          "percent": 19.8,
-          "positions": 1
-        },
-        "aggressive": {
-          "amount": 7260.719999999999,
-          "percent": 14.5,
-          "positions": 2
-        }
-      },
-      "expected_gain_percent": 4.8,
-      "max_loss_percent": 3.4,
-      "sector_distribution": {
-        "Unknown": 2,
-        "Utilities": 2,
         "Basic Materials": 1,
         "Communication Services": 1
       }
