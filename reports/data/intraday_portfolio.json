@@ -1,12 +1,12 @@
 {
   "current_day": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "total_iterations": 14,
     "iterations_run": 1,
     "iteration_log": [
       {
         "iteration": 1,
-        "time": "2026-12-08 23:35:17",
+        "time": "2026-12-09 00:26:00",
         "n_bought": 2,
         "n_sold": 0,
         "invested_today_after": 5378.2,
@@ -21,7 +21,7 @@
         "symbol": "HCLTECH",
         "qty": 1,
         "buy_price": 1554.0,
-        "buy_time": "2026-12-08 23:35:17",
+        "buy_time": "2026-12-09 00:26:00",
         "iteration": 1,
         "score_info": {
           "last": 1554.0,
@@ -36,7 +36,7 @@
         "symbol": "TECHM",
         "qty": 4,
         "buy_price": 956.05,
-        "buy_time": "2026-12-08 23:35:17",
+        "buy_time": "2026-12-09 00:26:00",
         "iteration": 1,
         "score_info": {
           "last": 956.05,
@@ -50,7 +50,7 @@
     ],
     "trades": [
       {
-        "time": "2026-12-08 23:35:17",
+        "time": "2026-12-09 00:26:00",
         "iteration": 1,
         "action": "BUY",
         "symbol": "HCLTECH",
@@ -67,7 +67,7 @@
         }
       },
       {
-        "time": "2026-12-08 23:35:17",
+        "time": "2026-12-09 00:26:00",
         "iteration": 1,
         "action": "BUY",
         "symbol": "TECHM",
@@ -114166,20 +114166,87 @@
       "n_sells": 29,
       "feedback": "Day P&L \u20b9234 on \u20b997355 deployed (0.24%). Worst trade: ITC (P&L \u20b9-3, -0.05%). Consider tighter stop on entries with weaker momentum scores. Profitable day \u2014 keep current parameters.",
       "profitable": true
+    },
+    {
+      "date": "2026-12-08",
+      "iterations_run": 1,
+      "invested": 5378.2,
+      "realized_pnl": 0.0,
+      "pnl_pct": 0.0,
+      "trades": [
+        {
+          "time": "2026-12-08 23:35:17",
+          "iteration": 1,
+          "action": "BUY",
+          "symbol": "HCLTECH",
+          "qty": 1,
+          "price": 1554.0,
+          "cost": 1554.0,
+          "score": {
+            "last": 1554.0,
+            "mom_30m_pct": 0.252,
+            "intraday_pct": 4.365,
+            "rsi": 72.7,
+            "vol_factor": 1.89,
+            "score": 2.579
+          }
+        },
+        {
+          "time": "2026-12-08 23:35:17",
+          "iteration": 1,
+          "action": "BUY",
+          "symbol": "TECHM",
+          "qty": 4,
+          "price": 956.05,
+          "cost": 3824.2,
+          "score": {
+            "last": 956.05,
+            "mom_30m_pct": 0.252,
+            "intraday_pct": 3.073,
+            "rsi": 50.4,
+            "vol_factor": 1.42,
+            "score": 1.714
+          }
+        },
+        {
+          "time": "2026-12-09 00:25:51",
+          "iteration": 2,
+          "action": "SELL",
+          "symbol": "HCLTECH",
+          "qty": 1,
+          "price": 1554.0,
+          "buy_price": 1554.0,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-09 00:25:51",
+          "iteration": 2,
+          "action": "SELL",
+          "symbol": "TECHM",
+          "qty": 4,
+          "price": 956.05,
+          "buy_price": 956.05,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        }
+      ],
+      "n_buys": 2,
+      "n_sells": 2,
+      "feedback": "Day P&L \u20b90 on \u20b95378 deployed (0.00%). Profitable day \u2014 keep current parameters.",
+      "profitable": false
     }
   ],
   "stats": {
-    "total_days": 149,
+    "total_days": 150,
     "winning_days": 68,
     "losing_days": 52,
     "total_realized_pnl": 1296.24,
     "best_day_pnl": 702.7,
     "worst_day_pnl": -905.05,
     "feedback_notes": [
-      {
-        "date": "2026-11-10",
-        "note": "Day P&L \u20b9-0 on \u20b998273 deployed (-0.00%). 22 EOD force-sells contributed \u20b90. Earlier intraday exits (lower take-profit threshold) might have preserved capital. All trades closed flat/positive but cumulative loss \u2014 likely from slippage / odd-lot rounding. Increase per-iteration size."
-      },
       {
         "date": "2026-11-10",
         "note": "Day P&L \u20b90 on \u20b930958 deployed (0.00%). Profitable day \u2014 keep current parameters."
@@ -114295,6 +114362,10 @@
       {
         "date": "2026-12-08",
         "note": "Day P&L \u20b9234 on \u20b997355 deployed (0.24%). Worst trade: ITC (P&L \u20b9-3, -0.05%). Consider tighter stop on entries with weaker momentum scores. Profitable day \u2014 keep current parameters."
+      },
+      {
+        "date": "2026-12-08",
+        "note": "Day P&L \u20b90 on \u20b95378 deployed (0.00%). Profitable day \u2014 keep current parameters."
       }
     ]
   }
