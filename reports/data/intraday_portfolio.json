@@ -1,5 +1,91 @@
 {
-  "current_day": null,
+  "current_day": {
+    "date": "2026-12-08",
+    "total_iterations": 14,
+    "iterations_run": 1,
+    "iteration_log": [
+      {
+        "iteration": 1,
+        "time": "2026-12-08 23:35:17",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 5378.2,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 2
+      }
+    ],
+    "invested_today": 5378.199951171875,
+    "realized_pnl_today": 0.0,
+    "open_positions": [
+      {
+        "symbol": "HCLTECH",
+        "qty": 1,
+        "buy_price": 1554.0,
+        "buy_time": "2026-12-08 23:35:17",
+        "iteration": 1,
+        "score_info": {
+          "last": 1554.0,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 4.365,
+          "rsi": 72.7,
+          "vol_factor": 1.89,
+          "score": 2.579
+        }
+      },
+      {
+        "symbol": "TECHM",
+        "qty": 4,
+        "buy_price": 956.05,
+        "buy_time": "2026-12-08 23:35:17",
+        "iteration": 1,
+        "score_info": {
+          "last": 956.05,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 3.073,
+          "rsi": 50.4,
+          "vol_factor": 1.42,
+          "score": 1.714
+        }
+      }
+    ],
+    "trades": [
+      {
+        "time": "2026-12-08 23:35:17",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "HCLTECH",
+        "qty": 1,
+        "price": 1554.0,
+        "cost": 1554.0,
+        "score": {
+          "last": 1554.0,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 4.365,
+          "rsi": 72.7,
+          "vol_factor": 1.89,
+          "score": 2.579
+        }
+      },
+      {
+        "time": "2026-12-08 23:35:17",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "TECHM",
+        "qty": 4,
+        "price": 956.05,
+        "cost": 3824.2,
+        "score": {
+          "last": 956.05,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 3.073,
+          "rsi": 50.4,
+          "vol_factor": 1.42,
+          "score": 1.714
+        }
+      }
+    ],
+    "closed": false
+  },
   "history": [
     {
       "date": "2026-06-03",
