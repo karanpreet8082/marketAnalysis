@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-09",
     "total_iterations": 14,
-    "iterations_run": 6,
+    "iterations_run": 7,
     "iteration_log": [
       {
         "iteration": 1,
@@ -57,9 +57,18 @@
         "invested_today_after": 37529.15,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 12
+      },
+      {
+        "iteration": 7,
+        "time": "2026-12-09 03:06:35",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 48145.35,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 15
       }
     ],
-    "invested_today": 37529.14971923828,
+    "invested_today": 48145.349670410156,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -240,6 +249,51 @@
           "rsi": 50.4,
           "vol_factor": 1.42,
           "score": 1.714
+        }
+      },
+      {
+        "symbol": "HCLTECH",
+        "qty": 2,
+        "buy_price": 1554.0,
+        "buy_time": "2026-12-09 03:06:35",
+        "iteration": 7,
+        "score_info": {
+          "last": 1554.0,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 4.365,
+          "rsi": 72.7,
+          "vol_factor": 1.89,
+          "score": 2.579
+        }
+      },
+      {
+        "symbol": "TECHM",
+        "qty": 4,
+        "buy_price": 956.05,
+        "buy_time": "2026-12-09 03:06:35",
+        "iteration": 7,
+        "score_info": {
+          "last": 956.05,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 3.073,
+          "rsi": 50.4,
+          "vol_factor": 1.42,
+          "score": 1.714
+        }
+      },
+      {
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "buy_price": 3684.0,
+        "buy_time": "2026-12-09 03:06:35",
+        "iteration": 7,
+        "score_info": {
+          "last": 3684.0,
+          "mom_30m_pct": 0.338,
+          "intraday_pct": 0.343,
+          "rsi": 58.0,
+          "vol_factor": 2.0,
+          "score": 1.61
         }
       }
     ],
@@ -446,6 +500,57 @@
           "rsi": 50.4,
           "vol_factor": 1.42,
           "score": 1.714
+        }
+      },
+      {
+        "time": "2026-12-09 03:06:35",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "HCLTECH",
+        "qty": 2,
+        "price": 1554.0,
+        "cost": 3108.0,
+        "score": {
+          "last": 1554.0,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 4.365,
+          "rsi": 72.7,
+          "vol_factor": 1.89,
+          "score": 2.579
+        }
+      },
+      {
+        "time": "2026-12-09 03:06:35",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "TECHM",
+        "qty": 4,
+        "price": 956.05,
+        "cost": 3824.2,
+        "score": {
+          "last": 956.05,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 3.073,
+          "rsi": 50.4,
+          "vol_factor": 1.42,
+          "score": 1.714
+        }
+      },
+      {
+        "time": "2026-12-09 03:06:35",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "price": 3684.0,
+        "cost": 3684.0,
+        "score": {
+          "last": 3684.0,
+          "mom_30m_pct": 0.338,
+          "intraday_pct": 0.343,
+          "rsi": 58.0,
+          "vol_factor": 2.0,
+          "score": 1.61
         }
       }
     ],
