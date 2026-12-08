@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-08",
     "total_iterations": 14,
-    "iterations_run": 8,
+    "iterations_run": 10,
     "iteration_log": [
       {
         "iteration": 1,
@@ -75,9 +75,27 @@
         "invested_today_after": 64986.1,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 18
+      },
+      {
+        "iteration": 9,
+        "time": "2026-12-08 20:26:14",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 70364.3,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 20
+      },
+      {
+        "iteration": 10,
+        "time": "2026-12-08 20:46:11",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 76340.45,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 22
       }
     ],
-    "invested_today": 64986.099609375,
+    "invested_today": 76340.44952392578,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -348,6 +366,66 @@
           "rsi": 63.0,
           "vol_factor": 2.0,
           "score": 1.475
+        }
+      },
+      {
+        "symbol": "HCLTECH",
+        "qty": 1,
+        "buy_price": 1554.0,
+        "buy_time": "2026-12-08 20:26:14",
+        "iteration": 9,
+        "score_info": {
+          "last": 1554.0,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 4.365,
+          "rsi": 72.7,
+          "vol_factor": 1.89,
+          "score": 2.579
+        }
+      },
+      {
+        "symbol": "TECHM",
+        "qty": 4,
+        "buy_price": 956.05,
+        "buy_time": "2026-12-08 20:26:14",
+        "iteration": 9,
+        "score_info": {
+          "last": 956.05,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 3.073,
+          "rsi": 50.4,
+          "vol_factor": 1.42,
+          "score": 1.714
+        }
+      },
+      {
+        "symbol": "HCLTECH",
+        "qty": 2,
+        "buy_price": 1554.0,
+        "buy_time": "2026-12-08 20:46:11",
+        "iteration": 10,
+        "score_info": {
+          "last": 1554.0,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 4.365,
+          "rsi": 72.7,
+          "vol_factor": 1.89,
+          "score": 2.579
+        }
+      },
+      {
+        "symbol": "TECHM",
+        "qty": 3,
+        "buy_price": 956.05,
+        "buy_time": "2026-12-08 20:46:11",
+        "iteration": 10,
+        "score_info": {
+          "last": 956.05,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 3.073,
+          "rsi": 50.4,
+          "vol_factor": 1.42,
+          "score": 1.714
         }
       }
     ],
@@ -656,6 +734,74 @@
           "rsi": 63.0,
           "vol_factor": 2.0,
           "score": 1.475
+        }
+      },
+      {
+        "time": "2026-12-08 20:26:14",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "HCLTECH",
+        "qty": 1,
+        "price": 1554.0,
+        "cost": 1554.0,
+        "score": {
+          "last": 1554.0,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 4.365,
+          "rsi": 72.7,
+          "vol_factor": 1.89,
+          "score": 2.579
+        }
+      },
+      {
+        "time": "2026-12-08 20:26:14",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "TECHM",
+        "qty": 4,
+        "price": 956.05,
+        "cost": 3824.2,
+        "score": {
+          "last": 956.05,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 3.073,
+          "rsi": 50.4,
+          "vol_factor": 1.42,
+          "score": 1.714
+        }
+      },
+      {
+        "time": "2026-12-08 20:46:11",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "HCLTECH",
+        "qty": 2,
+        "price": 1554.0,
+        "cost": 3108.0,
+        "score": {
+          "last": 1554.0,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 4.365,
+          "rsi": 72.7,
+          "vol_factor": 1.89,
+          "score": 2.579
+        }
+      },
+      {
+        "time": "2026-12-08 20:46:11",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "TECHM",
+        "qty": 3,
+        "price": 956.05,
+        "cost": 2868.15,
+        "score": {
+          "last": 956.05,
+          "mom_30m_pct": 0.252,
+          "intraday_pct": 3.073,
+          "rsi": 50.4,
+          "vol_factor": 1.42,
+          "score": 1.714
         }
       }
     ],
