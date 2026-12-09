@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-10",
     "total_iterations": 14,
-    "iterations_run": 8,
+    "iterations_run": 7,
     "iteration_log": [
       {
         "iteration": 1,
@@ -66,18 +66,9 @@
         "invested_today_after": 53629.1,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 19
-      },
-      {
-        "iteration": 8,
-        "time": "2026-12-10 05:13:49",
-        "n_bought": 3,
-        "n_sold": 0,
-        "invested_today_after": 62284.6,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 22
       }
     ],
-    "invested_today": 62284.600036621094,
+    "invested_today": 53629.100036621094,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -356,51 +347,6 @@
         "buy_price": 3290.0,
         "buy_time": "2026-12-10 04:59:23",
         "iteration": 7,
-        "score_info": {
-          "last": 3290.0,
-          "mom_30m_pct": 0.738,
-          "intraday_pct": -0.097,
-          "rsi": 68.8,
-          "vol_factor": 1.68,
-          "score": 1.756
-        }
-      },
-      {
-        "symbol": "HCLTECH",
-        "qty": 1,
-        "buy_price": 1602.0,
-        "buy_time": "2026-12-10 05:13:49",
-        "iteration": 8,
-        "score_info": {
-          "last": 1602.0,
-          "mom_30m_pct": 0.319,
-          "intraday_pct": 3.488,
-          "rsi": 71.5,
-          "vol_factor": 1.92,
-          "score": 2.447
-        }
-      },
-      {
-        "symbol": "INFY",
-        "qty": 3,
-        "buy_price": 1254.5,
-        "buy_time": "2026-12-10 05:13:49",
-        "iteration": 8,
-        "score_info": {
-          "last": 1254.5,
-          "mom_30m_pct": 0.392,
-          "intraday_pct": 2.116,
-          "rsi": 50.0,
-          "vol_factor": 2.0,
-          "score": 2.223
-        }
-      },
-      {
-        "symbol": "TRENT",
-        "qty": 1,
-        "buy_price": 3290.0,
-        "buy_time": "2026-12-10 05:13:49",
-        "iteration": 8,
         "score_info": {
           "last": 3290.0,
           "mom_30m_pct": 0.738,
@@ -721,57 +667,6 @@
       {
         "time": "2026-12-10 04:59:23",
         "iteration": 7,
-        "action": "BUY",
-        "symbol": "TRENT",
-        "qty": 1,
-        "price": 3290.0,
-        "cost": 3290.0,
-        "score": {
-          "last": 3290.0,
-          "mom_30m_pct": 0.738,
-          "intraday_pct": -0.097,
-          "rsi": 68.8,
-          "vol_factor": 1.68,
-          "score": 1.756
-        }
-      },
-      {
-        "time": "2026-12-10 05:13:49",
-        "iteration": 8,
-        "action": "BUY",
-        "symbol": "HCLTECH",
-        "qty": 1,
-        "price": 1602.0,
-        "cost": 1602.0,
-        "score": {
-          "last": 1602.0,
-          "mom_30m_pct": 0.319,
-          "intraday_pct": 3.488,
-          "rsi": 71.5,
-          "vol_factor": 1.92,
-          "score": 2.447
-        }
-      },
-      {
-        "time": "2026-12-10 05:13:49",
-        "iteration": 8,
-        "action": "BUY",
-        "symbol": "INFY",
-        "qty": 3,
-        "price": 1254.5,
-        "cost": 3763.5,
-        "score": {
-          "last": 1254.5,
-          "mom_30m_pct": 0.392,
-          "intraday_pct": 2.116,
-          "rsi": 50.0,
-          "vol_factor": 2.0,
-          "score": 2.223
-        }
-      },
-      {
-        "time": "2026-12-10 05:13:49",
-        "iteration": 8,
         "action": "BUY",
         "symbol": "TRENT",
         "qty": 1,
