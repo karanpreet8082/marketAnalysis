@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-11",
     "total_iterations": 14,
-    "iterations_run": 8,
+    "iterations_run": 9,
     "iteration_log": [
       {
         "iteration": 1,
@@ -75,9 +75,18 @@
         "invested_today_after": 63103.4,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 16
+      },
+      {
+        "iteration": 9,
+        "time": "2026-12-11 05:27:56",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 71213.2,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 18
       }
     ],
-    "invested_today": 63103.400390625,
+    "invested_today": 71213.20043945312,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -311,6 +320,36 @@
         "buy_price": 5650.0,
         "buy_time": "2026-12-11 04:49:39",
         "iteration": 8,
+        "score_info": {
+          "last": 5650.0,
+          "mom_30m_pct": 0.284,
+          "intraday_pct": -0.318,
+          "rsi": 52.0,
+          "vol_factor": 1.98,
+          "score": 1.311
+        }
+      },
+      {
+        "symbol": "INFY",
+        "qty": 2,
+        "buy_price": 1229.9,
+        "buy_time": "2026-12-11 05:27:56",
+        "iteration": 9,
+        "score_info": {
+          "last": 1229.9,
+          "mom_30m_pct": 0.269,
+          "intraday_pct": 0.466,
+          "rsi": 56.5,
+          "vol_factor": 2.0,
+          "score": 1.543
+        }
+      },
+      {
+        "symbol": "INDIGO",
+        "qty": 1,
+        "buy_price": 5650.0,
+        "buy_time": "2026-12-11 05:27:56",
+        "iteration": 9,
         "score_info": {
           "last": 5650.0,
           "mom_30m_pct": 0.284,
@@ -580,6 +619,40 @@
       {
         "time": "2026-12-11 04:49:39",
         "iteration": 8,
+        "action": "BUY",
+        "symbol": "INDIGO",
+        "qty": 1,
+        "price": 5650.0,
+        "cost": 5650.0,
+        "score": {
+          "last": 5650.0,
+          "mom_30m_pct": 0.284,
+          "intraday_pct": -0.318,
+          "rsi": 52.0,
+          "vol_factor": 1.98,
+          "score": 1.311
+        }
+      },
+      {
+        "time": "2026-12-11 05:27:56",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "INFY",
+        "qty": 2,
+        "price": 1229.9,
+        "cost": 2459.8,
+        "score": {
+          "last": 1229.9,
+          "mom_30m_pct": 0.269,
+          "intraday_pct": 0.466,
+          "rsi": 56.5,
+          "vol_factor": 2.0,
+          "score": 1.543
+        }
+      },
+      {
+        "time": "2026-12-11 05:27:56",
+        "iteration": 9,
         "action": "BUY",
         "symbol": "INDIGO",
         "qty": 1,
