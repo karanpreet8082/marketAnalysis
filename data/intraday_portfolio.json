@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-12",
     "total_iterations": 14,
-    "iterations_run": 9,
+    "iterations_run": 11,
     "iteration_log": [
       {
         "iteration": 1,
@@ -84,9 +84,27 @@
         "invested_today_after": 65849.2,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 18
+      },
+      {
+        "iteration": 10,
+        "time": "2026-12-12 06:19:13",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 76473.6,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 20
+      },
+      {
+        "iteration": 11,
+        "time": "2026-12-12 07:04:22",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 86972.2,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 23
       }
     ],
-    "invested_today": 65849.19946289062,
+    "invested_today": 86972.19921875,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -357,6 +375,81 @@
           "rsi": 54.3,
           "vol_factor": 2.0,
           "score": 1.943
+        }
+      },
+      {
+        "symbol": "M&M",
+        "qty": 2,
+        "buy_price": 3480.2,
+        "buy_time": "2026-12-12 06:19:13",
+        "iteration": 10,
+        "score_info": {
+          "last": 3480.2,
+          "mom_30m_pct": 0.595,
+          "intraday_pct": 2.14,
+          "rsi": 69.6,
+          "vol_factor": 1.49,
+          "score": 2.029
+        }
+      },
+      {
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "buy_price": 3664.0,
+        "buy_time": "2026-12-12 06:19:13",
+        "iteration": 10,
+        "score_info": {
+          "last": 3664.0,
+          "mom_30m_pct": 0.331,
+          "intraday_pct": 1.487,
+          "rsi": 54.3,
+          "vol_factor": 2.0,
+          "score": 1.943
+        }
+      },
+      {
+        "symbol": "M&M",
+        "qty": 1,
+        "buy_price": 3480.2,
+        "buy_time": "2026-12-12 07:04:22",
+        "iteration": 11,
+        "score_info": {
+          "last": 3480.2,
+          "mom_30m_pct": 0.595,
+          "intraday_pct": 2.14,
+          "rsi": 69.6,
+          "vol_factor": 1.49,
+          "score": 2.029
+        }
+      },
+      {
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "buy_price": 3664.0,
+        "buy_time": "2026-12-12 07:04:22",
+        "iteration": 11,
+        "score_info": {
+          "last": 3664.0,
+          "mom_30m_pct": 0.331,
+          "intraday_pct": 1.487,
+          "rsi": 54.3,
+          "vol_factor": 2.0,
+          "score": 1.943
+        }
+      },
+      {
+        "symbol": "ICICIBANK",
+        "qty": 2,
+        "buy_price": 1677.2,
+        "buy_time": "2026-12-12 07:04:22",
+        "iteration": 11,
+        "score_info": {
+          "last": 1677.2,
+          "mom_30m_pct": 0.299,
+          "intraday_pct": 1.525,
+          "rsi": 57.9,
+          "vol_factor": 2.0,
+          "score": 1.906
         }
       }
     ],
@@ -665,6 +758,91 @@
           "rsi": 54.3,
           "vol_factor": 2.0,
           "score": 1.943
+        }
+      },
+      {
+        "time": "2026-12-12 06:19:13",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "M&M",
+        "qty": 2,
+        "price": 3480.2,
+        "cost": 6960.4,
+        "score": {
+          "last": 3480.2,
+          "mom_30m_pct": 0.595,
+          "intraday_pct": 2.14,
+          "rsi": 69.6,
+          "vol_factor": 1.49,
+          "score": 2.029
+        }
+      },
+      {
+        "time": "2026-12-12 06:19:13",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "price": 3664.0,
+        "cost": 3664.0,
+        "score": {
+          "last": 3664.0,
+          "mom_30m_pct": 0.331,
+          "intraday_pct": 1.487,
+          "rsi": 54.3,
+          "vol_factor": 2.0,
+          "score": 1.943
+        }
+      },
+      {
+        "time": "2026-12-12 07:04:22",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "M&M",
+        "qty": 1,
+        "price": 3480.2,
+        "cost": 3480.2,
+        "score": {
+          "last": 3480.2,
+          "mom_30m_pct": 0.595,
+          "intraday_pct": 2.14,
+          "rsi": 69.6,
+          "vol_factor": 1.49,
+          "score": 2.029
+        }
+      },
+      {
+        "time": "2026-12-12 07:04:22",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "price": 3664.0,
+        "cost": 3664.0,
+        "score": {
+          "last": 3664.0,
+          "mom_30m_pct": 0.331,
+          "intraday_pct": 1.487,
+          "rsi": 54.3,
+          "vol_factor": 2.0,
+          "score": 1.943
+        }
+      },
+      {
+        "time": "2026-12-12 07:04:22",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "ICICIBANK",
+        "qty": 2,
+        "price": 1677.2,
+        "cost": 3354.4,
+        "score": {
+          "last": 1677.2,
+          "mom_30m_pct": 0.299,
+          "intraday_pct": 1.525,
+          "rsi": 57.9,
+          "vol_factor": 2.0,
+          "score": 1.906
         }
       }
     ],
