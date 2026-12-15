@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-15",
     "total_iterations": 14,
-    "iterations_run": 12,
+    "iterations_run": 13,
     "iteration_log": [
       {
         "iteration": 1,
@@ -111,10 +111,19 @@
         "invested_today_after": 95557.8,
         "realized_pnl_today_after": -71.8,
         "open_positions_after": 30
+      },
+      {
+        "iteration": 13,
+        "time": "2026-12-15 12:19:15",
+        "n_bought": 2,
+        "n_sold": 1,
+        "invested_today_after": 99122.1,
+        "realized_pnl_today_after": -47.35,
+        "open_positions_after": 31
       }
     ],
-    "invested_today": 95557.80081176758,
-    "realized_pnl_today": -71.80012207031245,
+    "invested_today": 99122.1008605957,
+    "realized_pnl_today": -47.350158691406136,
     "open_positions": [
       {
         "symbol": "BHARTIARTL",
@@ -507,21 +516,6 @@
         }
       },
       {
-        "symbol": "TECHM",
-        "qty": 3,
-        "buy_price": 962.4,
-        "buy_time": "2026-12-15 09:32:00",
-        "iteration": 10,
-        "score_info": {
-          "last": 962.4,
-          "mom_30m_pct": 1.305,
-          "intraday_pct": 0.801,
-          "rsi": 58.6,
-          "vol_factor": 0.57,
-          "score": 1.766
-        }
-      },
-      {
         "symbol": "TATAPOWER",
         "qty": 9,
         "buy_price": 328.7,
@@ -564,6 +558,36 @@
           "rsi": 74.3,
           "vol_factor": 1.82,
           "score": 1.51
+        }
+      },
+      {
+        "symbol": "HAVELLS",
+        "qty": 1,
+        "buy_price": 1095.0,
+        "buy_time": "2026-12-15 12:19:15",
+        "iteration": 13,
+        "score_info": {
+          "last": 1095.0,
+          "mom_30m_pct": 0.128,
+          "intraday_pct": 0.137,
+          "rsi": 54.9,
+          "vol_factor": 2.0,
+          "score": 1.233
+        }
+      },
+      {
+        "symbol": "ADANIENT",
+        "qty": 1,
+        "buy_price": 2469.3,
+        "buy_time": "2026-12-15 12:19:15",
+        "iteration": 13,
+        "score_info": {
+          "last": 2469.3,
+          "mom_30m_pct": -0.045,
+          "intraday_pct": 0.053,
+          "rsi": 56.4,
+          "vol_factor": 1.25,
+          "score": 0.204
         }
       }
     ],
@@ -1134,6 +1158,52 @@
           "rsi": 74.3,
           "vol_factor": 1.82,
           "score": 1.51
+        }
+      },
+      {
+        "time": "2026-12-15 12:19:15",
+        "iteration": 13,
+        "action": "SELL",
+        "symbol": "TECHM",
+        "qty": 3,
+        "price": 970.55,
+        "buy_price": 962.4,
+        "pnl": 24.45,
+        "pnl_pct": 0.85,
+        "reason": "TAKE_PROFIT"
+      },
+      {
+        "time": "2026-12-15 12:19:15",
+        "iteration": 13,
+        "action": "BUY",
+        "symbol": "HAVELLS",
+        "qty": 1,
+        "price": 1095.0,
+        "cost": 1095.0,
+        "score": {
+          "last": 1095.0,
+          "mom_30m_pct": 0.128,
+          "intraday_pct": 0.137,
+          "rsi": 54.9,
+          "vol_factor": 2.0,
+          "score": 1.233
+        }
+      },
+      {
+        "time": "2026-12-15 12:19:15",
+        "iteration": 13,
+        "action": "BUY",
+        "symbol": "ADANIENT",
+        "qty": 1,
+        "price": 2469.3,
+        "cost": 2469.3,
+        "score": {
+          "last": 2469.3,
+          "mom_30m_pct": -0.045,
+          "intraday_pct": 0.053,
+          "rsi": 56.4,
+          "vol_factor": 1.25,
+          "score": 0.204
         }
       }
     ],
