@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-15",
     "total_iterations": 14,
-    "iterations_run": 9,
+    "iterations_run": 10,
     "iteration_log": [
       {
         "iteration": 1,
@@ -84,9 +84,18 @@
         "invested_today_after": 73860.3,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 26
+      },
+      {
+        "iteration": 10,
+        "time": "2026-12-15 09:32:00",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 81519.3,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 29
       }
     ],
-    "invested_today": 73860.30087280273,
+    "invested_today": 81519.30099487305,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -477,6 +486,51 @@
           "rsi": 69.1,
           "vol_factor": 1.98,
           "score": 1.422
+        }
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "qty": 2,
+        "buy_price": 999.4,
+        "buy_time": "2026-12-15 09:32:00",
+        "iteration": 10,
+        "score_info": {
+          "last": 999.4,
+          "mom_30m_pct": 1.606,
+          "intraday_pct": 1.195,
+          "rsi": 73.9,
+          "vol_factor": 0.22,
+          "score": 1.992
+        }
+      },
+      {
+        "symbol": "TECHM",
+        "qty": 3,
+        "buy_price": 962.4,
+        "buy_time": "2026-12-15 09:32:00",
+        "iteration": 10,
+        "score_info": {
+          "last": 962.4,
+          "mom_30m_pct": 1.305,
+          "intraday_pct": 0.801,
+          "rsi": 58.6,
+          "vol_factor": 0.57,
+          "score": 1.766
+        }
+      },
+      {
+        "symbol": "DRREDDY",
+        "qty": 2,
+        "buy_price": 1386.5,
+        "buy_time": "2026-12-15 09:32:00",
+        "iteration": 10,
+        "score_info": {
+          "last": 1386.5,
+          "mom_30m_pct": 1.478,
+          "intraday_pct": 0.792,
+          "rsi": 70.2,
+          "vol_factor": 0.1,
+          "score": 1.56
         }
       }
     ],
@@ -921,6 +975,57 @@
           "rsi": 69.1,
           "vol_factor": 1.98,
           "score": 1.422
+        }
+      },
+      {
+        "time": "2026-12-15 09:32:00",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "INDUSINDBK",
+        "qty": 2,
+        "price": 999.4,
+        "cost": 1998.8,
+        "score": {
+          "last": 999.4,
+          "mom_30m_pct": 1.606,
+          "intraday_pct": 1.195,
+          "rsi": 73.9,
+          "vol_factor": 0.22,
+          "score": 1.992
+        }
+      },
+      {
+        "time": "2026-12-15 09:32:00",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "TECHM",
+        "qty": 3,
+        "price": 962.4,
+        "cost": 2887.2,
+        "score": {
+          "last": 962.4,
+          "mom_30m_pct": 1.305,
+          "intraday_pct": 0.801,
+          "rsi": 58.6,
+          "vol_factor": 0.57,
+          "score": 1.766
+        }
+      },
+      {
+        "time": "2026-12-15 09:32:00",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "DRREDDY",
+        "qty": 2,
+        "price": 1386.5,
+        "cost": 2773.0,
+        "score": {
+          "last": 1386.5,
+          "mom_30m_pct": 1.478,
+          "intraday_pct": 0.792,
+          "rsi": 70.2,
+          "vol_factor": 0.1,
+          "score": 1.56
         }
       }
     ],
