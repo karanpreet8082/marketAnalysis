@@ -1,5 +1,41 @@
 [
   {
+    "timestamp": "2026-11-09 19:48 IST",
+    "budget": 50000.0,
+    "allocated": 48897.20999999999,
+    "positions": 8,
+    "summary": {
+      "total_positions": 8,
+      "total_invested": 48897.21,
+      "cash_reserve": 1102.79,
+      "avg_confidence": 0.52,
+      "bucket_allocation": {
+        "conservative": {
+          "amount": 24982.55,
+          "percent": 50.0,
+          "positions": 3
+        },
+        "moderate": {
+          "amount": 16527.52,
+          "percent": 33.1,
+          "positions": 3
+        },
+        "aggressive": {
+          "amount": 7387.139999999999,
+          "percent": 14.8,
+          "positions": 2
+        }
+      },
+      "expected_gain_percent": 6.9,
+      "max_loss_percent": 4.9,
+      "sector_distribution": {
+        "Unknown": 5,
+        "Financial Services": 2,
+        "Communication Services": 1
+      }
+    }
+  },
+  {
     "timestamp": "2026-11-09 22:22 IST",
     "budget": 50000.0,
     "allocated": 48897.20999999999,
@@ -1754,43 +1790,6 @@
         "Basic Materials": 1,
         "Financial Services": 1,
         "Communication Services": 1
-      }
-    }
-  },
-  {
-    "timestamp": "2026-12-15 12:31 IST",
-    "budget": 50000.0,
-    "allocated": 49695.49,
-    "positions": 8,
-    "summary": {
-      "total_positions": 8,
-      "total_invested": 49695.49,
-      "cash_reserve": 304.51,
-      "avg_confidence": 0.52,
-      "bucket_allocation": {
-        "conservative": {
-          "amount": 25031.359999999997,
-          "percent": 50.1,
-          "positions": 3
-        },
-        "moderate": {
-          "amount": 17334.67,
-          "percent": 34.7,
-          "positions": 3
-        },
-        "aggressive": {
-          "amount": 7329.46,
-          "percent": 14.7,
-          "positions": 2
-        }
-      },
-      "expected_gain_percent": 5.6,
-      "max_loss_percent": 4.0,
-      "sector_distribution": {
-        "Unknown": 4,
-        "Basic Materials": 1,
-        "Financial Services": 2,
-        "Consumer Defensive": 1
       }
     }
   }
