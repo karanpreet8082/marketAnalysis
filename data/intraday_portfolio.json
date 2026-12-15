@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-15",
     "total_iterations": 14,
-    "iterations_run": 10,
+    "iterations_run": 11,
     "iteration_log": [
       {
         "iteration": 1,
@@ -93,10 +93,19 @@
         "invested_today_after": 81519.3,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 29
+      },
+      {
+        "iteration": 11,
+        "time": "2026-12-15 10:44:43",
+        "n_bought": 2,
+        "n_sold": 2,
+        "invested_today_after": 87648.6,
+        "realized_pnl_today_after": -71.8,
+        "open_positions_after": 29
       }
     ],
-    "invested_today": 81519.30099487305,
-    "realized_pnl_today": 0.0,
+    "invested_today": 87648.60110473633,
+    "realized_pnl_today": -71.80012207031245,
     "open_positions": [
       {
         "symbol": "BHARTIARTL",
@@ -489,21 +498,6 @@
         }
       },
       {
-        "symbol": "INDUSINDBK",
-        "qty": 2,
-        "buy_price": 999.4,
-        "buy_time": "2026-12-15 09:32:00",
-        "iteration": 10,
-        "score_info": {
-          "last": 999.4,
-          "mom_30m_pct": 1.606,
-          "intraday_pct": 1.195,
-          "rsi": 73.9,
-          "vol_factor": 0.22,
-          "score": 1.992
-        }
-      },
-      {
         "symbol": "TECHM",
         "qty": 3,
         "buy_price": 962.4,
@@ -519,18 +513,33 @@
         }
       },
       {
-        "symbol": "DRREDDY",
-        "qty": 2,
-        "buy_price": 1386.5,
-        "buy_time": "2026-12-15 09:32:00",
-        "iteration": 10,
+        "symbol": "TATAPOWER",
+        "qty": 9,
+        "buy_price": 328.7,
+        "buy_time": "2026-12-15 10:44:43",
+        "iteration": 11,
         "score_info": {
-          "last": 1386.5,
-          "mom_30m_pct": 1.478,
-          "intraday_pct": 0.792,
-          "rsi": 70.2,
-          "vol_factor": 0.1,
-          "score": 1.56
+          "last": 328.7,
+          "mom_30m_pct": 1.045,
+          "intraday_pct": 0.474,
+          "rsi": 74.3,
+          "vol_factor": 1.21,
+          "score": 1.917
+        }
+      },
+      {
+        "symbol": "POWERGRID",
+        "qty": 12,
+        "buy_price": 264.25,
+        "buy_time": "2026-12-15 10:44:43",
+        "iteration": 11,
+        "score_info": {
+          "last": 264.25,
+          "mom_30m_pct": 0.057,
+          "intraday_pct": -0.658,
+          "rsi": 34.7,
+          "vol_factor": 2.0,
+          "score": 0.888
         }
       }
     ],
@@ -1026,6 +1035,64 @@
           "rsi": 70.2,
           "vol_factor": 0.1,
           "score": 1.56
+        }
+      },
+      {
+        "time": "2026-12-15 10:44:43",
+        "iteration": 11,
+        "action": "SELL",
+        "symbol": "INDUSINDBK",
+        "qty": 2,
+        "price": 980.8,
+        "buy_price": 999.4,
+        "pnl": -37.2,
+        "pnl_pct": -1.86,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-15 10:44:43",
+        "iteration": 11,
+        "action": "SELL",
+        "symbol": "DRREDDY",
+        "qty": 2,
+        "price": 1369.2,
+        "buy_price": 1386.5,
+        "pnl": -34.6,
+        "pnl_pct": -1.25,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-15 10:44:43",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "TATAPOWER",
+        "qty": 9,
+        "price": 328.7,
+        "cost": 2958.3,
+        "score": {
+          "last": 328.7,
+          "mom_30m_pct": 1.045,
+          "intraday_pct": 0.474,
+          "rsi": 74.3,
+          "vol_factor": 1.21,
+          "score": 1.917
+        }
+      },
+      {
+        "time": "2026-12-15 10:44:43",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 12,
+        "price": 264.25,
+        "cost": 3171.0,
+        "score": {
+          "last": 264.25,
+          "mom_30m_pct": 0.057,
+          "intraday_pct": -0.658,
+          "rsi": 34.7,
+          "vol_factor": 2.0,
+          "score": 0.888
         }
       }
     ],
