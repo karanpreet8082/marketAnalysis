@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-15",
     "total_iterations": 14,
-    "iterations_run": 7,
+    "iterations_run": 8,
     "iteration_log": [
       {
         "iteration": 1,
@@ -66,9 +66,18 @@
         "invested_today_after": 56575.1,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 20
+      },
+      {
+        "iteration": 8,
+        "time": "2026-12-15 07:57:16",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 65217.7,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 23
       }
     ],
-    "invested_today": 56575.100677490234,
+    "invested_today": 65217.700775146484,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -362,6 +371,51 @@
         "buy_price": 387.1,
         "buy_time": "2026-12-15 06:51:44",
         "iteration": 7,
+        "score_info": {
+          "last": 387.1,
+          "mom_30m_pct": 0.337,
+          "intraday_pct": -0.206,
+          "rsi": 69.1,
+          "vol_factor": 1.98,
+          "score": 1.422
+        }
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "qty": 1,
+        "buy_price": 2009.8,
+        "buy_time": "2026-12-15 07:57:16",
+        "iteration": 8,
+        "score_info": {
+          "last": 2009.8,
+          "mom_30m_pct": 0.309,
+          "intraday_pct": 0.455,
+          "rsi": 68.6,
+          "vol_factor": 2.0,
+          "score": 1.601
+        }
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "qty": 1,
+        "buy_price": 1987.6,
+        "buy_time": "2026-12-15 07:57:16",
+        "iteration": 8,
+        "score_info": {
+          "last": 1987.6,
+          "mom_30m_pct": 0.394,
+          "intraday_pct": 0.151,
+          "rsi": 66.9,
+          "vol_factor": 1.94,
+          "score": 1.573
+        }
+      },
+      {
+        "symbol": "COALINDIA",
+        "qty": 12,
+        "buy_price": 387.1,
+        "buy_time": "2026-12-15 07:57:16",
+        "iteration": 8,
         "score_info": {
           "last": 387.1,
           "mom_30m_pct": 0.337,
@@ -699,6 +753,57 @@
       {
         "time": "2026-12-15 06:51:44",
         "iteration": 7,
+        "action": "BUY",
+        "symbol": "COALINDIA",
+        "qty": 12,
+        "price": 387.1,
+        "cost": 4645.2,
+        "score": {
+          "last": 387.1,
+          "mom_30m_pct": 0.337,
+          "intraday_pct": -0.206,
+          "rsi": 69.1,
+          "vol_factor": 1.98,
+          "score": 1.422
+        }
+      },
+      {
+        "time": "2026-12-15 07:57:16",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "BHARTIARTL",
+        "qty": 1,
+        "price": 2009.8,
+        "cost": 2009.8,
+        "score": {
+          "last": 2009.8,
+          "mom_30m_pct": 0.309,
+          "intraday_pct": 0.455,
+          "rsi": 68.6,
+          "vol_factor": 2.0,
+          "score": 1.601
+        }
+      },
+      {
+        "time": "2026-12-15 07:57:16",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "SUNPHARMA",
+        "qty": 1,
+        "price": 1987.6,
+        "cost": 1987.6,
+        "score": {
+          "last": 1987.6,
+          "mom_30m_pct": 0.394,
+          "intraday_pct": 0.151,
+          "rsi": 66.9,
+          "vol_factor": 1.94,
+          "score": 1.573
+        }
+      },
+      {
+        "time": "2026-12-15 07:57:16",
+        "iteration": 8,
         "action": "BUY",
         "symbol": "COALINDIA",
         "qty": 12,
