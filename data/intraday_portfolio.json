@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-16",
     "total_iterations": 14,
-    "iterations_run": 11,
+    "iterations_run": 12,
     "iteration_log": [
       {
         "iteration": 1,
@@ -102,9 +102,18 @@
         "invested_today_after": 82357.4,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 21
+      },
+      {
+        "iteration": 12,
+        "time": "2026-12-16 09:28:13",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 98374.7,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 24
       }
     ],
-    "invested_today": 82357.40124511719,
+    "invested_today": 98374.70153808594,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -420,6 +429,51 @@
           "rsi": 60.1,
           "vol_factor": 2.0,
           "score": 1.877
+        }
+      },
+      {
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "buy_price": 3794.0,
+        "buy_time": "2026-12-16 09:28:13",
+        "iteration": 12,
+        "score_info": {
+          "last": 3794.0,
+          "mom_30m_pct": 2.615,
+          "intraday_pct": 2.916,
+          "rsi": 76.0,
+          "vol_factor": 2.0,
+          "score": 4.298
+        }
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "qty": 6,
+        "buy_price": 1322.3,
+        "buy_time": "2026-12-16 09:28:13",
+        "iteration": 12,
+        "score_info": {
+          "last": 1322.3,
+          "mom_30m_pct": 1.086,
+          "intraday_pct": 1.849,
+          "rsi": 65.3,
+          "vol_factor": 1.55,
+          "score": 2.732
+        }
+      },
+      {
+        "symbol": "LT",
+        "qty": 1,
+        "buy_price": 4289.5,
+        "buy_time": "2026-12-16 09:28:13",
+        "iteration": 12,
+        "score_info": {
+          "last": 4289.5,
+          "mom_30m_pct": 1.034,
+          "intraday_pct": 2.497,
+          "rsi": 70.1,
+          "vol_factor": 0.57,
+          "score": 1.865
         }
       }
     ],
@@ -779,6 +833,57 @@
           "rsi": 60.1,
           "vol_factor": 2.0,
           "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 09:28:13",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "price": 3794.0,
+        "cost": 3794.0,
+        "score": {
+          "last": 3794.0,
+          "mom_30m_pct": 2.615,
+          "intraday_pct": 2.916,
+          "rsi": 76.0,
+          "vol_factor": 2.0,
+          "score": 4.298
+        }
+      },
+      {
+        "time": "2026-12-16 09:28:13",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "JSWSTEEL",
+        "qty": 6,
+        "price": 1322.3,
+        "cost": 7933.8,
+        "score": {
+          "last": 1322.3,
+          "mom_30m_pct": 1.086,
+          "intraday_pct": 1.849,
+          "rsi": 65.3,
+          "vol_factor": 1.55,
+          "score": 2.732
+        }
+      },
+      {
+        "time": "2026-12-16 09:28:13",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "LT",
+        "qty": 1,
+        "price": 4289.5,
+        "cost": 4289.5,
+        "score": {
+          "last": 4289.5,
+          "mom_30m_pct": 1.034,
+          "intraday_pct": 2.497,
+          "rsi": 70.1,
+          "vol_factor": 0.57,
+          "score": 1.865
         }
       }
     ],
