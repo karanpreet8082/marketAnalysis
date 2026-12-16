@@ -1,5 +1,961 @@
 {
-  "current_day": null,
+  "current_day": {
+    "date": "2026-12-16",
+    "total_iterations": 14,
+    "iterations_run": 13,
+    "iteration_log": [
+      {
+        "iteration": 1,
+        "time": "2026-12-16 05:22:26",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 7841.9,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 3
+      },
+      {
+        "iteration": 2,
+        "time": "2026-12-16 05:36:30",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 15490.7,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 5
+      },
+      {
+        "iteration": 3,
+        "time": "2026-12-16 06:04:14",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 23139.5,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 7
+      },
+      {
+        "iteration": 4,
+        "time": "2026-12-16 06:16:26",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 31599.2,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 9
+      },
+      {
+        "iteration": 5,
+        "time": "2026-12-16 06:32:38",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 40058.9,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 11
+      },
+      {
+        "iteration": 6,
+        "time": "2026-12-16 07:00:06",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 48518.6,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 13
+      },
+      {
+        "iteration": 7,
+        "time": "2026-12-16 07:41:27",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 56978.3,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 15
+      },
+      {
+        "iteration": 8,
+        "time": "2026-12-16 08:01:32",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 65438.0,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 17
+      },
+      {
+        "iteration": 9,
+        "time": "2026-12-16 08:23:46",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 73897.7,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 19
+      },
+      {
+        "iteration": 10,
+        "time": "2026-12-16 08:41:44",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 82357.4,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 21
+      },
+      {
+        "iteration": 11,
+        "time": "2026-12-16 09:15:42",
+        "n_bought": 0,
+        "n_sold": 0,
+        "invested_today_after": 82357.4,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 21
+      },
+      {
+        "iteration": 12,
+        "time": "2026-12-16 09:28:13",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 98374.7,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 24
+      },
+      {
+        "iteration": 13,
+        "time": "2026-12-16 09:55:15",
+        "n_bought": 2,
+        "n_sold": 2,
+        "invested_today_after": 99793.72,
+        "realized_pnl_today_after": -27.6,
+        "open_positions_after": 24
+      }
+    ],
+    "invested_today": 99793.72152709961,
+    "realized_pnl_today": -27.600048828125182,
+    "open_positions": [
+      {
+        "symbol": "DLF",
+        "qty": 3,
+        "buy_price": 810.9,
+        "buy_time": "2026-12-16 05:22:26",
+        "iteration": 1,
+        "score_info": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 927.8,
+        "buy_time": "2026-12-16 05:22:26",
+        "iteration": 1,
+        "score_info": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 6,
+        "buy_price": 810.9,
+        "buy_time": "2026-12-16 05:36:30",
+        "iteration": 2,
+        "score_info": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 927.8,
+        "buy_time": "2026-12-16 05:36:30",
+        "iteration": 2,
+        "score_info": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 6,
+        "buy_price": 810.9,
+        "buy_time": "2026-12-16 06:04:14",
+        "iteration": 3,
+        "score_info": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 927.8,
+        "buy_time": "2026-12-16 06:04:14",
+        "iteration": 3,
+        "score_info": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 7,
+        "buy_price": 810.9,
+        "buy_time": "2026-12-16 06:16:26",
+        "iteration": 4,
+        "score_info": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 927.8,
+        "buy_time": "2026-12-16 06:16:26",
+        "iteration": 4,
+        "score_info": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 7,
+        "buy_price": 810.9,
+        "buy_time": "2026-12-16 06:32:38",
+        "iteration": 5,
+        "score_info": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 927.8,
+        "buy_time": "2026-12-16 06:32:38",
+        "iteration": 5,
+        "score_info": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 7,
+        "buy_price": 810.9,
+        "buy_time": "2026-12-16 07:00:06",
+        "iteration": 6,
+        "score_info": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 927.8,
+        "buy_time": "2026-12-16 07:00:06",
+        "iteration": 6,
+        "score_info": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 7,
+        "buy_price": 810.9,
+        "buy_time": "2026-12-16 07:41:27",
+        "iteration": 7,
+        "score_info": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 927.8,
+        "buy_time": "2026-12-16 07:41:27",
+        "iteration": 7,
+        "score_info": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 7,
+        "buy_price": 810.9,
+        "buy_time": "2026-12-16 08:01:32",
+        "iteration": 8,
+        "score_info": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 927.8,
+        "buy_time": "2026-12-16 08:01:32",
+        "iteration": 8,
+        "score_info": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 7,
+        "buy_price": 810.9,
+        "buy_time": "2026-12-16 08:23:46",
+        "iteration": 9,
+        "score_info": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 927.8,
+        "buy_time": "2026-12-16 08:23:46",
+        "iteration": 9,
+        "score_info": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 7,
+        "buy_price": 810.9,
+        "buy_time": "2026-12-16 08:41:44",
+        "iteration": 10,
+        "score_info": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 927.8,
+        "buy_time": "2026-12-16 08:41:44",
+        "iteration": 10,
+        "score_info": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "qty": 6,
+        "buy_price": 1322.3,
+        "buy_time": "2026-12-16 09:28:13",
+        "iteration": 12,
+        "score_info": {
+          "last": 1322.3,
+          "mom_30m_pct": 1.086,
+          "intraday_pct": 1.849,
+          "rsi": 65.3,
+          "vol_factor": 1.55,
+          "score": 2.732
+        }
+      },
+      {
+        "symbol": "LT",
+        "qty": 1,
+        "buy_price": 4289.5,
+        "buy_time": "2026-12-16 09:28:13",
+        "iteration": 12,
+        "score_info": {
+          "last": 4289.5,
+          "mom_30m_pct": 1.034,
+          "intraday_pct": 2.497,
+          "rsi": 70.1,
+          "vol_factor": 0.57,
+          "score": 1.865
+        }
+      },
+      {
+        "symbol": "TATASTEEL",
+        "qty": 3,
+        "buy_price": 162.34,
+        "buy_time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "score_info": {
+          "last": 162.34,
+          "mom_30m_pct": 0.607,
+          "intraday_pct": 1.071,
+          "rsi": 68.9,
+          "vol_factor": 1.0,
+          "score": 1.232
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 1,
+        "buy_price": 932.0,
+        "buy_time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "score_info": {
+          "last": 932.0,
+          "mom_30m_pct": 0.42,
+          "intraday_pct": 1.503,
+          "rsi": 67.8,
+          "vol_factor": 1.0,
+          "score": 1.081
+        }
+      }
+    ],
+    "trades": [
+      {
+        "time": "2026-12-16 05:22:26",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 3,
+        "price": 810.9,
+        "cost": 2432.7,
+        "score": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "time": "2026-12-16 05:22:26",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 927.8,
+        "cost": 2783.4,
+        "score": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 05:22:26",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "JSWSTEEL",
+        "qty": 2,
+        "price": 1312.9,
+        "cost": 2625.8,
+        "score": {
+          "last": 1312.9,
+          "mom_30m_pct": 0.513,
+          "intraday_pct": 0.992,
+          "rsi": 52.3,
+          "vol_factor": 1.67,
+          "score": 1.733
+        }
+      },
+      {
+        "time": "2026-12-16 05:36:30",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 6,
+        "price": 810.9,
+        "cost": 4865.4,
+        "score": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "time": "2026-12-16 05:36:30",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 927.8,
+        "cost": 2783.4,
+        "score": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 06:04:14",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 6,
+        "price": 810.9,
+        "cost": 4865.4,
+        "score": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "time": "2026-12-16 06:04:14",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 927.8,
+        "cost": 2783.4,
+        "score": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 06:16:26",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 7,
+        "price": 810.9,
+        "cost": 5676.3,
+        "score": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "time": "2026-12-16 06:16:26",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 927.8,
+        "cost": 2783.4,
+        "score": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 06:32:38",
+        "iteration": 5,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 7,
+        "price": 810.9,
+        "cost": 5676.3,
+        "score": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "time": "2026-12-16 06:32:38",
+        "iteration": 5,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 927.8,
+        "cost": 2783.4,
+        "score": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 07:00:06",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 7,
+        "price": 810.9,
+        "cost": 5676.3,
+        "score": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "time": "2026-12-16 07:00:06",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 927.8,
+        "cost": 2783.4,
+        "score": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 07:41:27",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 7,
+        "price": 810.9,
+        "cost": 5676.3,
+        "score": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "time": "2026-12-16 07:41:27",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 927.8,
+        "cost": 2783.4,
+        "score": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 08:01:32",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 7,
+        "price": 810.9,
+        "cost": 5676.3,
+        "score": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "time": "2026-12-16 08:01:32",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 927.8,
+        "cost": 2783.4,
+        "score": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 08:23:46",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 7,
+        "price": 810.9,
+        "cost": 5676.3,
+        "score": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "time": "2026-12-16 08:23:46",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 927.8,
+        "cost": 2783.4,
+        "score": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 08:41:44",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 7,
+        "price": 810.9,
+        "cost": 5676.3,
+        "score": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "time": "2026-12-16 08:41:44",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 927.8,
+        "cost": 2783.4,
+        "score": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 09:28:13",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "price": 3794.0,
+        "cost": 3794.0,
+        "score": {
+          "last": 3794.0,
+          "mom_30m_pct": 2.615,
+          "intraday_pct": 2.916,
+          "rsi": 76.0,
+          "vol_factor": 2.0,
+          "score": 4.298
+        }
+      },
+      {
+        "time": "2026-12-16 09:28:13",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "JSWSTEEL",
+        "qty": 6,
+        "price": 1322.3,
+        "cost": 7933.8,
+        "score": {
+          "last": 1322.3,
+          "mom_30m_pct": 1.086,
+          "intraday_pct": 1.849,
+          "rsi": 65.3,
+          "vol_factor": 1.55,
+          "score": 2.732
+        }
+      },
+      {
+        "time": "2026-12-16 09:28:13",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "LT",
+        "qty": 1,
+        "price": 4289.5,
+        "cost": 4289.5,
+        "score": {
+          "last": 4289.5,
+          "mom_30m_pct": 1.034,
+          "intraday_pct": 2.497,
+          "rsi": 70.1,
+          "vol_factor": 0.57,
+          "score": 1.865
+        }
+      },
+      {
+        "time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "action": "SELL",
+        "symbol": "JSWSTEEL",
+        "qty": 2,
+        "price": 1327.9,
+        "buy_price": 1312.9,
+        "pnl": 30.0,
+        "pnl_pct": 1.14,
+        "reason": "TAKE_PROFIT"
+      },
+      {
+        "time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "action": "SELL",
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "price": 3736.4,
+        "buy_price": 3794.0,
+        "pnl": -57.6,
+        "pnl_pct": -1.52,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "action": "BUY",
+        "symbol": "TATASTEEL",
+        "qty": 3,
+        "price": 162.34,
+        "cost": 487.02,
+        "score": {
+          "last": 162.34,
+          "mom_30m_pct": 0.607,
+          "intraday_pct": 1.071,
+          "rsi": 68.9,
+          "vol_factor": 1.0,
+          "score": 1.232
+        }
+      },
+      {
+        "time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 1,
+        "price": 932.0,
+        "cost": 932.0,
+        "score": {
+          "last": 932.0,
+          "mom_30m_pct": 0.42,
+          "intraday_pct": 1.503,
+          "rsi": 67.8,
+          "vol_factor": 1.0,
+          "score": 1.081
+        }
+      }
+    ],
+    "closed": false
+  },
   "history": [
     {
       "date": "2026-06-03",
@@ -118247,783 +119203,20 @@
       "n_sells": 34,
       "feedback": "Day P&L \u20b9282 on \u20b999122 deployed (0.28%). Worst trade: INDUSINDBK (P&L \u20b9-37, -1.86%). Consider tighter stop on entries with weaker momentum scores. Profitable day \u2014 keep current parameters.",
       "profitable": true
-    },
-    {
-      "date": "2026-12-16",
-      "iterations_run": 14,
-      "invested": 99793.72,
-      "realized_pnl": -373.52,
-      "pnl_pct": -0.374,
-      "trades": [
-        {
-          "time": "2026-12-16 05:22:26",
-          "iteration": 1,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 3,
-          "price": 810.9,
-          "cost": 2432.7,
-          "score": {
-            "last": 810.9,
-            "mom_30m_pct": 0.396,
-            "intraday_pct": 1.706,
-            "rsi": 67.2,
-            "vol_factor": 2.0,
-            "score": 2.106
-          }
-        },
-        {
-          "time": "2026-12-16 05:22:26",
-          "iteration": 1,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 927.8,
-          "cost": 2783.4,
-          "score": {
-            "last": 927.8,
-            "mom_30m_pct": 0.346,
-            "intraday_pct": 1.194,
-            "rsi": 60.1,
-            "vol_factor": 2.0,
-            "score": 1.877
-          }
-        },
-        {
-          "time": "2026-12-16 05:22:26",
-          "iteration": 1,
-          "action": "BUY",
-          "symbol": "JSWSTEEL",
-          "qty": 2,
-          "price": 1312.9,
-          "cost": 2625.8,
-          "score": {
-            "last": 1312.9,
-            "mom_30m_pct": 0.513,
-            "intraday_pct": 0.992,
-            "rsi": 52.3,
-            "vol_factor": 1.67,
-            "score": 1.733
-          }
-        },
-        {
-          "time": "2026-12-16 05:36:30",
-          "iteration": 2,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 6,
-          "price": 810.9,
-          "cost": 4865.4,
-          "score": {
-            "last": 810.9,
-            "mom_30m_pct": 0.396,
-            "intraday_pct": 1.706,
-            "rsi": 67.2,
-            "vol_factor": 2.0,
-            "score": 2.106
-          }
-        },
-        {
-          "time": "2026-12-16 05:36:30",
-          "iteration": 2,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 927.8,
-          "cost": 2783.4,
-          "score": {
-            "last": 927.8,
-            "mom_30m_pct": 0.346,
-            "intraday_pct": 1.194,
-            "rsi": 60.1,
-            "vol_factor": 2.0,
-            "score": 1.877
-          }
-        },
-        {
-          "time": "2026-12-16 06:04:14",
-          "iteration": 3,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 6,
-          "price": 810.9,
-          "cost": 4865.4,
-          "score": {
-            "last": 810.9,
-            "mom_30m_pct": 0.396,
-            "intraday_pct": 1.706,
-            "rsi": 67.2,
-            "vol_factor": 2.0,
-            "score": 2.106
-          }
-        },
-        {
-          "time": "2026-12-16 06:04:14",
-          "iteration": 3,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 927.8,
-          "cost": 2783.4,
-          "score": {
-            "last": 927.8,
-            "mom_30m_pct": 0.346,
-            "intraday_pct": 1.194,
-            "rsi": 60.1,
-            "vol_factor": 2.0,
-            "score": 1.877
-          }
-        },
-        {
-          "time": "2026-12-16 06:16:26",
-          "iteration": 4,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 810.9,
-          "cost": 5676.3,
-          "score": {
-            "last": 810.9,
-            "mom_30m_pct": 0.396,
-            "intraday_pct": 1.706,
-            "rsi": 67.2,
-            "vol_factor": 2.0,
-            "score": 2.106
-          }
-        },
-        {
-          "time": "2026-12-16 06:16:26",
-          "iteration": 4,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 927.8,
-          "cost": 2783.4,
-          "score": {
-            "last": 927.8,
-            "mom_30m_pct": 0.346,
-            "intraday_pct": 1.194,
-            "rsi": 60.1,
-            "vol_factor": 2.0,
-            "score": 1.877
-          }
-        },
-        {
-          "time": "2026-12-16 06:32:38",
-          "iteration": 5,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 810.9,
-          "cost": 5676.3,
-          "score": {
-            "last": 810.9,
-            "mom_30m_pct": 0.396,
-            "intraday_pct": 1.706,
-            "rsi": 67.2,
-            "vol_factor": 2.0,
-            "score": 2.106
-          }
-        },
-        {
-          "time": "2026-12-16 06:32:38",
-          "iteration": 5,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 927.8,
-          "cost": 2783.4,
-          "score": {
-            "last": 927.8,
-            "mom_30m_pct": 0.346,
-            "intraday_pct": 1.194,
-            "rsi": 60.1,
-            "vol_factor": 2.0,
-            "score": 1.877
-          }
-        },
-        {
-          "time": "2026-12-16 07:00:06",
-          "iteration": 6,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 810.9,
-          "cost": 5676.3,
-          "score": {
-            "last": 810.9,
-            "mom_30m_pct": 0.396,
-            "intraday_pct": 1.706,
-            "rsi": 67.2,
-            "vol_factor": 2.0,
-            "score": 2.106
-          }
-        },
-        {
-          "time": "2026-12-16 07:00:06",
-          "iteration": 6,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 927.8,
-          "cost": 2783.4,
-          "score": {
-            "last": 927.8,
-            "mom_30m_pct": 0.346,
-            "intraday_pct": 1.194,
-            "rsi": 60.1,
-            "vol_factor": 2.0,
-            "score": 1.877
-          }
-        },
-        {
-          "time": "2026-12-16 07:41:27",
-          "iteration": 7,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 810.9,
-          "cost": 5676.3,
-          "score": {
-            "last": 810.9,
-            "mom_30m_pct": 0.396,
-            "intraday_pct": 1.706,
-            "rsi": 67.2,
-            "vol_factor": 2.0,
-            "score": 2.106
-          }
-        },
-        {
-          "time": "2026-12-16 07:41:27",
-          "iteration": 7,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 927.8,
-          "cost": 2783.4,
-          "score": {
-            "last": 927.8,
-            "mom_30m_pct": 0.346,
-            "intraday_pct": 1.194,
-            "rsi": 60.1,
-            "vol_factor": 2.0,
-            "score": 1.877
-          }
-        },
-        {
-          "time": "2026-12-16 08:01:32",
-          "iteration": 8,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 810.9,
-          "cost": 5676.3,
-          "score": {
-            "last": 810.9,
-            "mom_30m_pct": 0.396,
-            "intraday_pct": 1.706,
-            "rsi": 67.2,
-            "vol_factor": 2.0,
-            "score": 2.106
-          }
-        },
-        {
-          "time": "2026-12-16 08:01:32",
-          "iteration": 8,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 927.8,
-          "cost": 2783.4,
-          "score": {
-            "last": 927.8,
-            "mom_30m_pct": 0.346,
-            "intraday_pct": 1.194,
-            "rsi": 60.1,
-            "vol_factor": 2.0,
-            "score": 1.877
-          }
-        },
-        {
-          "time": "2026-12-16 08:23:46",
-          "iteration": 9,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 810.9,
-          "cost": 5676.3,
-          "score": {
-            "last": 810.9,
-            "mom_30m_pct": 0.396,
-            "intraday_pct": 1.706,
-            "rsi": 67.2,
-            "vol_factor": 2.0,
-            "score": 2.106
-          }
-        },
-        {
-          "time": "2026-12-16 08:23:46",
-          "iteration": 9,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 927.8,
-          "cost": 2783.4,
-          "score": {
-            "last": 927.8,
-            "mom_30m_pct": 0.346,
-            "intraday_pct": 1.194,
-            "rsi": 60.1,
-            "vol_factor": 2.0,
-            "score": 1.877
-          }
-        },
-        {
-          "time": "2026-12-16 08:41:44",
-          "iteration": 10,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 810.9,
-          "cost": 5676.3,
-          "score": {
-            "last": 810.9,
-            "mom_30m_pct": 0.396,
-            "intraday_pct": 1.706,
-            "rsi": 67.2,
-            "vol_factor": 2.0,
-            "score": 2.106
-          }
-        },
-        {
-          "time": "2026-12-16 08:41:44",
-          "iteration": 10,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 927.8,
-          "cost": 2783.4,
-          "score": {
-            "last": 927.8,
-            "mom_30m_pct": 0.346,
-            "intraday_pct": 1.194,
-            "rsi": 60.1,
-            "vol_factor": 2.0,
-            "score": 1.877
-          }
-        },
-        {
-          "time": "2026-12-16 09:28:13",
-          "iteration": 12,
-          "action": "BUY",
-          "symbol": "SIEMENS",
-          "qty": 1,
-          "price": 3794.0,
-          "cost": 3794.0,
-          "score": {
-            "last": 3794.0,
-            "mom_30m_pct": 2.615,
-            "intraday_pct": 2.916,
-            "rsi": 76.0,
-            "vol_factor": 2.0,
-            "score": 4.298
-          }
-        },
-        {
-          "time": "2026-12-16 09:28:13",
-          "iteration": 12,
-          "action": "BUY",
-          "symbol": "JSWSTEEL",
-          "qty": 6,
-          "price": 1322.3,
-          "cost": 7933.8,
-          "score": {
-            "last": 1322.3,
-            "mom_30m_pct": 1.086,
-            "intraday_pct": 1.849,
-            "rsi": 65.3,
-            "vol_factor": 1.55,
-            "score": 2.732
-          }
-        },
-        {
-          "time": "2026-12-16 09:28:13",
-          "iteration": 12,
-          "action": "BUY",
-          "symbol": "LT",
-          "qty": 1,
-          "price": 4289.5,
-          "cost": 4289.5,
-          "score": {
-            "last": 4289.5,
-            "mom_30m_pct": 1.034,
-            "intraday_pct": 2.497,
-            "rsi": 70.1,
-            "vol_factor": 0.57,
-            "score": 1.865
-          }
-        },
-        {
-          "time": "2026-12-16 09:55:15",
-          "iteration": 13,
-          "action": "SELL",
-          "symbol": "JSWSTEEL",
-          "qty": 2,
-          "price": 1327.9,
-          "buy_price": 1312.9,
-          "pnl": 30.0,
-          "pnl_pct": 1.14,
-          "reason": "TAKE_PROFIT"
-        },
-        {
-          "time": "2026-12-16 09:55:15",
-          "iteration": 13,
-          "action": "SELL",
-          "symbol": "SIEMENS",
-          "qty": 1,
-          "price": 3736.4,
-          "buy_price": 3794.0,
-          "pnl": -57.6,
-          "pnl_pct": -1.52,
-          "reason": "STOP_LOSS"
-        },
-        {
-          "time": "2026-12-16 09:55:15",
-          "iteration": 13,
-          "action": "BUY",
-          "symbol": "TATASTEEL",
-          "qty": 3,
-          "price": 162.34,
-          "cost": 487.02,
-          "score": {
-            "last": 162.34,
-            "mom_30m_pct": 0.607,
-            "intraday_pct": 1.071,
-            "rsi": 68.9,
-            "vol_factor": 1.0,
-            "score": 1.232
-          }
-        },
-        {
-          "time": "2026-12-16 09:55:15",
-          "iteration": 13,
-          "action": "BUY",
-          "symbol": "HINDALCO",
-          "qty": 1,
-          "price": 932.0,
-          "cost": 932.0,
-          "score": {
-            "last": 932.0,
-            "mom_30m_pct": 0.42,
-            "intraday_pct": 1.503,
-            "rsi": 67.8,
-            "vol_factor": 1.0,
-            "score": 1.081
-          }
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 3,
-          "price": 804.25,
-          "buy_price": 810.9,
-          "pnl": -19.95,
-          "pnl_pct": -0.82,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 928.95,
-          "buy_price": 927.8,
-          "pnl": 3.45,
-          "pnl_pct": 0.12,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 6,
-          "price": 804.25,
-          "buy_price": 810.9,
-          "pnl": -39.9,
-          "pnl_pct": -0.82,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 928.95,
-          "buy_price": 927.8,
-          "pnl": 3.45,
-          "pnl_pct": 0.12,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 6,
-          "price": 804.25,
-          "buy_price": 810.9,
-          "pnl": -39.9,
-          "pnl_pct": -0.82,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 928.95,
-          "buy_price": 927.8,
-          "pnl": 3.45,
-          "pnl_pct": 0.12,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 804.25,
-          "buy_price": 810.9,
-          "pnl": -46.55,
-          "pnl_pct": -0.82,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 928.95,
-          "buy_price": 927.8,
-          "pnl": 3.45,
-          "pnl_pct": 0.12,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 804.25,
-          "buy_price": 810.9,
-          "pnl": -46.55,
-          "pnl_pct": -0.82,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 928.95,
-          "buy_price": 927.8,
-          "pnl": 3.45,
-          "pnl_pct": 0.12,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 804.25,
-          "buy_price": 810.9,
-          "pnl": -46.55,
-          "pnl_pct": -0.82,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 928.95,
-          "buy_price": 927.8,
-          "pnl": 3.45,
-          "pnl_pct": 0.12,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 804.25,
-          "buy_price": 810.9,
-          "pnl": -46.55,
-          "pnl_pct": -0.82,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 928.95,
-          "buy_price": 927.8,
-          "pnl": 3.45,
-          "pnl_pct": 0.12,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 804.25,
-          "buy_price": 810.9,
-          "pnl": -46.55,
-          "pnl_pct": -0.82,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 928.95,
-          "buy_price": 927.8,
-          "pnl": 3.45,
-          "pnl_pct": 0.12,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 804.25,
-          "buy_price": 810.9,
-          "pnl": -46.55,
-          "pnl_pct": -0.82,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 928.95,
-          "buy_price": 927.8,
-          "pnl": 3.45,
-          "pnl_pct": 0.12,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 7,
-          "price": 804.25,
-          "buy_price": 810.9,
-          "pnl": -46.55,
-          "pnl_pct": -0.82,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 3,
-          "price": 928.95,
-          "buy_price": 927.8,
-          "pnl": 3.45,
-          "pnl_pct": 0.12,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "JSWSTEEL",
-          "qty": 6,
-          "price": 1326.0,
-          "buy_price": 1322.3,
-          "pnl": 22.2,
-          "pnl_pct": 0.28,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "LT",
-          "qty": 1,
-          "price": 4314.0,
-          "buy_price": 4289.5,
-          "pnl": 24.5,
-          "pnl_pct": 0.57,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TATASTEEL",
-          "qty": 3,
-          "price": 162.85,
-          "buy_price": 162.34,
-          "pnl": 1.53,
-          "pnl_pct": 0.31,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-16 10:03:53",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDALCO",
-          "qty": 1,
-          "price": 928.95,
-          "buy_price": 932.0,
-          "pnl": -3.05,
-          "pnl_pct": -0.33,
-          "reason": "EOD_FORCE_SELL"
-        }
-      ],
-      "n_buys": 26,
-      "n_sells": 26,
-      "feedback": "Day P&L \u20b9-374 on \u20b999794 deployed (-0.37%). Worst trade: SIEMENS (P&L \u20b9-58, -1.52%). Consider tighter stop on entries with weaker momentum scores. 24 EOD force-sells contributed \u20b9-346. Earlier intraday exits (lower take-profit threshold) might have preserved capital.",
-      "profitable": false
     }
   ],
   "stats": {
-    "total_days": 156,
+    "total_days": 155,
     "winning_days": 71,
-    "losing_days": 54,
-    "total_realized_pnl": 2163.12,
+    "losing_days": 53,
+    "total_realized_pnl": 2536.64,
     "best_day_pnl": 958.05,
     "worst_day_pnl": -905.05,
     "feedback_notes": [
+      {
+        "date": "2026-11-17",
+        "note": "Day P&L \u20b97 on \u20b998888 deployed (0.01%). Worst trade: HDFCBANK (P&L \u20b9-9, -0.19%). Consider tighter stop on entries with weaker momentum scores. Profitable day \u2014 keep current parameters."
+      },
       {
         "date": "2026-11-17",
         "note": "Day P&L \u20b90 on \u20b915624 deployed (0.00%). Profitable day \u2014 keep current parameters."
@@ -119139,10 +119332,6 @@
       {
         "date": "2026-12-15",
         "note": "Day P&L \u20b9282 on \u20b999122 deployed (0.28%). Worst trade: INDUSINDBK (P&L \u20b9-37, -1.86%). Consider tighter stop on entries with weaker momentum scores. Profitable day \u2014 keep current parameters."
-      },
-      {
-        "date": "2026-12-16",
-        "note": "Day P&L \u20b9-374 on \u20b999794 deployed (-0.37%). Worst trade: SIEMENS (P&L \u20b9-58, -1.52%). Consider tighter stop on entries with weaker momentum scores. 24 EOD force-sells contributed \u20b9-346. Earlier intraday exits (lower take-profit threshold) might have preserved capital."
       }
     ]
   }
