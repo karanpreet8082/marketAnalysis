@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-16",
     "total_iterations": 14,
-    "iterations_run": 3,
+    "iterations_run": 4,
     "iteration_log": [
       {
         "iteration": 1,
@@ -30,9 +30,18 @@
         "invested_today_after": 23139.5,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 7
+      },
+      {
+        "iteration": 4,
+        "time": "2026-12-16 06:16:26",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 31599.2,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 9
       }
     ],
-    "invested_today": 23139.50030517578,
+    "invested_today": 31599.200439453125,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -131,6 +140,36 @@
         "buy_price": 927.8,
         "buy_time": "2026-12-16 06:04:14",
         "iteration": 3,
+        "score_info": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 7,
+        "buy_price": 810.9,
+        "buy_time": "2026-12-16 06:16:26",
+        "iteration": 4,
+        "score_info": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 927.8,
+        "buy_time": "2026-12-16 06:16:26",
+        "iteration": 4,
         "score_info": {
           "last": 927.8,
           "mom_30m_pct": 0.346,
@@ -247,6 +286,40 @@
       {
         "time": "2026-12-16 06:04:14",
         "iteration": 3,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 927.8,
+        "cost": 2783.4,
+        "score": {
+          "last": 927.8,
+          "mom_30m_pct": 0.346,
+          "intraday_pct": 1.194,
+          "rsi": 60.1,
+          "vol_factor": 2.0,
+          "score": 1.877
+        }
+      },
+      {
+        "time": "2026-12-16 06:16:26",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 7,
+        "price": 810.9,
+        "cost": 5676.3,
+        "score": {
+          "last": 810.9,
+          "mom_30m_pct": 0.396,
+          "intraday_pct": 1.706,
+          "rsi": 67.2,
+          "vol_factor": 2.0,
+          "score": 2.106
+        }
+      },
+      {
+        "time": "2026-12-16 06:16:26",
+        "iteration": 4,
         "action": "BUY",
         "symbol": "HINDALCO",
         "qty": 3,
