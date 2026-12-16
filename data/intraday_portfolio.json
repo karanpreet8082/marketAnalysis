@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-16",
     "total_iterations": 14,
-    "iterations_run": 12,
+    "iterations_run": 13,
     "iteration_log": [
       {
         "iteration": 1,
@@ -111,10 +111,19 @@
         "invested_today_after": 98374.7,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 24
+      },
+      {
+        "iteration": 13,
+        "time": "2026-12-16 09:55:15",
+        "n_bought": 2,
+        "n_sold": 2,
+        "invested_today_after": 99793.72,
+        "realized_pnl_today_after": -27.6,
+        "open_positions_after": 24
       }
     ],
-    "invested_today": 98374.70153808594,
-    "realized_pnl_today": 0.0,
+    "invested_today": 99793.72152709961,
+    "realized_pnl_today": -27.600048828125182,
     "open_positions": [
       {
         "symbol": "DLF",
@@ -147,21 +156,6 @@
         }
       },
       {
-        "symbol": "JSWSTEEL",
-        "qty": 2,
-        "buy_price": 1312.9,
-        "buy_time": "2026-12-16 05:22:26",
-        "iteration": 1,
-        "score_info": {
-          "last": 1312.9,
-          "mom_30m_pct": 0.513,
-          "intraday_pct": 0.992,
-          "rsi": 52.3,
-          "vol_factor": 1.67,
-          "score": 1.733
-        }
-      },
-      {
         "symbol": "DLF",
         "qty": 6,
         "buy_price": 810.9,
@@ -429,21 +423,6 @@
           "rsi": 60.1,
           "vol_factor": 2.0,
           "score": 1.877
-        }
-      },
-      {
-        "symbol": "SIEMENS",
-        "qty": 1,
-        "buy_price": 3794.0,
-        "buy_time": "2026-12-16 09:28:13",
-        "iteration": 12,
-        "score_info": {
-          "last": 3794.0,
-          "mom_30m_pct": 2.615,
-          "intraday_pct": 2.916,
-          "rsi": 76.0,
-          "vol_factor": 2.0,
-          "score": 4.298
         }
       },
       {
@@ -474,6 +453,36 @@
           "rsi": 70.1,
           "vol_factor": 0.57,
           "score": 1.865
+        }
+      },
+      {
+        "symbol": "TATASTEEL",
+        "qty": 3,
+        "buy_price": 162.34,
+        "buy_time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "score_info": {
+          "last": 162.34,
+          "mom_30m_pct": 0.607,
+          "intraday_pct": 1.071,
+          "rsi": 68.9,
+          "vol_factor": 1.0,
+          "score": 1.232
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 1,
+        "buy_price": 932.0,
+        "buy_time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "score_info": {
+          "last": 932.0,
+          "mom_30m_pct": 0.42,
+          "intraday_pct": 1.503,
+          "rsi": 67.8,
+          "vol_factor": 1.0,
+          "score": 1.081
         }
       }
     ],
@@ -884,6 +893,64 @@
           "rsi": 70.1,
           "vol_factor": 0.57,
           "score": 1.865
+        }
+      },
+      {
+        "time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "action": "SELL",
+        "symbol": "JSWSTEEL",
+        "qty": 2,
+        "price": 1327.9,
+        "buy_price": 1312.9,
+        "pnl": 30.0,
+        "pnl_pct": 1.14,
+        "reason": "TAKE_PROFIT"
+      },
+      {
+        "time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "action": "SELL",
+        "symbol": "SIEMENS",
+        "qty": 1,
+        "price": 3736.4,
+        "buy_price": 3794.0,
+        "pnl": -57.6,
+        "pnl_pct": -1.52,
+        "reason": "STOP_LOSS"
+      },
+      {
+        "time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "action": "BUY",
+        "symbol": "TATASTEEL",
+        "qty": 3,
+        "price": 162.34,
+        "cost": 487.02,
+        "score": {
+          "last": 162.34,
+          "mom_30m_pct": 0.607,
+          "intraday_pct": 1.071,
+          "rsi": 68.9,
+          "vol_factor": 1.0,
+          "score": 1.232
+        }
+      },
+      {
+        "time": "2026-12-16 09:55:15",
+        "iteration": 13,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 1,
+        "price": 932.0,
+        "cost": 932.0,
+        "score": {
+          "last": 932.0,
+          "mom_30m_pct": 0.42,
+          "intraday_pct": 1.503,
+          "rsi": 67.8,
+          "vol_factor": 1.0,
+          "score": 1.081
         }
       }
     ],
