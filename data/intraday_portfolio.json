@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-16",
     "total_iterations": 14,
-    "iterations_run": 6,
+    "iterations_run": 7,
     "iteration_log": [
       {
         "iteration": 1,
@@ -57,9 +57,18 @@
         "invested_today_after": 49876.2,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 12
+      },
+      {
+        "iteration": 7,
+        "time": "2026-12-16 22:31:13",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 57366.9,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 15
       }
     ],
-    "invested_today": 49876.20153808594,
+    "invested_today": 57366.901611328125,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -240,6 +249,51 @@
           "rsi": 54.4,
           "vol_factor": 2.0,
           "score": 1.26
+        }
+      },
+      {
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "buy_price": 263.7,
+        "buy_time": "2026-12-16 22:31:13",
+        "iteration": 7,
+        "score_info": {
+          "last": 263.7,
+          "mom_30m_pct": 0.076,
+          "intraday_pct": 0.687,
+          "rsi": 56.3,
+          "vol_factor": 2.0,
+          "score": 1.319
+        }
+      },
+      {
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "buy_price": 925.0,
+        "buy_time": "2026-12-16 22:31:13",
+        "iteration": 7,
+        "score_info": {
+          "last": 925.0,
+          "mom_30m_pct": 0.184,
+          "intraday_pct": -0.054,
+          "rsi": 54.4,
+          "vol_factor": 2.0,
+          "score": 1.26
+        }
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "qty": 1,
+        "buy_price": 2078.7,
+        "buy_time": "2026-12-16 22:31:13",
+        "iteration": 7,
+        "score_info": {
+          "last": 2078.7,
+          "mom_30m_pct": -0.168,
+          "intraday_pct": 2.662,
+          "rsi": 64.8,
+          "vol_factor": 1.53,
+          "score": 1.077
         }
       }
     ],
@@ -446,6 +500,57 @@
           "rsi": 54.4,
           "vol_factor": 2.0,
           "score": 1.26
+        }
+      },
+      {
+        "time": "2026-12-16 22:31:13",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "price": 263.7,
+        "cost": 2637.0,
+        "score": {
+          "last": 263.7,
+          "mom_30m_pct": 0.076,
+          "intraday_pct": 0.687,
+          "rsi": 56.3,
+          "vol_factor": 2.0,
+          "score": 1.319
+        }
+      },
+      {
+        "time": "2026-12-16 22:31:13",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "HINDALCO",
+        "qty": 3,
+        "price": 925.0,
+        "cost": 2775.0,
+        "score": {
+          "last": 925.0,
+          "mom_30m_pct": 0.184,
+          "intraday_pct": -0.054,
+          "rsi": 54.4,
+          "vol_factor": 2.0,
+          "score": 1.26
+        }
+      },
+      {
+        "time": "2026-12-16 22:31:13",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "SUNPHARMA",
+        "qty": 1,
+        "price": 2078.7,
+        "cost": 2078.7,
+        "score": {
+          "last": 2078.7,
+          "mom_30m_pct": -0.168,
+          "intraday_pct": 2.662,
+          "rsi": 64.8,
+          "vol_factor": 1.53,
+          "score": 1.077
         }
       }
     ],
