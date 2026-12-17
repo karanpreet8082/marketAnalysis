@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-17",
     "total_iterations": 14,
-    "iterations_run": 11,
+    "iterations_run": 12,
     "iteration_log": [
       {
         "iteration": 1,
@@ -102,9 +102,18 @@
         "invested_today_after": 91261.5,
         "realized_pnl_today_after": 229.95,
         "open_positions_after": 26
+      },
+      {
+        "iteration": 12,
+        "time": "2026-12-17 19:08:13",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 99883.6,
+        "realized_pnl_today_after": 229.95,
+        "open_positions_after": 29
       }
     ],
-    "invested_today": 91261.5014038086,
+    "invested_today": 99883.60150146484,
     "realized_pnl_today": 229.9503845214851,
     "open_positions": [
       {
@@ -488,6 +497,51 @@
         "buy_price": 1660.0,
         "buy_time": "2026-12-17 18:20:19",
         "iteration": 11,
+        "score_info": {
+          "last": 1660.0,
+          "mom_30m_pct": 0.363,
+          "intraday_pct": 1.158,
+          "rsi": 62.1,
+          "vol_factor": 2.0,
+          "score": 1.891
+        }
+      },
+      {
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "buy_price": 267.35,
+        "buy_time": "2026-12-17 19:08:13",
+        "iteration": 12,
+        "score_info": {
+          "last": 267.35,
+          "mom_30m_pct": 0.338,
+          "intraday_pct": 1.712,
+          "rsi": 65.7,
+          "vol_factor": 2.0,
+          "score": 2.02
+        }
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "buy_price": 876.2,
+        "buy_time": "2026-12-17 19:08:13",
+        "iteration": 12,
+        "score_info": {
+          "last": 876.2,
+          "mom_30m_pct": 0.367,
+          "intraday_pct": 1.289,
+          "rsi": 57.5,
+          "vol_factor": 2.0,
+          "score": 1.937
+        }
+      },
+      {
+        "symbol": "ICICIBANK",
+        "qty": 2,
+        "buy_price": 1660.0,
+        "buy_time": "2026-12-17 19:08:13",
+        "iteration": 12,
         "score_info": {
           "last": 1660.0,
           "mom_30m_pct": 0.363,
@@ -1014,6 +1068,57 @@
       {
         "time": "2026-12-17 18:20:19",
         "iteration": 11,
+        "action": "BUY",
+        "symbol": "ICICIBANK",
+        "qty": 2,
+        "price": 1660.0,
+        "cost": 3320.0,
+        "score": {
+          "last": 1660.0,
+          "mom_30m_pct": 0.363,
+          "intraday_pct": 1.158,
+          "rsi": 62.1,
+          "vol_factor": 2.0,
+          "score": 1.891
+        }
+      },
+      {
+        "time": "2026-12-17 19:08:13",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "price": 267.35,
+        "cost": 2673.5,
+        "score": {
+          "last": 267.35,
+          "mom_30m_pct": 0.338,
+          "intraday_pct": 1.712,
+          "rsi": 65.7,
+          "vol_factor": 2.0,
+          "score": 2.02
+        }
+      },
+      {
+        "time": "2026-12-17 19:08:13",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "price": 876.2,
+        "cost": 2628.6,
+        "score": {
+          "last": 876.2,
+          "mom_30m_pct": 0.367,
+          "intraday_pct": 1.289,
+          "rsi": 57.5,
+          "vol_factor": 2.0,
+          "score": 1.937
+        }
+      },
+      {
+        "time": "2026-12-17 19:08:13",
+        "iteration": 12,
         "action": "BUY",
         "symbol": "ICICIBANK",
         "qty": 2,
