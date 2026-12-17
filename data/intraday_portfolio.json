@@ -1,5 +1,91 @@
 {
-  "current_day": null,
+  "current_day": {
+    "date": "2026-12-17",
+    "total_iterations": 14,
+    "iterations_run": 1,
+    "iteration_log": [
+      {
+        "iteration": 1,
+        "time": "2026-12-17 20:37:35",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 5302.1,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 2
+      }
+    ],
+    "invested_today": 5302.10009765625,
+    "realized_pnl_today": 0.0,
+    "open_positions": [
+      {
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "buy_price": 267.35,
+        "buy_time": "2026-12-17 20:37:35",
+        "iteration": 1,
+        "score_info": {
+          "last": 267.35,
+          "mom_30m_pct": 0.338,
+          "intraday_pct": 1.712,
+          "rsi": 65.7,
+          "vol_factor": 2.0,
+          "score": 2.02
+        }
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "buy_price": 876.2,
+        "buy_time": "2026-12-17 20:37:35",
+        "iteration": 1,
+        "score_info": {
+          "last": 876.2,
+          "mom_30m_pct": 0.367,
+          "intraday_pct": 1.289,
+          "rsi": 57.5,
+          "vol_factor": 2.0,
+          "score": 1.937
+        }
+      }
+    ],
+    "trades": [
+      {
+        "time": "2026-12-17 20:37:35",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "price": 267.35,
+        "cost": 2673.5,
+        "score": {
+          "last": 267.35,
+          "mom_30m_pct": 0.338,
+          "intraday_pct": 1.712,
+          "rsi": 65.7,
+          "vol_factor": 2.0,
+          "score": 2.02
+        }
+      },
+      {
+        "time": "2026-12-17 20:37:35",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "HDFCBANK",
+        "qty": 3,
+        "price": 876.2,
+        "cost": 2628.6,
+        "score": {
+          "last": 876.2,
+          "mom_30m_pct": 0.367,
+          "intraday_pct": 1.289,
+          "rsi": 57.5,
+          "vol_factor": 2.0,
+          "score": 1.937
+        }
+      }
+    ],
+    "closed": false
+  },
   "history": [
     {
       "date": "2026-06-03",
