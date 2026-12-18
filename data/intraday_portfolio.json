@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-18",
     "total_iterations": 14,
-    "iterations_run": 3,
+    "iterations_run": 5,
     "iteration_log": [
       {
         "iteration": 1,
@@ -30,9 +30,27 @@
         "invested_today_after": 23618.7,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 6
+      },
+      {
+        "iteration": 4,
+        "time": "2026-12-18 16:19:07",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 31338.9,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 9
+      },
+      {
+        "iteration": 5,
+        "time": "2026-12-18 16:41:04",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 39211.8,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 11
       }
     ],
-    "invested_today": 23618.700073242188,
+    "invested_today": 39211.800048828125,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -116,6 +134,81 @@
         "buy_price": 1169.2,
         "buy_time": "2026-12-18 16:10:47",
         "iteration": 3,
+        "score_info": {
+          "last": 1169.2,
+          "mom_30m_pct": 0.412,
+          "intraday_pct": 2.239,
+          "rsi": 55.6,
+          "vol_factor": 2.0,
+          "score": 2.29
+        }
+      },
+      {
+        "symbol": "INFY",
+        "qty": 2,
+        "buy_price": 1106.9,
+        "buy_time": "2026-12-18 16:19:07",
+        "iteration": 4,
+        "score_info": {
+          "last": 1106.9,
+          "mom_30m_pct": 0.682,
+          "intraday_pct": 0.902,
+          "rsi": 68.1,
+          "vol_factor": 2.0,
+          "score": 2.294
+        }
+      },
+      {
+        "symbol": "TATACONSUM",
+        "qty": 2,
+        "buy_price": 1169.2,
+        "buy_time": "2026-12-18 16:19:07",
+        "iteration": 4,
+        "score_info": {
+          "last": 1169.2,
+          "mom_30m_pct": 0.412,
+          "intraday_pct": 2.239,
+          "rsi": 55.6,
+          "vol_factor": 2.0,
+          "score": 2.29
+        }
+      },
+      {
+        "symbol": "CIPLA",
+        "qty": 2,
+        "buy_price": 1584.0,
+        "buy_time": "2026-12-18 16:19:07",
+        "iteration": 4,
+        "score_info": {
+          "last": 1584.0,
+          "mom_30m_pct": 0.629,
+          "intraday_pct": 4.142,
+          "rsi": 54.9,
+          "vol_factor": 0.82,
+          "score": 2.01
+        }
+      },
+      {
+        "symbol": "INFY",
+        "qty": 5,
+        "buy_price": 1106.9,
+        "buy_time": "2026-12-18 16:41:04",
+        "iteration": 5,
+        "score_info": {
+          "last": 1106.9,
+          "mom_30m_pct": 0.682,
+          "intraday_pct": 0.902,
+          "rsi": 68.1,
+          "vol_factor": 2.0,
+          "score": 2.294
+        }
+      },
+      {
+        "symbol": "TATACONSUM",
+        "qty": 2,
+        "buy_price": 1169.2,
+        "buy_time": "2026-12-18 16:41:04",
+        "iteration": 5,
         "score_info": {
           "last": 1169.2,
           "mom_30m_pct": 0.412,
@@ -215,6 +308,91 @@
       {
         "time": "2026-12-18 16:10:47",
         "iteration": 3,
+        "action": "BUY",
+        "symbol": "TATACONSUM",
+        "qty": 2,
+        "price": 1169.2,
+        "cost": 2338.4,
+        "score": {
+          "last": 1169.2,
+          "mom_30m_pct": 0.412,
+          "intraday_pct": 2.239,
+          "rsi": 55.6,
+          "vol_factor": 2.0,
+          "score": 2.29
+        }
+      },
+      {
+        "time": "2026-12-18 16:19:07",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "INFY",
+        "qty": 2,
+        "price": 1106.9,
+        "cost": 2213.8,
+        "score": {
+          "last": 1106.9,
+          "mom_30m_pct": 0.682,
+          "intraday_pct": 0.902,
+          "rsi": 68.1,
+          "vol_factor": 2.0,
+          "score": 2.294
+        }
+      },
+      {
+        "time": "2026-12-18 16:19:07",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "TATACONSUM",
+        "qty": 2,
+        "price": 1169.2,
+        "cost": 2338.4,
+        "score": {
+          "last": 1169.2,
+          "mom_30m_pct": 0.412,
+          "intraday_pct": 2.239,
+          "rsi": 55.6,
+          "vol_factor": 2.0,
+          "score": 2.29
+        }
+      },
+      {
+        "time": "2026-12-18 16:19:07",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "CIPLA",
+        "qty": 2,
+        "price": 1584.0,
+        "cost": 3168.0,
+        "score": {
+          "last": 1584.0,
+          "mom_30m_pct": 0.629,
+          "intraday_pct": 4.142,
+          "rsi": 54.9,
+          "vol_factor": 0.82,
+          "score": 2.01
+        }
+      },
+      {
+        "time": "2026-12-18 16:41:04",
+        "iteration": 5,
+        "action": "BUY",
+        "symbol": "INFY",
+        "qty": 5,
+        "price": 1106.9,
+        "cost": 5534.5,
+        "score": {
+          "last": 1106.9,
+          "mom_30m_pct": 0.682,
+          "intraday_pct": 0.902,
+          "rsi": 68.1,
+          "vol_factor": 2.0,
+          "score": 2.294
+        }
+      },
+      {
+        "time": "2026-12-18 16:41:04",
+        "iteration": 5,
         "action": "BUY",
         "symbol": "TATACONSUM",
         "qty": 2,
