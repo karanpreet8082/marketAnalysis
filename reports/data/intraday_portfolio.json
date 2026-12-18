@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-18",
     "total_iterations": 14,
-    "iterations_run": 12,
+    "iterations_run": 13,
     "iteration_log": [
       {
         "iteration": 1,
@@ -111,9 +111,18 @@
         "invested_today_after": 98631.2,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 27
+      },
+      {
+        "iteration": 13,
+        "time": "2026-12-18 21:21:20",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 99800.4,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 28
       }
     ],
-    "invested_today": 98631.19995117188,
+    "invested_today": 99800.39990234375,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -519,6 +528,21 @@
           "rsi": 54.9,
           "vol_factor": 0.82,
           "score": 2.01
+        }
+      },
+      {
+        "symbol": "TATACONSUM",
+        "qty": 1,
+        "buy_price": 1169.2,
+        "buy_time": "2026-12-18 21:21:20",
+        "iteration": 13,
+        "score_info": {
+          "last": 1169.2,
+          "mom_30m_pct": 0.412,
+          "intraday_pct": 2.239,
+          "rsi": 55.6,
+          "vol_factor": 2.0,
+          "score": 2.29
         }
       }
     ],
@@ -980,6 +1004,23 @@
           "rsi": 54.9,
           "vol_factor": 0.82,
           "score": 2.01
+        }
+      },
+      {
+        "time": "2026-12-18 21:21:20",
+        "iteration": 13,
+        "action": "BUY",
+        "symbol": "TATACONSUM",
+        "qty": 1,
+        "price": 1169.2,
+        "cost": 1169.2,
+        "score": {
+          "last": 1169.2,
+          "mom_30m_pct": 0.412,
+          "intraday_pct": 2.239,
+          "rsi": 55.6,
+          "vol_factor": 2.0,
+          "score": 2.29
         }
       }
     ],
