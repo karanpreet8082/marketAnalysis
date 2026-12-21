@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-21",
     "total_iterations": 14,
-    "iterations_run": 8,
+    "iterations_run": 9,
     "iteration_log": [
       {
         "iteration": 1,
@@ -75,9 +75,18 @@
         "invested_today_after": 63039.2,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 24
+      },
+      {
+        "iteration": 9,
+        "time": "2026-12-21 22:17:19",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 72033.9,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 27
       }
     ],
-    "invested_today": 63039.201171875,
+    "invested_today": 72033.9013671875,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -431,6 +440,51 @@
         "buy_price": 1114.8,
         "buy_time": "2026-12-21 21:27:19",
         "iteration": 8,
+        "score_info": {
+          "last": 1114.8,
+          "mom_30m_pct": 0.135,
+          "intraday_pct": 0.741,
+          "rsi": 59.5,
+          "vol_factor": 2.0,
+          "score": 1.424
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 3,
+        "buy_price": 787.5,
+        "buy_time": "2026-12-21 22:17:19",
+        "iteration": 9,
+        "score_info": {
+          "last": 787.5,
+          "mom_30m_pct": 0.318,
+          "intraday_pct": 0.6,
+          "rsi": 56.5,
+          "vol_factor": 2.0,
+          "score": 1.658
+        }
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "qty": 1,
+        "buy_price": 2173.0,
+        "buy_time": "2026-12-21 22:17:19",
+        "iteration": 9,
+        "score_info": {
+          "last": 2173.0,
+          "mom_30m_pct": 0.254,
+          "intraday_pct": 0.588,
+          "rsi": 71.8,
+          "vol_factor": 2.0,
+          "score": 1.557
+        }
+      },
+      {
+        "symbol": "INFY",
+        "qty": 4,
+        "buy_price": 1114.8,
+        "buy_time": "2026-12-21 22:17:19",
+        "iteration": 9,
         "score_info": {
           "last": 1114.8,
           "mom_30m_pct": 0.135,
@@ -841,6 +895,57 @@
         "qty": 3,
         "price": 1114.8,
         "cost": 3344.4,
+        "score": {
+          "last": 1114.8,
+          "mom_30m_pct": 0.135,
+          "intraday_pct": 0.741,
+          "rsi": 59.5,
+          "vol_factor": 2.0,
+          "score": 1.424
+        }
+      },
+      {
+        "time": "2026-12-21 22:17:19",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 3,
+        "price": 787.5,
+        "cost": 2362.5,
+        "score": {
+          "last": 787.5,
+          "mom_30m_pct": 0.318,
+          "intraday_pct": 0.6,
+          "rsi": 56.5,
+          "vol_factor": 2.0,
+          "score": 1.658
+        }
+      },
+      {
+        "time": "2026-12-21 22:17:19",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "HINDUNILVR",
+        "qty": 1,
+        "price": 2173.0,
+        "cost": 2173.0,
+        "score": {
+          "last": 2173.0,
+          "mom_30m_pct": 0.254,
+          "intraday_pct": 0.588,
+          "rsi": 71.8,
+          "vol_factor": 2.0,
+          "score": 1.557
+        }
+      },
+      {
+        "time": "2026-12-21 22:17:19",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "INFY",
+        "qty": 4,
+        "price": 1114.8,
+        "cost": 4459.2,
         "score": {
           "last": 1114.8,
           "mom_30m_pct": 0.135,
