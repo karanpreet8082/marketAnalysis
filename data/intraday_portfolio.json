@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-22",
     "total_iterations": 14,
-    "iterations_run": 8,
+    "iterations_run": 9,
     "iteration_log": [
       {
         "iteration": 1,
@@ -75,9 +75,18 @@
         "invested_today_after": 59229.8,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 15
+      },
+      {
+        "iteration": 9,
+        "time": "2026-12-22 19:21:26",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 69206.75,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 17
       }
     ],
-    "invested_today": 59229.80108642578,
+    "invested_today": 69206.7512512207,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -296,6 +305,36 @@
         "buy_price": 301.35,
         "buy_time": "2026-12-22 18:26:51",
         "iteration": 8,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "buy_price": 1818.9,
+        "buy_time": "2026-12-22 19:21:26",
+        "iteration": 9,
+        "score_info": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 15,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 19:21:26",
+        "iteration": 9,
         "score_info": {
           "last": 301.35,
           "mom_30m_pct": 0.133,
@@ -548,6 +587,40 @@
       {
         "time": "2026-12-22 18:26:51",
         "iteration": 8,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 15,
+        "price": 301.35,
+        "cost": 4520.25,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "time": "2026-12-22 19:21:26",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "price": 1818.9,
+        "cost": 5456.7,
+        "score": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "time": "2026-12-22 19:21:26",
+        "iteration": 9,
         "action": "BUY",
         "symbol": "ITC",
         "qty": 15,
