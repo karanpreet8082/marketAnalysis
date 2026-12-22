@@ -1,5 +1,42 @@
 [
   {
+    "timestamp": "2026-11-16 21:57 IST",
+    "budget": 50000.0,
+    "allocated": 49062.08000000001,
+    "positions": 8,
+    "summary": {
+      "total_positions": 8,
+      "total_invested": 49062.08,
+      "cash_reserve": 937.92,
+      "avg_confidence": 0.52,
+      "bucket_allocation": {
+        "conservative": {
+          "amount": 24860.730000000003,
+          "percent": 49.7,
+          "positions": 3
+        },
+        "moderate": {
+          "amount": 16837.5,
+          "percent": 33.7,
+          "positions": 3
+        },
+        "aggressive": {
+          "amount": 7363.85,
+          "percent": 14.7,
+          "positions": 2
+        }
+      },
+      "expected_gain_percent": 6.7,
+      "max_loss_percent": 4.7,
+      "sector_distribution": {
+        "Unknown": 3,
+        "Financial Services": 3,
+        "Industrials": 1,
+        "Basic Materials": 1
+      }
+    }
+  },
+  {
     "timestamp": "2026-11-17 20:22 IST",
     "budget": 50000.0,
     "allocated": 49472.31999999999,
@@ -1747,41 +1784,6 @@
       "max_loss_percent": 0.0,
       "sector_distribution": {
         "Unknown": 5
-      }
-    }
-  },
-  {
-    "timestamp": "2026-12-22 17:37 IST",
-    "budget": 50000.0,
-    "allocated": 26331.58,
-    "positions": 4,
-    "summary": {
-      "total_positions": 4,
-      "total_invested": 26331.58,
-      "cash_reserve": 23668.42,
-      "avg_confidence": 0.51,
-      "bucket_allocation": {
-        "conservative": {
-          "amount": 18893.0,
-          "percent": 37.8,
-          "positions": 2
-        },
-        "moderate": {
-          "amount": 0,
-          "percent": 0.0,
-          "positions": 0
-        },
-        "aggressive": {
-          "amount": 7438.58,
-          "percent": 14.9,
-          "positions": 2
-        }
-      },
-      "expected_gain_percent": 6.0,
-      "max_loss_percent": 4.0,
-      "sector_distribution": {
-        "Unknown": 3,
-        "Basic Materials": 1
       }
     }
   }
