@@ -1,5 +1,871 @@
 {
-  "current_day": null,
+  "current_day": {
+    "date": "2026-12-22",
+    "total_iterations": 14,
+    "iterations_run": 13,
+    "iteration_log": [
+      {
+        "iteration": 1,
+        "time": "2026-12-22 00:43:20",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 7879.9,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 3
+      },
+      {
+        "iteration": 2,
+        "time": "2026-12-22 01:03:41",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 15759.8,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 6
+      },
+      {
+        "iteration": 3,
+        "time": "2026-12-22 16:20:38",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 21184.1,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 7
+      },
+      {
+        "iteration": 4,
+        "time": "2026-12-22 16:39:03",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 26909.75,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 8
+      },
+      {
+        "iteration": 5,
+        "time": "2026-12-22 17:21:39",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 32936.75,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 9
+      },
+      {
+        "iteration": 6,
+        "time": "2026-12-22 17:37:46",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 39275.9,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 11
+      },
+      {
+        "iteration": 7,
+        "time": "2026-12-22 18:05:09",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 49252.85,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 13
+      },
+      {
+        "iteration": 8,
+        "time": "2026-12-22 18:26:51",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 59229.8,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 15
+      },
+      {
+        "iteration": 9,
+        "time": "2026-12-22 19:21:26",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 69206.75,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 17
+      },
+      {
+        "iteration": 10,
+        "time": "2026-12-22 19:58:28",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 79183.7,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 19
+      },
+      {
+        "iteration": 11,
+        "time": "2026-12-22 20:24:20",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 89462.0,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 21
+      },
+      {
+        "iteration": 12,
+        "time": "2026-12-22 20:47:55",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 99740.3,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 23
+      },
+      {
+        "iteration": 13,
+        "time": "2026-12-22 21:25:20",
+        "n_bought": 0,
+        "n_sold": 0,
+        "invested_today_after": 99740.3,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 23
+      }
+    ],
+    "invested_today": 99740.3017578125,
+    "realized_pnl_today": 0.0,
+    "open_positions": [
+      {
+        "symbol": "DLF",
+        "qty": 3,
+        "buy_price": 787.5,
+        "buy_time": "2026-12-22 00:43:20",
+        "iteration": 1,
+        "score_info": {
+          "last": 787.5,
+          "mom_30m_pct": 0.318,
+          "intraday_pct": 0.6,
+          "rsi": 56.5,
+          "vol_factor": 2.0,
+          "score": 1.658
+        }
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "qty": 1,
+        "buy_price": 2173.0,
+        "buy_time": "2026-12-22 00:43:20",
+        "iteration": 1,
+        "score_info": {
+          "last": 2173.0,
+          "mom_30m_pct": 0.254,
+          "intraday_pct": 0.588,
+          "rsi": 71.8,
+          "vol_factor": 2.0,
+          "score": 1.557
+        }
+      },
+      {
+        "symbol": "INFY",
+        "qty": 3,
+        "buy_price": 1114.8,
+        "buy_time": "2026-12-22 00:43:20",
+        "iteration": 1,
+        "score_info": {
+          "last": 1114.8,
+          "mom_30m_pct": 0.135,
+          "intraday_pct": 0.741,
+          "rsi": 59.5,
+          "vol_factor": 2.0,
+          "score": 1.424
+        }
+      },
+      {
+        "symbol": "DLF",
+        "qty": 3,
+        "buy_price": 787.5,
+        "buy_time": "2026-12-22 01:03:41",
+        "iteration": 2,
+        "score_info": {
+          "last": 787.5,
+          "mom_30m_pct": 0.318,
+          "intraday_pct": 0.6,
+          "rsi": 56.5,
+          "vol_factor": 2.0,
+          "score": 1.658
+        }
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "qty": 1,
+        "buy_price": 2173.0,
+        "buy_time": "2026-12-22 01:03:41",
+        "iteration": 2,
+        "score_info": {
+          "last": 2173.0,
+          "mom_30m_pct": 0.254,
+          "intraday_pct": 0.588,
+          "rsi": 71.8,
+          "vol_factor": 2.0,
+          "score": 1.557
+        }
+      },
+      {
+        "symbol": "INFY",
+        "qty": 3,
+        "buy_price": 1114.8,
+        "buy_time": "2026-12-22 01:03:41",
+        "iteration": 2,
+        "score_info": {
+          "last": 1114.8,
+          "mom_30m_pct": 0.135,
+          "intraday_pct": 0.741,
+          "rsi": 59.5,
+          "vol_factor": 2.0,
+          "score": 1.424
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 18,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 16:20:38",
+        "iteration": 3,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 19,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 16:39:03",
+        "iteration": 4,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 20,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 17:21:39",
+        "iteration": 5,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "symbol": "BAJAJFINSV",
+        "qty": 1,
+        "buy_price": 1818.9,
+        "buy_time": "2026-12-22 17:37:46",
+        "iteration": 6,
+        "score_info": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 15,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 17:37:46",
+        "iteration": 6,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "buy_price": 1818.9,
+        "buy_time": "2026-12-22 18:05:09",
+        "iteration": 7,
+        "score_info": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 15,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 18:05:09",
+        "iteration": 7,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "buy_price": 1818.9,
+        "buy_time": "2026-12-22 18:26:51",
+        "iteration": 8,
+        "score_info": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 15,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 18:26:51",
+        "iteration": 8,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "buy_price": 1818.9,
+        "buy_time": "2026-12-22 19:21:26",
+        "iteration": 9,
+        "score_info": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 15,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 19:21:26",
+        "iteration": 9,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "buy_price": 1818.9,
+        "buy_time": "2026-12-22 19:58:28",
+        "iteration": 10,
+        "score_info": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 15,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 19:58:28",
+        "iteration": 10,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "buy_price": 1818.9,
+        "buy_time": "2026-12-22 20:24:20",
+        "iteration": 11,
+        "score_info": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 16,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 20:24:20",
+        "iteration": 11,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "buy_price": 1818.9,
+        "buy_time": "2026-12-22 20:47:55",
+        "iteration": 12,
+        "score_info": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 16,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 20:47:55",
+        "iteration": 12,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      }
+    ],
+    "trades": [
+      {
+        "time": "2026-12-22 00:43:20",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 3,
+        "price": 787.5,
+        "cost": 2362.5,
+        "score": {
+          "last": 787.5,
+          "mom_30m_pct": 0.318,
+          "intraday_pct": 0.6,
+          "rsi": 56.5,
+          "vol_factor": 2.0,
+          "score": 1.658
+        }
+      },
+      {
+        "time": "2026-12-22 00:43:20",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "HINDUNILVR",
+        "qty": 1,
+        "price": 2173.0,
+        "cost": 2173.0,
+        "score": {
+          "last": 2173.0,
+          "mom_30m_pct": 0.254,
+          "intraday_pct": 0.588,
+          "rsi": 71.8,
+          "vol_factor": 2.0,
+          "score": 1.557
+        }
+      },
+      {
+        "time": "2026-12-22 00:43:20",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "INFY",
+        "qty": 3,
+        "price": 1114.8,
+        "cost": 3344.4,
+        "score": {
+          "last": 1114.8,
+          "mom_30m_pct": 0.135,
+          "intraday_pct": 0.741,
+          "rsi": 59.5,
+          "vol_factor": 2.0,
+          "score": 1.424
+        }
+      },
+      {
+        "time": "2026-12-22 01:03:41",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "DLF",
+        "qty": 3,
+        "price": 787.5,
+        "cost": 2362.5,
+        "score": {
+          "last": 787.5,
+          "mom_30m_pct": 0.318,
+          "intraday_pct": 0.6,
+          "rsi": 56.5,
+          "vol_factor": 2.0,
+          "score": 1.658
+        }
+      },
+      {
+        "time": "2026-12-22 01:03:41",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "HINDUNILVR",
+        "qty": 1,
+        "price": 2173.0,
+        "cost": 2173.0,
+        "score": {
+          "last": 2173.0,
+          "mom_30m_pct": 0.254,
+          "intraday_pct": 0.588,
+          "rsi": 71.8,
+          "vol_factor": 2.0,
+          "score": 1.557
+        }
+      },
+      {
+        "time": "2026-12-22 01:03:41",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "INFY",
+        "qty": 3,
+        "price": 1114.8,
+        "cost": 3344.4,
+        "score": {
+          "last": 1114.8,
+          "mom_30m_pct": 0.135,
+          "intraday_pct": 0.741,
+          "rsi": 59.5,
+          "vol_factor": 2.0,
+          "score": 1.424
+        }
+      },
+      {
+        "time": "2026-12-22 16:20:38",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 18,
+        "price": 301.35,
+        "cost": 5424.3,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "time": "2026-12-22 16:39:03",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 19,
+        "price": 301.35,
+        "cost": 5725.65,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "time": "2026-12-22 17:21:39",
+        "iteration": 5,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 20,
+        "price": 301.35,
+        "cost": 6027.0,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "time": "2026-12-22 17:37:46",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "BAJAJFINSV",
+        "qty": 1,
+        "price": 1818.9,
+        "cost": 1818.9,
+        "score": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "time": "2026-12-22 17:37:46",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 15,
+        "price": 301.35,
+        "cost": 4520.25,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "time": "2026-12-22 18:05:09",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "price": 1818.9,
+        "cost": 5456.7,
+        "score": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "time": "2026-12-22 18:05:09",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 15,
+        "price": 301.35,
+        "cost": 4520.25,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "time": "2026-12-22 18:26:51",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "price": 1818.9,
+        "cost": 5456.7,
+        "score": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "time": "2026-12-22 18:26:51",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 15,
+        "price": 301.35,
+        "cost": 4520.25,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "time": "2026-12-22 19:21:26",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "price": 1818.9,
+        "cost": 5456.7,
+        "score": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "time": "2026-12-22 19:21:26",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 15,
+        "price": 301.35,
+        "cost": 4520.25,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "time": "2026-12-22 19:58:28",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "price": 1818.9,
+        "cost": 5456.7,
+        "score": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "time": "2026-12-22 19:58:28",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 15,
+        "price": 301.35,
+        "cost": 4520.25,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "time": "2026-12-22 20:24:20",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "price": 1818.9,
+        "cost": 5456.7,
+        "score": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "time": "2026-12-22 20:24:20",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 16,
+        "price": 301.35,
+        "cost": 4821.6,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      },
+      {
+        "time": "2026-12-22 20:47:55",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "BAJAJFINSV",
+        "qty": 3,
+        "price": 1818.9,
+        "cost": 5456.7,
+        "score": {
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "time": "2026-12-22 20:47:55",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 16,
+        "price": 301.35,
+        "cost": 4821.6,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
+        }
+      }
+    ],
+    "closed": false
+  },
   "history": [
     {
       "date": "2026-06-03",
@@ -122791,696 +123657,20 @@
       "n_sells": 36,
       "feedback": "Day P&L \u20b90 on \u20b999478 deployed (0.00%). Profitable day \u2014 keep current parameters.",
       "profitable": false
-    },
-    {
-      "date": "2026-12-22",
-      "iterations_run": 14,
-      "invested": 99740.3,
-      "realized_pnl": -66.0,
-      "pnl_pct": -0.066,
-      "trades": [
-        {
-          "time": "2026-12-22 00:43:20",
-          "iteration": 1,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 3,
-          "price": 787.5,
-          "cost": 2362.5,
-          "score": {
-            "last": 787.5,
-            "mom_30m_pct": 0.318,
-            "intraday_pct": 0.6,
-            "rsi": 56.5,
-            "vol_factor": 2.0,
-            "score": 1.658
-          }
-        },
-        {
-          "time": "2026-12-22 00:43:20",
-          "iteration": 1,
-          "action": "BUY",
-          "symbol": "HINDUNILVR",
-          "qty": 1,
-          "price": 2173.0,
-          "cost": 2173.0,
-          "score": {
-            "last": 2173.0,
-            "mom_30m_pct": 0.254,
-            "intraday_pct": 0.588,
-            "rsi": 71.8,
-            "vol_factor": 2.0,
-            "score": 1.557
-          }
-        },
-        {
-          "time": "2026-12-22 00:43:20",
-          "iteration": 1,
-          "action": "BUY",
-          "symbol": "INFY",
-          "qty": 3,
-          "price": 1114.8,
-          "cost": 3344.4,
-          "score": {
-            "last": 1114.8,
-            "mom_30m_pct": 0.135,
-            "intraday_pct": 0.741,
-            "rsi": 59.5,
-            "vol_factor": 2.0,
-            "score": 1.424
-          }
-        },
-        {
-          "time": "2026-12-22 01:03:41",
-          "iteration": 2,
-          "action": "BUY",
-          "symbol": "DLF",
-          "qty": 3,
-          "price": 787.5,
-          "cost": 2362.5,
-          "score": {
-            "last": 787.5,
-            "mom_30m_pct": 0.318,
-            "intraday_pct": 0.6,
-            "rsi": 56.5,
-            "vol_factor": 2.0,
-            "score": 1.658
-          }
-        },
-        {
-          "time": "2026-12-22 01:03:41",
-          "iteration": 2,
-          "action": "BUY",
-          "symbol": "HINDUNILVR",
-          "qty": 1,
-          "price": 2173.0,
-          "cost": 2173.0,
-          "score": {
-            "last": 2173.0,
-            "mom_30m_pct": 0.254,
-            "intraday_pct": 0.588,
-            "rsi": 71.8,
-            "vol_factor": 2.0,
-            "score": 1.557
-          }
-        },
-        {
-          "time": "2026-12-22 01:03:41",
-          "iteration": 2,
-          "action": "BUY",
-          "symbol": "INFY",
-          "qty": 3,
-          "price": 1114.8,
-          "cost": 3344.4,
-          "score": {
-            "last": 1114.8,
-            "mom_30m_pct": 0.135,
-            "intraday_pct": 0.741,
-            "rsi": 59.5,
-            "vol_factor": 2.0,
-            "score": 1.424
-          }
-        },
-        {
-          "time": "2026-12-22 16:20:38",
-          "iteration": 3,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 18,
-          "price": 301.35,
-          "cost": 5424.3,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-22 16:39:03",
-          "iteration": 4,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 19,
-          "price": 301.35,
-          "cost": 5725.65,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-22 17:21:39",
-          "iteration": 5,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 20,
-          "price": 301.35,
-          "cost": 6027.0,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-22 17:37:46",
-          "iteration": 6,
-          "action": "BUY",
-          "symbol": "BAJAJFINSV",
-          "qty": 1,
-          "price": 1818.9,
-          "cost": 1818.9,
-          "score": {
-            "last": 1818.9,
-            "mom_30m_pct": 0.409,
-            "intraday_pct": -0.845,
-            "rsi": 66.4,
-            "vol_factor": 2.0,
-            "score": 1.359
-          }
-        },
-        {
-          "time": "2026-12-22 17:37:46",
-          "iteration": 6,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 15,
-          "price": 301.35,
-          "cost": 4520.25,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-22 18:05:09",
-          "iteration": 7,
-          "action": "BUY",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "cost": 5456.7,
-          "score": {
-            "last": 1818.9,
-            "mom_30m_pct": 0.409,
-            "intraday_pct": -0.845,
-            "rsi": 66.4,
-            "vol_factor": 2.0,
-            "score": 1.359
-          }
-        },
-        {
-          "time": "2026-12-22 18:05:09",
-          "iteration": 7,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 15,
-          "price": 301.35,
-          "cost": 4520.25,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-22 18:26:51",
-          "iteration": 8,
-          "action": "BUY",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "cost": 5456.7,
-          "score": {
-            "last": 1818.9,
-            "mom_30m_pct": 0.409,
-            "intraday_pct": -0.845,
-            "rsi": 66.4,
-            "vol_factor": 2.0,
-            "score": 1.359
-          }
-        },
-        {
-          "time": "2026-12-22 18:26:51",
-          "iteration": 8,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 15,
-          "price": 301.35,
-          "cost": 4520.25,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-22 19:21:26",
-          "iteration": 9,
-          "action": "BUY",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "cost": 5456.7,
-          "score": {
-            "last": 1818.9,
-            "mom_30m_pct": 0.409,
-            "intraday_pct": -0.845,
-            "rsi": 66.4,
-            "vol_factor": 2.0,
-            "score": 1.359
-          }
-        },
-        {
-          "time": "2026-12-22 19:21:26",
-          "iteration": 9,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 15,
-          "price": 301.35,
-          "cost": 4520.25,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-22 19:58:28",
-          "iteration": 10,
-          "action": "BUY",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "cost": 5456.7,
-          "score": {
-            "last": 1818.9,
-            "mom_30m_pct": 0.409,
-            "intraday_pct": -0.845,
-            "rsi": 66.4,
-            "vol_factor": 2.0,
-            "score": 1.359
-          }
-        },
-        {
-          "time": "2026-12-22 19:58:28",
-          "iteration": 10,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 15,
-          "price": 301.35,
-          "cost": 4520.25,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-22 20:24:20",
-          "iteration": 11,
-          "action": "BUY",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "cost": 5456.7,
-          "score": {
-            "last": 1818.9,
-            "mom_30m_pct": 0.409,
-            "intraday_pct": -0.845,
-            "rsi": 66.4,
-            "vol_factor": 2.0,
-            "score": 1.359
-          }
-        },
-        {
-          "time": "2026-12-22 20:24:20",
-          "iteration": 11,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 16,
-          "price": 301.35,
-          "cost": 4821.6,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-22 20:47:55",
-          "iteration": 12,
-          "action": "BUY",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "cost": 5456.7,
-          "score": {
-            "last": 1818.9,
-            "mom_30m_pct": 0.409,
-            "intraday_pct": -0.845,
-            "rsi": 66.4,
-            "vol_factor": 2.0,
-            "score": 1.359
-          }
-        },
-        {
-          "time": "2026-12-22 20:47:55",
-          "iteration": 12,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 16,
-          "price": 301.35,
-          "cost": 4821.6,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 3,
-          "price": 784.0,
-          "buy_price": 787.5,
-          "pnl": -10.5,
-          "pnl_pct": -0.44,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDUNILVR",
-          "qty": 1,
-          "price": 2153.5,
-          "buy_price": 2173.0,
-          "pnl": -19.5,
-          "pnl_pct": -0.9,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "INFY",
-          "qty": 3,
-          "price": 1113.8,
-          "buy_price": 1114.8,
-          "pnl": -3.0,
-          "pnl_pct": -0.09,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "DLF",
-          "qty": 3,
-          "price": 784.0,
-          "buy_price": 787.5,
-          "pnl": -10.5,
-          "pnl_pct": -0.44,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "HINDUNILVR",
-          "qty": 1,
-          "price": 2153.5,
-          "buy_price": 2173.0,
-          "pnl": -19.5,
-          "pnl_pct": -0.9,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "INFY",
-          "qty": 3,
-          "price": 1113.8,
-          "buy_price": 1114.8,
-          "pnl": -3.0,
-          "pnl_pct": -0.09,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 18,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 19,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 20,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJAJFINSV",
-          "qty": 1,
-          "price": 1818.9,
-          "buy_price": 1818.9,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 15,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "buy_price": 1818.9,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 15,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "buy_price": 1818.9,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 15,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "buy_price": 1818.9,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 15,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "buy_price": 1818.9,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 15,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "buy_price": 1818.9,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 16,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJAJFINSV",
-          "qty": 3,
-          "price": 1818.9,
-          "buy_price": 1818.9,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-22 21:44:43",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 16,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        }
-      ],
-      "n_buys": 23,
-      "n_sells": 23,
-      "feedback": "Day P&L \u20b9-66 on \u20b999740 deployed (-0.07%). Worst trade: HINDUNILVR (P&L \u20b9-20, -0.90%). Consider tighter stop on entries with weaker momentum scores. 23 EOD force-sells contributed \u20b9-66. Earlier intraday exits (lower take-profit threshold) might have preserved capital.",
-      "profitable": false
     }
   ],
   "stats": {
-    "total_days": 162,
+    "total_days": 161,
     "winning_days": 72,
-    "losing_days": 56,
-    "total_realized_pnl": 2226.87,
+    "losing_days": 55,
+    "total_realized_pnl": 2292.87,
     "best_day_pnl": 958.05,
     "worst_day_pnl": -905.05,
     "feedback_notes": [
+      {
+        "date": "2026-11-20",
+        "note": "Day P&L \u20b90 on \u20b98037 deployed (0.00%). Profitable day \u2014 keep current parameters."
+      },
       {
         "date": "2026-11-23",
         "note": "Day P&L \u20b90 on \u20b953575 deployed (0.00%). Profitable day \u2014 keep current parameters."
@@ -123596,10 +123786,6 @@
       {
         "date": "2026-12-21",
         "note": "Day P&L \u20b90 on \u20b999478 deployed (0.00%). Profitable day \u2014 keep current parameters."
-      },
-      {
-        "date": "2026-12-22",
-        "note": "Day P&L \u20b9-66 on \u20b999740 deployed (-0.07%). Worst trade: HINDUNILVR (P&L \u20b9-20, -0.90%). Consider tighter stop on entries with weaker momentum scores. 23 EOD force-sells contributed \u20b9-66. Earlier intraday exits (lower take-profit threshold) might have preserved capital."
       }
     ]
   }
