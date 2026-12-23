@@ -1,86 +1,127 @@
 {
   "current_day": {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "total_iterations": 14,
-    "iterations_run": 1,
+    "iterations_run": 2,
     "iteration_log": [
       {
         "iteration": 1,
-        "time": "2026-12-23 16:27:38",
+        "time": "2026-12-22 22:28:22",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 5424.3,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 1
+      },
+      {
+        "iteration": 2,
+        "time": "2026-12-22 22:46:59",
         "n_bought": 2,
         "n_sold": 0,
-        "invested_today_after": 7459.0,
+        "invested_today_after": 10859.4,
         "realized_pnl_today_after": 0.0,
-        "open_positions_after": 2
+        "open_positions_after": 3
       }
     ],
-    "invested_today": 7459.0,
+    "invested_today": 10859.400207519531,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
-        "symbol": "HINDUNILVR",
-        "qty": 2,
-        "buy_price": 2179.5,
-        "buy_time": "2026-12-23 16:27:38",
+        "symbol": "ITC",
+        "qty": 18,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 22:28:22",
         "iteration": 1,
         "score_info": {
-          "last": 2179.5,
-          "mom_30m_pct": 0.521,
-          "intraday_pct": 1.989,
-          "rsi": 74.5,
-          "vol_factor": 1.63,
-          "score": 2.008
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
         }
       },
       {
-        "symbol": "GRASIM",
+        "symbol": "BAJAJFINSV",
         "qty": 1,
-        "buy_price": 3100.0,
-        "buy_time": "2026-12-23 16:27:38",
-        "iteration": 1,
+        "buy_price": 1818.9,
+        "buy_time": "2026-12-22 22:46:59",
+        "iteration": 2,
         "score_info": {
-          "last": 3100.0,
-          "mom_30m_pct": 0.405,
-          "intraday_pct": 1.307,
-          "rsi": 47.1,
-          "vol_factor": 1.96,
-          "score": 1.963
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "symbol": "ITC",
+        "qty": 12,
+        "buy_price": 301.35,
+        "buy_time": "2026-12-22 22:46:59",
+        "iteration": 2,
+        "score_info": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
         }
       }
     ],
     "trades": [
       {
-        "time": "2026-12-23 16:27:38",
+        "time": "2026-12-22 22:28:22",
         "iteration": 1,
         "action": "BUY",
-        "symbol": "HINDUNILVR",
-        "qty": 2,
-        "price": 2179.5,
-        "cost": 4359.0,
+        "symbol": "ITC",
+        "qty": 18,
+        "price": 301.35,
+        "cost": 5424.3,
         "score": {
-          "last": 2179.5,
-          "mom_30m_pct": 0.521,
-          "intraday_pct": 1.989,
-          "rsi": 74.5,
-          "vol_factor": 1.63,
-          "score": 2.008
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
         }
       },
       {
-        "time": "2026-12-23 16:27:38",
-        "iteration": 1,
+        "time": "2026-12-22 22:46:59",
+        "iteration": 2,
         "action": "BUY",
-        "symbol": "GRASIM",
+        "symbol": "BAJAJFINSV",
         "qty": 1,
-        "price": 3100.0,
-        "cost": 3100.0,
+        "price": 1818.9,
+        "cost": 1818.9,
         "score": {
-          "last": 3100.0,
-          "mom_30m_pct": 0.405,
-          "intraday_pct": 1.307,
-          "rsi": 47.1,
-          "vol_factor": 1.96,
-          "score": 1.963
+          "last": 1818.9,
+          "mom_30m_pct": 0.409,
+          "intraday_pct": -0.845,
+          "rsi": 66.4,
+          "vol_factor": 2.0,
+          "score": 1.359
+        }
+      },
+      {
+        "time": "2026-12-22 22:46:59",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "ITC",
+        "qty": 12,
+        "price": 301.35,
+        "cost": 3616.2,
+        "score": {
+          "last": 301.35,
+          "mom_30m_pct": 0.133,
+          "intraday_pct": 0.033,
+          "rsi": 65.6,
+          "vol_factor": 2.0,
+          "score": 1.207
         }
       }
     ],
@@ -123557,116 +123598,20 @@
       "n_sells": 23,
       "feedback": "Day P&L \u20b9-66 on \u20b999740 deployed (-0.07%). Worst trade: HINDUNILVR (P&L \u20b9-20, -0.90%). Consider tighter stop on entries with weaker momentum scores. 23 EOD force-sells contributed \u20b9-66. Earlier intraday exits (lower take-profit threshold) might have preserved capital.",
       "profitable": false
-    },
-    {
-      "date": "2026-12-22",
-      "iterations_run": 2,
-      "invested": 10859.4,
-      "realized_pnl": 0.0,
-      "pnl_pct": 0.0,
-      "trades": [
-        {
-          "time": "2026-12-22 22:28:22",
-          "iteration": 1,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 18,
-          "price": 301.35,
-          "cost": 5424.3,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-22 22:46:59",
-          "iteration": 2,
-          "action": "BUY",
-          "symbol": "BAJAJFINSV",
-          "qty": 1,
-          "price": 1818.9,
-          "cost": 1818.9,
-          "score": {
-            "last": 1818.9,
-            "mom_30m_pct": 0.409,
-            "intraday_pct": -0.845,
-            "rsi": 66.4,
-            "vol_factor": 2.0,
-            "score": 1.359
-          }
-        },
-        {
-          "time": "2026-12-22 22:46:59",
-          "iteration": 2,
-          "action": "BUY",
-          "symbol": "ITC",
-          "qty": 12,
-          "price": 301.35,
-          "cost": 3616.2,
-          "score": {
-            "last": 301.35,
-            "mom_30m_pct": 0.133,
-            "intraday_pct": 0.033,
-            "rsi": 65.6,
-            "vol_factor": 2.0,
-            "score": 1.207
-          }
-        },
-        {
-          "time": "2026-12-23 16:27:32",
-          "iteration": 3,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 18,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "STALE_DAY_FORCE_CLOSE"
-        },
-        {
-          "time": "2026-12-23 16:27:32",
-          "iteration": 3,
-          "action": "SELL",
-          "symbol": "BAJAJFINSV",
-          "qty": 1,
-          "price": 1818.9,
-          "buy_price": 1818.9,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "STALE_DAY_FORCE_CLOSE"
-        },
-        {
-          "time": "2026-12-23 16:27:32",
-          "iteration": 3,
-          "action": "SELL",
-          "symbol": "ITC",
-          "qty": 12,
-          "price": 301.35,
-          "buy_price": 301.35,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "STALE_DAY_FORCE_CLOSE"
-        }
-      ],
-      "n_buys": 3,
-      "n_sells": 3,
-      "feedback": "Day P&L \u20b90 on \u20b910859 deployed (0.00%). Profitable day \u2014 keep current parameters.",
-      "profitable": false
     }
   ],
   "stats": {
-    "total_days": 163,
+    "total_days": 162,
     "winning_days": 72,
     "losing_days": 56,
     "total_realized_pnl": 2226.87,
     "best_day_pnl": 958.05,
     "worst_day_pnl": -905.05,
     "feedback_notes": [
+      {
+        "date": "2026-11-23",
+        "note": "Day P&L \u20b90 on \u20b953575 deployed (0.00%). Profitable day \u2014 keep current parameters."
+      },
       {
         "date": "2026-11-24",
         "note": "Day P&L \u20b90 on \u20b999290 deployed (0.00%). Profitable day \u2014 keep current parameters."
@@ -123782,10 +123727,6 @@
       {
         "date": "2026-12-22",
         "note": "Day P&L \u20b9-66 on \u20b999740 deployed (-0.07%). Worst trade: HINDUNILVR (P&L \u20b9-20, -0.90%). Consider tighter stop on entries with weaker momentum scores. 23 EOD force-sells contributed \u20b9-66. Earlier intraday exits (lower take-profit threshold) might have preserved capital."
-      },
-      {
-        "date": "2026-12-22",
-        "note": "Day P&L \u20b90 on \u20b910859 deployed (0.00%). Profitable day \u2014 keep current parameters."
       }
     ]
   }
