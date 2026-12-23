@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-23",
     "total_iterations": 14,
-    "iterations_run": 12,
+    "iterations_run": 11,
     "iteration_log": [
       {
         "iteration": 1,
@@ -102,18 +102,9 @@
         "invested_today_after": 89919.0,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 24
-      },
-      {
-        "iteration": 12,
-        "time": "2026-12-23 21:32:26",
-        "n_bought": 2,
-        "n_sold": 0,
-        "invested_today_after": 99557.5,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 26
       }
     ],
-    "invested_today": 99557.5,
+    "invested_today": 89919.0,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -474,36 +465,6 @@
           "rsi": 55.6,
           "vol_factor": 2.0,
           "score": 1.685
-        }
-      },
-      {
-        "symbol": "HINDUNILVR",
-        "qty": 3,
-        "buy_price": 2179.5,
-        "buy_time": "2026-12-23 21:32:26",
-        "iteration": 12,
-        "score_info": {
-          "last": 2179.5,
-          "mom_30m_pct": 0.521,
-          "intraday_pct": 1.989,
-          "rsi": 74.5,
-          "vol_factor": 1.63,
-          "score": 2.008
-        }
-      },
-      {
-        "symbol": "GRASIM",
-        "qty": 1,
-        "buy_price": 3100.0,
-        "buy_time": "2026-12-23 21:32:26",
-        "iteration": 12,
-        "score_info": {
-          "last": 3100.0,
-          "mom_30m_pct": 0.405,
-          "intraday_pct": 1.307,
-          "rsi": 47.1,
-          "vol_factor": 1.96,
-          "score": 1.963
         }
       }
     ],
@@ -914,40 +875,6 @@
           "rsi": 55.6,
           "vol_factor": 2.0,
           "score": 1.685
-        }
-      },
-      {
-        "time": "2026-12-23 21:32:26",
-        "iteration": 12,
-        "action": "BUY",
-        "symbol": "HINDUNILVR",
-        "qty": 3,
-        "price": 2179.5,
-        "cost": 6538.5,
-        "score": {
-          "last": 2179.5,
-          "mom_30m_pct": 0.521,
-          "intraday_pct": 1.989,
-          "rsi": 74.5,
-          "vol_factor": 1.63,
-          "score": 2.008
-        }
-      },
-      {
-        "time": "2026-12-23 21:32:26",
-        "iteration": 12,
-        "action": "BUY",
-        "symbol": "GRASIM",
-        "qty": 1,
-        "price": 3100.0,
-        "cost": 3100.0,
-        "score": {
-          "last": 3100.0,
-          "mom_30m_pct": 0.405,
-          "intraday_pct": 1.307,
-          "rsi": 47.1,
-          "vol_factor": 1.96,
-          "score": 1.963
         }
       }
     ],
