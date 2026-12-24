@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-24",
     "total_iterations": 14,
-    "iterations_run": 4,
+    "iterations_run": 5,
     "iteration_log": [
       {
         "iteration": 1,
@@ -39,9 +39,18 @@
         "invested_today_after": 25255.5,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 6
+      },
+      {
+        "iteration": 5,
+        "time": "2026-12-24 17:49:29",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 29835.3,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 7
       }
     ],
-    "invested_today": 25255.499389648438,
+    "invested_today": 29835.299194335938,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -125,6 +134,21 @@
         "buy_price": 2289.9,
         "buy_time": "2026-12-24 17:28:07",
         "iteration": 4,
+        "score_info": {
+          "last": 2289.9,
+          "mom_30m_pct": 0.149,
+          "intraday_pct": 0.957,
+          "rsi": 71.7,
+          "vol_factor": 2.0,
+          "score": 1.51
+        }
+      },
+      {
+        "symbol": "ADANIENT",
+        "qty": 2,
+        "buy_price": 2289.9,
+        "buy_time": "2026-12-24 17:49:29",
+        "iteration": 5,
         "score_info": {
           "last": 2289.9,
           "mom_30m_pct": 0.149,
@@ -224,6 +248,23 @@
       {
         "time": "2026-12-24 17:28:07",
         "iteration": 4,
+        "action": "BUY",
+        "symbol": "ADANIENT",
+        "qty": 2,
+        "price": 2289.9,
+        "cost": 4579.8,
+        "score": {
+          "last": 2289.9,
+          "mom_30m_pct": 0.149,
+          "intraday_pct": 0.957,
+          "rsi": 71.7,
+          "vol_factor": 2.0,
+          "score": 1.51
+        }
+      },
+      {
+        "time": "2026-12-24 17:49:29",
+        "iteration": 5,
         "action": "BUY",
         "symbol": "ADANIENT",
         "qty": 2,
