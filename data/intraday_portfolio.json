@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-24",
     "total_iterations": 14,
-    "iterations_run": 2,
+    "iterations_run": 3,
     "iteration_log": [
       {
         "iteration": 1,
@@ -21,9 +21,18 @@
         "invested_today_after": 9159.6,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 2
+      },
+      {
+        "iteration": 3,
+        "time": "2026-12-24 17:16:08",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 20675.7,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 5
       }
     ],
-    "invested_today": 9159.599609375,
+    "invested_today": 20675.699584960938,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -54,6 +63,51 @@
           "rsi": 71.7,
           "vol_factor": 2.0,
           "score": 1.51
+        }
+      },
+      {
+        "symbol": "ADANIENT",
+        "qty": 1,
+        "buy_price": 2289.9,
+        "buy_time": "2026-12-24 17:16:08",
+        "iteration": 3,
+        "score_info": {
+          "last": 2289.9,
+          "mom_30m_pct": 0.149,
+          "intraday_pct": 0.957,
+          "rsi": 71.7,
+          "vol_factor": 2.0,
+          "score": 1.51
+        }
+      },
+      {
+        "symbol": "INDIGO",
+        "qty": 1,
+        "buy_price": 5314.5,
+        "buy_time": "2026-12-24 17:16:08",
+        "iteration": 3,
+        "score_info": {
+          "last": 5314.5,
+          "mom_30m_pct": 0.511,
+          "intraday_pct": -2.325,
+          "rsi": 36.2,
+          "vol_factor": 2.0,
+          "score": 1.068
+        }
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "qty": 3,
+        "buy_price": 1303.9,
+        "buy_time": "2026-12-24 17:16:08",
+        "iteration": 3,
+        "score_info": {
+          "last": 1303.9,
+          "mom_30m_pct": 0.084,
+          "intraday_pct": -0.13,
+          "rsi": 49.3,
+          "vol_factor": 1.91,
+          "score": 0.997
         }
       }
     ],
@@ -90,6 +144,57 @@
           "rsi": 71.7,
           "vol_factor": 2.0,
           "score": 1.51
+        }
+      },
+      {
+        "time": "2026-12-24 17:16:08",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "ADANIENT",
+        "qty": 1,
+        "price": 2289.9,
+        "cost": 2289.9,
+        "score": {
+          "last": 2289.9,
+          "mom_30m_pct": 0.149,
+          "intraday_pct": 0.957,
+          "rsi": 71.7,
+          "vol_factor": 2.0,
+          "score": 1.51
+        }
+      },
+      {
+        "time": "2026-12-24 17:16:08",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "INDIGO",
+        "qty": 1,
+        "price": 5314.5,
+        "cost": 5314.5,
+        "score": {
+          "last": 5314.5,
+          "mom_30m_pct": 0.511,
+          "intraday_pct": -2.325,
+          "rsi": 36.2,
+          "vol_factor": 2.0,
+          "score": 1.068
+        }
+      },
+      {
+        "time": "2026-12-24 17:16:08",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "JSWSTEEL",
+        "qty": 3,
+        "price": 1303.9,
+        "cost": 3911.7,
+        "score": {
+          "last": 1303.9,
+          "mom_30m_pct": 0.084,
+          "intraday_pct": -0.13,
+          "rsi": 49.3,
+          "vol_factor": 1.91,
+          "score": 0.997
         }
       }
     ],
