@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-25",
     "total_iterations": 14,
-    "iterations_run": 10,
+    "iterations_run": 11,
     "iteration_log": [
       {
         "iteration": 1,
@@ -93,9 +93,18 @@
         "invested_today_after": 77253.3,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 22
+      },
+      {
+        "iteration": 11,
+        "time": "2026-12-25 21:15:49",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 88073.8,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 25
       }
     ],
-    "invested_today": 77253.29968261719,
+    "invested_today": 88073.79968261719,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -419,6 +428,51 @@
         "buy_price": 5314.5,
         "buy_time": "2026-12-25 20:41:24",
         "iteration": 10,
+        "score_info": {
+          "last": 5314.5,
+          "mom_30m_pct": 0.511,
+          "intraday_pct": -2.325,
+          "rsi": 36.2,
+          "vol_factor": 2.0,
+          "score": 1.068
+        }
+      },
+      {
+        "symbol": "TRENT",
+        "qty": 1,
+        "buy_price": 3216.1,
+        "buy_time": "2026-12-25 21:15:49",
+        "iteration": 11,
+        "score_info": {
+          "last": 3216.1,
+          "mom_30m_pct": 0.224,
+          "intraday_pct": 1.269,
+          "rsi": 68.0,
+          "vol_factor": 2.0,
+          "score": 1.717
+        }
+      },
+      {
+        "symbol": "ADANIENT",
+        "qty": 1,
+        "buy_price": 2289.9,
+        "buy_time": "2026-12-25 21:15:49",
+        "iteration": 11,
+        "score_info": {
+          "last": 2289.9,
+          "mom_30m_pct": 0.149,
+          "intraday_pct": 0.957,
+          "rsi": 71.7,
+          "vol_factor": 2.0,
+          "score": 1.51
+        }
+      },
+      {
+        "symbol": "INDIGO",
+        "qty": 1,
+        "buy_price": 5314.5,
+        "buy_time": "2026-12-25 21:15:49",
+        "iteration": 11,
         "score_info": {
           "last": 5314.5,
           "mom_30m_pct": 0.511,
@@ -790,6 +844,57 @@
       {
         "time": "2026-12-25 20:41:24",
         "iteration": 10,
+        "action": "BUY",
+        "symbol": "INDIGO",
+        "qty": 1,
+        "price": 5314.5,
+        "cost": 5314.5,
+        "score": {
+          "last": 5314.5,
+          "mom_30m_pct": 0.511,
+          "intraday_pct": -2.325,
+          "rsi": 36.2,
+          "vol_factor": 2.0,
+          "score": 1.068
+        }
+      },
+      {
+        "time": "2026-12-25 21:15:49",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "TRENT",
+        "qty": 1,
+        "price": 3216.1,
+        "cost": 3216.1,
+        "score": {
+          "last": 3216.1,
+          "mom_30m_pct": 0.224,
+          "intraday_pct": 1.269,
+          "rsi": 68.0,
+          "vol_factor": 2.0,
+          "score": 1.717
+        }
+      },
+      {
+        "time": "2026-12-25 21:15:49",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "ADANIENT",
+        "qty": 1,
+        "price": 2289.9,
+        "cost": 2289.9,
+        "score": {
+          "last": 2289.9,
+          "mom_30m_pct": 0.149,
+          "intraday_pct": 0.957,
+          "rsi": 71.7,
+          "vol_factor": 2.0,
+          "score": 1.51
+        }
+      },
+      {
+        "time": "2026-12-25 21:15:49",
+        "iteration": 11,
         "action": "BUY",
         "symbol": "INDIGO",
         "qty": 1,
