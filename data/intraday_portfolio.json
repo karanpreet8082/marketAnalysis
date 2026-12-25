@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-25",
     "total_iterations": 14,
-    "iterations_run": 12,
+    "iterations_run": 11,
     "iteration_log": [
       {
         "iteration": 1,
@@ -102,18 +102,9 @@
         "invested_today_after": 88073.8,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 25
-      },
-      {
-        "iteration": 12,
-        "time": "2026-12-25 21:31:21",
-        "n_bought": 2,
-        "n_sold": 0,
-        "invested_today_after": 95869.7,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 27
       }
     ],
-    "invested_today": 95869.69958496094,
+    "invested_today": 88073.79968261719,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -489,36 +480,6 @@
           "rsi": 36.2,
           "vol_factor": 2.0,
           "score": 1.068
-        }
-      },
-      {
-        "symbol": "TRENT",
-        "qty": 1,
-        "buy_price": 3216.1,
-        "buy_time": "2026-12-25 21:31:21",
-        "iteration": 12,
-        "score_info": {
-          "last": 3216.1,
-          "mom_30m_pct": 0.224,
-          "intraday_pct": 1.269,
-          "rsi": 68.0,
-          "vol_factor": 2.0,
-          "score": 1.717
-        }
-      },
-      {
-        "symbol": "ADANIENT",
-        "qty": 2,
-        "buy_price": 2289.9,
-        "buy_time": "2026-12-25 21:31:21",
-        "iteration": 12,
-        "score_info": {
-          "last": 2289.9,
-          "mom_30m_pct": 0.149,
-          "intraday_pct": 0.957,
-          "rsi": 71.7,
-          "vol_factor": 2.0,
-          "score": 1.51
         }
       }
     ],
@@ -946,40 +907,6 @@
           "rsi": 36.2,
           "vol_factor": 2.0,
           "score": 1.068
-        }
-      },
-      {
-        "time": "2026-12-25 21:31:21",
-        "iteration": 12,
-        "action": "BUY",
-        "symbol": "TRENT",
-        "qty": 1,
-        "price": 3216.1,
-        "cost": 3216.1,
-        "score": {
-          "last": 3216.1,
-          "mom_30m_pct": 0.224,
-          "intraday_pct": 1.269,
-          "rsi": 68.0,
-          "vol_factor": 2.0,
-          "score": 1.717
-        }
-      },
-      {
-        "time": "2026-12-25 21:31:21",
-        "iteration": 12,
-        "action": "BUY",
-        "symbol": "ADANIENT",
-        "qty": 2,
-        "price": 2289.9,
-        "cost": 4579.8,
-        "score": {
-          "last": 2289.9,
-          "mom_30m_pct": 0.149,
-          "intraday_pct": 0.957,
-          "rsi": 71.7,
-          "vol_factor": 2.0,
-          "score": 1.51
         }
       }
     ],
