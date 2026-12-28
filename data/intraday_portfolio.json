@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-28",
     "total_iterations": 14,
-    "iterations_run": 3,
+    "iterations_run": 4,
     "iteration_log": [
       {
         "iteration": 1,
@@ -30,9 +30,18 @@
         "invested_today_after": 19109.25,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 4
+      },
+      {
+        "iteration": 4,
+        "time": "2026-12-28 19:13:03",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 25008.55,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 5
       }
     ],
-    "invested_today": 19109.249786376953,
+    "invested_today": 25008.54965209961,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -86,6 +95,21 @@
         "buy_price": 268.15,
         "buy_time": "2026-12-28 18:59:54",
         "iteration": 3,
+        "score_info": {
+          "last": 268.15,
+          "mom_30m_pct": 0.131,
+          "intraday_pct": 1.476,
+          "rsi": 59.3,
+          "vol_factor": 2.0,
+          "score": 1.639
+        }
+      },
+      {
+        "symbol": "POWERGRID",
+        "qty": 22,
+        "buy_price": 268.15,
+        "buy_time": "2026-12-28 19:13:03",
+        "iteration": 4,
         "score_info": {
           "last": 268.15,
           "mom_30m_pct": 0.131,
@@ -156,6 +180,23 @@
         "qty": 21,
         "price": 268.15,
         "cost": 5631.15,
+        "score": {
+          "last": 268.15,
+          "mom_30m_pct": 0.131,
+          "intraday_pct": 1.476,
+          "rsi": 59.3,
+          "vol_factor": 2.0,
+          "score": 1.639
+        }
+      },
+      {
+        "time": "2026-12-28 19:13:03",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 22,
+        "price": 268.15,
+        "cost": 5899.3,
         "score": {
           "last": 268.15,
           "mom_30m_pct": 0.131,
