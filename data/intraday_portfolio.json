@@ -1,250 +1,28 @@
 {
   "current_day": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "total_iterations": 14,
-    "iterations_run": 9,
+    "iterations_run": 1,
     "iteration_log": [
       {
         "iteration": 1,
-        "time": "2026-12-28 18:01:17",
+        "time": "2026-12-29 00:37:38",
         "n_bought": 1,
         "n_sold": 0,
         "invested_today_after": 5363.0,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 1
-      },
-      {
-        "iteration": 2,
-        "time": "2026-12-28 18:23:02",
-        "n_bought": 2,
-        "n_sold": 0,
-        "invested_today_after": 13478.1,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 3
-      },
-      {
-        "iteration": 3,
-        "time": "2026-12-28 18:59:54",
-        "n_bought": 1,
-        "n_sold": 0,
-        "invested_today_after": 19109.25,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 4
-      },
-      {
-        "iteration": 4,
-        "time": "2026-12-28 19:13:03",
-        "n_bought": 1,
-        "n_sold": 0,
-        "invested_today_after": 25008.55,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 5
-      },
-      {
-        "iteration": 5,
-        "time": "2026-12-28 19:35:40",
-        "n_bought": 1,
-        "n_sold": 0,
-        "invested_today_after": 31176.0,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 6
-      },
-      {
-        "iteration": 6,
-        "time": "2026-12-28 20:17:45",
-        "n_bought": 1,
-        "n_sold": 0,
-        "invested_today_after": 37879.75,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 7
-      },
-      {
-        "iteration": 7,
-        "time": "2026-12-28 21:47:32",
-        "n_bought": 2,
-        "n_sold": 0,
-        "invested_today_after": 48328.7,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 9
-      },
-      {
-        "iteration": 8,
-        "time": "2026-12-28 22:36:02",
-        "n_bought": 1,
-        "n_sold": 0,
-        "invested_today_after": 55032.45,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 10
-      },
-      {
-        "iteration": 9,
-        "time": "2026-12-28 23:09:24",
-        "n_bought": 1,
-        "n_sold": 0,
-        "invested_today_after": 62272.5,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 11
       }
     ],
-    "invested_today": 62272.498962402344,
+    "invested_today": 5362.9998779296875,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
         "symbol": "POWERGRID",
         "qty": 20,
         "buy_price": 268.15,
-        "buy_time": "2026-12-28 18:01:17",
+        "buy_time": "2026-12-29 00:37:38",
         "iteration": 1,
-        "score_info": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "symbol": "POWERGRID",
-        "qty": 10,
-        "buy_price": 268.15,
-        "buy_time": "2026-12-28 18:23:02",
-        "iteration": 2,
-        "score_info": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "symbol": "DRREDDY",
-        "qty": 4,
-        "buy_price": 1358.4,
-        "buy_time": "2026-12-28 18:23:02",
-        "iteration": 2,
-        "score_info": {
-          "last": 1358.4,
-          "mom_30m_pct": 0.295,
-          "intraday_pct": 1.358,
-          "rsi": 73.2,
-          "vol_factor": 1.75,
-          "score": 1.598
-        }
-      },
-      {
-        "symbol": "POWERGRID",
-        "qty": 21,
-        "buy_price": 268.15,
-        "buy_time": "2026-12-28 18:59:54",
-        "iteration": 3,
-        "score_info": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "symbol": "POWERGRID",
-        "qty": 22,
-        "buy_price": 268.15,
-        "buy_time": "2026-12-28 19:13:03",
-        "iteration": 4,
-        "score_info": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "symbol": "POWERGRID",
-        "qty": 23,
-        "buy_price": 268.15,
-        "buy_time": "2026-12-28 19:35:40",
-        "iteration": 5,
-        "score_info": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "symbol": "POWERGRID",
-        "qty": 25,
-        "buy_price": 268.15,
-        "buy_time": "2026-12-28 20:17:45",
-        "iteration": 6,
-        "score_info": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "symbol": "POWERGRID",
-        "qty": 13,
-        "buy_price": 268.15,
-        "buy_time": "2026-12-28 21:47:32",
-        "iteration": 7,
-        "score_info": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "symbol": "TATAPOWER",
-        "qty": 22,
-        "buy_price": 316.5,
-        "buy_time": "2026-12-28 21:47:32",
-        "iteration": 7,
-        "score_info": {
-          "last": 316.5,
-          "mom_30m_pct": 0.349,
-          "intraday_pct": 0.365,
-          "rsi": 67.3,
-          "vol_factor": 2.0,
-          "score": 1.633
-        }
-      },
-      {
-        "symbol": "POWERGRID",
-        "qty": 25,
-        "buy_price": 268.15,
-        "buy_time": "2026-12-28 22:36:01",
-        "iteration": 8,
-        "score_info": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "symbol": "POWERGRID",
-        "qty": 27,
-        "buy_price": 268.15,
-        "buy_time": "2026-12-28 23:09:24",
-        "iteration": 9,
         "score_info": {
           "last": 268.15,
           "mom_30m_pct": 0.131,
@@ -257,183 +35,13 @@
     ],
     "trades": [
       {
-        "time": "2026-12-28 18:01:17",
+        "time": "2026-12-29 00:37:38",
         "iteration": 1,
         "action": "BUY",
         "symbol": "POWERGRID",
         "qty": 20,
         "price": 268.15,
         "cost": 5363.0,
-        "score": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "time": "2026-12-28 18:23:02",
-        "iteration": 2,
-        "action": "BUY",
-        "symbol": "POWERGRID",
-        "qty": 10,
-        "price": 268.15,
-        "cost": 2681.5,
-        "score": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "time": "2026-12-28 18:23:02",
-        "iteration": 2,
-        "action": "BUY",
-        "symbol": "DRREDDY",
-        "qty": 4,
-        "price": 1358.4,
-        "cost": 5433.6,
-        "score": {
-          "last": 1358.4,
-          "mom_30m_pct": 0.295,
-          "intraday_pct": 1.358,
-          "rsi": 73.2,
-          "vol_factor": 1.75,
-          "score": 1.598
-        }
-      },
-      {
-        "time": "2026-12-28 18:59:54",
-        "iteration": 3,
-        "action": "BUY",
-        "symbol": "POWERGRID",
-        "qty": 21,
-        "price": 268.15,
-        "cost": 5631.15,
-        "score": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "time": "2026-12-28 19:13:03",
-        "iteration": 4,
-        "action": "BUY",
-        "symbol": "POWERGRID",
-        "qty": 22,
-        "price": 268.15,
-        "cost": 5899.3,
-        "score": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "time": "2026-12-28 19:35:40",
-        "iteration": 5,
-        "action": "BUY",
-        "symbol": "POWERGRID",
-        "qty": 23,
-        "price": 268.15,
-        "cost": 6167.45,
-        "score": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "time": "2026-12-28 20:17:45",
-        "iteration": 6,
-        "action": "BUY",
-        "symbol": "POWERGRID",
-        "qty": 25,
-        "price": 268.15,
-        "cost": 6703.75,
-        "score": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "time": "2026-12-28 21:47:32",
-        "iteration": 7,
-        "action": "BUY",
-        "symbol": "POWERGRID",
-        "qty": 13,
-        "price": 268.15,
-        "cost": 3485.95,
-        "score": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "time": "2026-12-28 21:47:32",
-        "iteration": 7,
-        "action": "BUY",
-        "symbol": "TATAPOWER",
-        "qty": 22,
-        "price": 316.5,
-        "cost": 6963.0,
-        "score": {
-          "last": 316.5,
-          "mom_30m_pct": 0.349,
-          "intraday_pct": 0.365,
-          "rsi": 67.3,
-          "vol_factor": 2.0,
-          "score": 1.633
-        }
-      },
-      {
-        "time": "2026-12-28 22:36:01",
-        "iteration": 8,
-        "action": "BUY",
-        "symbol": "POWERGRID",
-        "qty": 25,
-        "price": 268.15,
-        "cost": 6703.75,
-        "score": {
-          "last": 268.15,
-          "mom_30m_pct": 0.131,
-          "intraday_pct": 1.476,
-          "rsi": 59.3,
-          "vol_factor": 2.0,
-          "score": 1.639
-        }
-      },
-      {
-        "time": "2026-12-28 23:09:24",
-        "iteration": 9,
-        "action": "BUY",
-        "symbol": "POWERGRID",
-        "qty": 27,
-        "price": 268.15,
-        "cost": 7240.05,
         "score": {
           "last": 268.15,
           "mom_30m_pct": 0.131,
@@ -126347,20 +125955,406 @@
       "n_sells": 28,
       "feedback": "Day P&L \u20b9-0 on \u20b998160 deployed (-0.00%). 28 EOD force-sells contributed \u20b90. Earlier intraday exits (lower take-profit threshold) might have preserved capital. All trades closed flat/positive but cumulative loss \u2014 likely from slippage / odd-lot rounding. Increase per-iteration size.",
       "profitable": false
+    },
+    {
+      "date": "2026-12-28",
+      "iterations_run": 10,
+      "invested": 74840.25,
+      "realized_pnl": 0.0,
+      "pnl_pct": 0.0,
+      "trades": [
+        {
+          "time": "2026-12-28 18:01:17",
+          "iteration": 1,
+          "action": "BUY",
+          "symbol": "POWERGRID",
+          "qty": 20,
+          "price": 268.15,
+          "cost": 5363.0,
+          "score": {
+            "last": 268.15,
+            "mom_30m_pct": 0.131,
+            "intraday_pct": 1.476,
+            "rsi": 59.3,
+            "vol_factor": 2.0,
+            "score": 1.639
+          }
+        },
+        {
+          "time": "2026-12-28 18:23:02",
+          "iteration": 2,
+          "action": "BUY",
+          "symbol": "POWERGRID",
+          "qty": 10,
+          "price": 268.15,
+          "cost": 2681.5,
+          "score": {
+            "last": 268.15,
+            "mom_30m_pct": 0.131,
+            "intraday_pct": 1.476,
+            "rsi": 59.3,
+            "vol_factor": 2.0,
+            "score": 1.639
+          }
+        },
+        {
+          "time": "2026-12-28 18:23:02",
+          "iteration": 2,
+          "action": "BUY",
+          "symbol": "DRREDDY",
+          "qty": 4,
+          "price": 1358.4,
+          "cost": 5433.6,
+          "score": {
+            "last": 1358.4,
+            "mom_30m_pct": 0.295,
+            "intraday_pct": 1.358,
+            "rsi": 73.2,
+            "vol_factor": 1.75,
+            "score": 1.598
+          }
+        },
+        {
+          "time": "2026-12-28 18:59:54",
+          "iteration": 3,
+          "action": "BUY",
+          "symbol": "POWERGRID",
+          "qty": 21,
+          "price": 268.15,
+          "cost": 5631.15,
+          "score": {
+            "last": 268.15,
+            "mom_30m_pct": 0.131,
+            "intraday_pct": 1.476,
+            "rsi": 59.3,
+            "vol_factor": 2.0,
+            "score": 1.639
+          }
+        },
+        {
+          "time": "2026-12-28 19:13:03",
+          "iteration": 4,
+          "action": "BUY",
+          "symbol": "POWERGRID",
+          "qty": 22,
+          "price": 268.15,
+          "cost": 5899.3,
+          "score": {
+            "last": 268.15,
+            "mom_30m_pct": 0.131,
+            "intraday_pct": 1.476,
+            "rsi": 59.3,
+            "vol_factor": 2.0,
+            "score": 1.639
+          }
+        },
+        {
+          "time": "2026-12-28 19:35:40",
+          "iteration": 5,
+          "action": "BUY",
+          "symbol": "POWERGRID",
+          "qty": 23,
+          "price": 268.15,
+          "cost": 6167.45,
+          "score": {
+            "last": 268.15,
+            "mom_30m_pct": 0.131,
+            "intraday_pct": 1.476,
+            "rsi": 59.3,
+            "vol_factor": 2.0,
+            "score": 1.639
+          }
+        },
+        {
+          "time": "2026-12-28 20:17:45",
+          "iteration": 6,
+          "action": "BUY",
+          "symbol": "POWERGRID",
+          "qty": 25,
+          "price": 268.15,
+          "cost": 6703.75,
+          "score": {
+            "last": 268.15,
+            "mom_30m_pct": 0.131,
+            "intraday_pct": 1.476,
+            "rsi": 59.3,
+            "vol_factor": 2.0,
+            "score": 1.639
+          }
+        },
+        {
+          "time": "2026-12-28 21:47:32",
+          "iteration": 7,
+          "action": "BUY",
+          "symbol": "POWERGRID",
+          "qty": 13,
+          "price": 268.15,
+          "cost": 3485.95,
+          "score": {
+            "last": 268.15,
+            "mom_30m_pct": 0.131,
+            "intraday_pct": 1.476,
+            "rsi": 59.3,
+            "vol_factor": 2.0,
+            "score": 1.639
+          }
+        },
+        {
+          "time": "2026-12-28 21:47:32",
+          "iteration": 7,
+          "action": "BUY",
+          "symbol": "TATAPOWER",
+          "qty": 22,
+          "price": 316.5,
+          "cost": 6963.0,
+          "score": {
+            "last": 316.5,
+            "mom_30m_pct": 0.349,
+            "intraday_pct": 0.365,
+            "rsi": 67.3,
+            "vol_factor": 2.0,
+            "score": 1.633
+          }
+        },
+        {
+          "time": "2026-12-28 22:36:01",
+          "iteration": 8,
+          "action": "BUY",
+          "symbol": "POWERGRID",
+          "qty": 25,
+          "price": 268.15,
+          "cost": 6703.75,
+          "score": {
+            "last": 268.15,
+            "mom_30m_pct": 0.131,
+            "intraday_pct": 1.476,
+            "rsi": 59.3,
+            "vol_factor": 2.0,
+            "score": 1.639
+          }
+        },
+        {
+          "time": "2026-12-28 23:09:24",
+          "iteration": 9,
+          "action": "BUY",
+          "symbol": "POWERGRID",
+          "qty": 27,
+          "price": 268.15,
+          "cost": 7240.05,
+          "score": {
+            "last": 268.15,
+            "mom_30m_pct": 0.131,
+            "intraday_pct": 1.476,
+            "rsi": 59.3,
+            "vol_factor": 2.0,
+            "score": 1.639
+          }
+        },
+        {
+          "time": "2026-12-28 23:40:59",
+          "iteration": 10,
+          "action": "BUY",
+          "symbol": "POWERGRID",
+          "qty": 15,
+          "price": 268.15,
+          "cost": 4022.25,
+          "score": {
+            "last": 268.15,
+            "mom_30m_pct": 0.131,
+            "intraday_pct": 1.476,
+            "rsi": 59.3,
+            "vol_factor": 2.0,
+            "score": 1.639
+          }
+        },
+        {
+          "time": "2026-12-28 23:40:59",
+          "iteration": 10,
+          "action": "BUY",
+          "symbol": "TATAPOWER",
+          "qty": 27,
+          "price": 316.5,
+          "cost": 8545.5,
+          "score": {
+            "last": 316.5,
+            "mom_30m_pct": 0.349,
+            "intraday_pct": 0.365,
+            "rsi": 67.3,
+            "vol_factor": 2.0,
+            "score": 1.633
+          }
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "POWERGRID",
+          "qty": 20,
+          "price": 268.15,
+          "buy_price": 268.15,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "POWERGRID",
+          "qty": 10,
+          "price": 268.15,
+          "buy_price": 268.15,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "DRREDDY",
+          "qty": 4,
+          "price": 1358.4,
+          "buy_price": 1358.4,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "POWERGRID",
+          "qty": 21,
+          "price": 268.15,
+          "buy_price": 268.15,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "POWERGRID",
+          "qty": 22,
+          "price": 268.15,
+          "buy_price": 268.15,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "POWERGRID",
+          "qty": 23,
+          "price": 268.15,
+          "buy_price": 268.15,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "POWERGRID",
+          "qty": 25,
+          "price": 268.15,
+          "buy_price": 268.15,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "POWERGRID",
+          "qty": 13,
+          "price": 268.15,
+          "buy_price": 268.15,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "TATAPOWER",
+          "qty": 22,
+          "price": 316.5,
+          "buy_price": 316.5,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "POWERGRID",
+          "qty": 25,
+          "price": 268.15,
+          "buy_price": 268.15,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "POWERGRID",
+          "qty": 27,
+          "price": 268.15,
+          "buy_price": 268.15,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "POWERGRID",
+          "qty": 15,
+          "price": 268.15,
+          "buy_price": 268.15,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-29 00:37:27",
+          "iteration": 11,
+          "action": "SELL",
+          "symbol": "TATAPOWER",
+          "qty": 27,
+          "price": 316.5,
+          "buy_price": 316.5,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        }
+      ],
+      "n_buys": 13,
+      "n_sells": 13,
+      "feedback": "Day P&L \u20b90 on \u20b974840 deployed (0.00%). Profitable day \u2014 keep current parameters.",
+      "profitable": false
     }
   ],
   "stats": {
-    "total_days": 166,
+    "total_days": 167,
     "winning_days": 72,
     "losing_days": 58,
     "total_realized_pnl": 2226.87,
     "best_day_pnl": 958.05,
     "worst_day_pnl": -905.05,
     "feedback_notes": [
-      {
-        "date": "2026-11-25",
-        "note": "Day P&L \u20b90 on \u20b911053 deployed (0.00%). Profitable day \u2014 keep current parameters."
-      },
       {
         "date": "2026-11-26",
         "note": "Day P&L \u20b9240 on \u20b999605 deployed (0.24%). Worst trade: HINDUNILVR (P&L \u20b9-11, -0.51%). Consider tighter stop on entries with weaker momentum scores. Profitable day \u2014 keep current parameters."
@@ -126476,6 +126470,10 @@
       {
         "date": "2026-12-25",
         "note": "Day P&L \u20b9-0 on \u20b998160 deployed (-0.00%). 28 EOD force-sells contributed \u20b90. Earlier intraday exits (lower take-profit threshold) might have preserved capital. All trades closed flat/positive but cumulative loss \u2014 likely from slippage / odd-lot rounding. Increase per-iteration size."
+      },
+      {
+        "date": "2026-12-28",
+        "note": "Day P&L \u20b90 on \u20b974840 deployed (0.00%). Profitable day \u2014 keep current parameters."
       }
     ]
   }
