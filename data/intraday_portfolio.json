@@ -1,5 +1,59 @@
 {
-  "current_day": null,
+  "current_day": {
+    "date": "2026-12-28",
+    "total_iterations": 14,
+    "iterations_run": 1,
+    "iteration_log": [
+      {
+        "iteration": 1,
+        "time": "2026-12-28 18:01:17",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 5363.0,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 1
+      }
+    ],
+    "invested_today": 5362.9998779296875,
+    "realized_pnl_today": 0.0,
+    "open_positions": [
+      {
+        "symbol": "POWERGRID",
+        "qty": 20,
+        "buy_price": 268.15,
+        "buy_time": "2026-12-28 18:01:17",
+        "iteration": 1,
+        "score_info": {
+          "last": 268.15,
+          "mom_30m_pct": 0.131,
+          "intraday_pct": 1.476,
+          "rsi": 59.3,
+          "vol_factor": 2.0,
+          "score": 1.639
+        }
+      }
+    ],
+    "trades": [
+      {
+        "time": "2026-12-28 18:01:17",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 20,
+        "price": 268.15,
+        "cost": 5363.0,
+        "score": {
+          "last": 268.15,
+          "mom_30m_pct": 0.131,
+          "intraday_pct": 1.476,
+          "rsi": 59.3,
+          "vol_factor": 2.0,
+          "score": 1.639
+        }
+      }
+    ],
+    "closed": false
+  },
   "history": [
     {
       "date": "2026-06-03",
