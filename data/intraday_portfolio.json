@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-28",
     "total_iterations": 14,
-    "iterations_run": 6,
+    "iterations_run": 7,
     "iteration_log": [
       {
         "iteration": 1,
@@ -57,9 +57,18 @@
         "invested_today_after": 37879.75,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 7
+      },
+      {
+        "iteration": 7,
+        "time": "2026-12-28 21:47:32",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 48328.7,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 9
       }
     ],
-    "invested_today": 37879.74935913086,
+    "invested_today": 48328.699279785156,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -165,6 +174,36 @@
           "rsi": 59.3,
           "vol_factor": 2.0,
           "score": 1.639
+        }
+      },
+      {
+        "symbol": "POWERGRID",
+        "qty": 13,
+        "buy_price": 268.15,
+        "buy_time": "2026-12-28 21:47:32",
+        "iteration": 7,
+        "score_info": {
+          "last": 268.15,
+          "mom_30m_pct": 0.131,
+          "intraday_pct": 1.476,
+          "rsi": 59.3,
+          "vol_factor": 2.0,
+          "score": 1.639
+        }
+      },
+      {
+        "symbol": "TATAPOWER",
+        "qty": 22,
+        "buy_price": 316.5,
+        "buy_time": "2026-12-28 21:47:32",
+        "iteration": 7,
+        "score_info": {
+          "last": 316.5,
+          "mom_30m_pct": 0.349,
+          "intraday_pct": 0.365,
+          "rsi": 67.3,
+          "vol_factor": 2.0,
+          "score": 1.633
         }
       }
     ],
@@ -286,6 +325,40 @@
           "rsi": 59.3,
           "vol_factor": 2.0,
           "score": 1.639
+        }
+      },
+      {
+        "time": "2026-12-28 21:47:32",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 13,
+        "price": 268.15,
+        "cost": 3485.95,
+        "score": {
+          "last": 268.15,
+          "mom_30m_pct": 0.131,
+          "intraday_pct": 1.476,
+          "rsi": 59.3,
+          "vol_factor": 2.0,
+          "score": 1.639
+        }
+      },
+      {
+        "time": "2026-12-28 21:47:32",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "TATAPOWER",
+        "qty": 22,
+        "price": 316.5,
+        "cost": 6963.0,
+        "score": {
+          "last": 316.5,
+          "mom_30m_pct": 0.349,
+          "intraday_pct": 0.365,
+          "rsi": 67.3,
+          "vol_factor": 2.0,
+          "score": 1.633
         }
       }
     ],
