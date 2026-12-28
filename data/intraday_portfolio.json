@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-28",
     "total_iterations": 14,
-    "iterations_run": 1,
+    "iterations_run": 2,
     "iteration_log": [
       {
         "iteration": 1,
@@ -12,9 +12,18 @@
         "invested_today_after": 5363.0,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 1
+      },
+      {
+        "iteration": 2,
+        "time": "2026-12-28 18:23:02",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 13478.1,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 3
       }
     ],
-    "invested_today": 5362.9998779296875,
+    "invested_today": 13478.099914550781,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -30,6 +39,36 @@
           "rsi": 59.3,
           "vol_factor": 2.0,
           "score": 1.639
+        }
+      },
+      {
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "buy_price": 268.15,
+        "buy_time": "2026-12-28 18:23:02",
+        "iteration": 2,
+        "score_info": {
+          "last": 268.15,
+          "mom_30m_pct": 0.131,
+          "intraday_pct": 1.476,
+          "rsi": 59.3,
+          "vol_factor": 2.0,
+          "score": 1.639
+        }
+      },
+      {
+        "symbol": "DRREDDY",
+        "qty": 4,
+        "buy_price": 1358.4,
+        "buy_time": "2026-12-28 18:23:02",
+        "iteration": 2,
+        "score_info": {
+          "last": 1358.4,
+          "mom_30m_pct": 0.295,
+          "intraday_pct": 1.358,
+          "rsi": 73.2,
+          "vol_factor": 1.75,
+          "score": 1.598
         }
       }
     ],
@@ -49,6 +88,40 @@
           "rsi": 59.3,
           "vol_factor": 2.0,
           "score": 1.639
+        }
+      },
+      {
+        "time": "2026-12-28 18:23:02",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "price": 268.15,
+        "cost": 2681.5,
+        "score": {
+          "last": 268.15,
+          "mom_30m_pct": 0.131,
+          "intraday_pct": 1.476,
+          "rsi": 59.3,
+          "vol_factor": 2.0,
+          "score": 1.639
+        }
+      },
+      {
+        "time": "2026-12-28 18:23:02",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "DRREDDY",
+        "qty": 4,
+        "price": 1358.4,
+        "cost": 5433.6,
+        "score": {
+          "last": 1358.4,
+          "mom_30m_pct": 0.295,
+          "intraday_pct": 1.358,
+          "rsi": 73.2,
+          "vol_factor": 1.75,
+          "score": 1.598
         }
       }
     ],
