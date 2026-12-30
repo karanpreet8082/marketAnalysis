@@ -1,337 +1,159 @@
 {
   "current_day": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "total_iterations": 14,
-    "iterations_run": 4,
+    "iterations_run": 2,
     "iteration_log": [
       {
         "iteration": 1,
-        "time": "2026-12-29 22:04:36",
+        "time": "2026-12-30 16:48:01",
         "n_bought": 2,
         "n_sold": 0,
-        "invested_today_after": 4578.0,
+        "invested_today_after": 8054.8,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 2
       },
       {
         "iteration": 2,
-        "time": "2026-12-29 22:19:27",
-        "n_bought": 3,
-        "n_sold": 0,
-        "invested_today_after": 13752.2,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 5
-      },
-      {
-        "iteration": 3,
-        "time": "2026-12-29 22:54:21",
+        "time": "2026-12-30 17:08:42",
         "n_bought": 2,
         "n_sold": 0,
-        "invested_today_after": 21726.7,
+        "invested_today_after": 16404.6,
         "realized_pnl_today_after": 0.0,
-        "open_positions_after": 7
-      },
-      {
-        "iteration": 4,
-        "time": "2026-12-29 23:05:57",
-        "n_bought": 2,
-        "n_sold": 0,
-        "invested_today_after": 29701.2,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 9
+        "open_positions_after": 4
       }
     ],
-    "invested_today": 29701.199951171875,
+    "invested_today": 16404.60009765625,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
-        "symbol": "TATAPOWER",
-        "qty": 8,
-        "buy_price": 315.5,
-        "buy_time": "2026-12-29 22:04:36",
-        "iteration": 1,
-        "score_info": {
-          "last": 315.5,
-          "mom_30m_pct": 0.35,
-          "intraday_pct": 0.35,
-          "rsi": 65.0,
-          "vol_factor": 2.0,
-          "score": 1.63
-        }
-      },
-      {
-        "symbol": "HAVELLS",
+        "symbol": "RELIANCE",
         "qty": 2,
-        "buy_price": 1027.0,
-        "buy_time": "2026-12-29 22:04:36",
+        "buy_price": 1224.9,
+        "buy_time": "2026-12-30 16:48:01",
         "iteration": 1,
         "score_info": {
-          "last": 1027.0,
-          "mom_30m_pct": 0.254,
-          "intraday_pct": 0.362,
-          "rsi": 59.1,
-          "vol_factor": 2.0,
-          "score": 1.489
+          "last": 1224.9,
+          "mom_30m_pct": 1.778,
+          "intraday_pct": -0.008,
+          "rsi": 72.5,
+          "vol_factor": 0.96,
+          "score": 2.622
         }
       },
       {
-        "symbol": "TATAPOWER",
-        "qty": 9,
-        "buy_price": 315.5,
-        "buy_time": "2026-12-29 22:19:27",
+        "symbol": "BPCL",
+        "qty": 19,
+        "buy_price": 295.0,
+        "buy_time": "2026-12-30 16:48:01",
+        "iteration": 1,
+        "score_info": {
+          "last": 295.0,
+          "mom_30m_pct": 0.717,
+          "intraday_pct": -0.085,
+          "rsi": 68.1,
+          "vol_factor": 2.0,
+          "score": 2.05
+        }
+      },
+      {
+        "symbol": "RELIANCE",
+        "qty": 2,
+        "buy_price": 1224.9,
+        "buy_time": "2026-12-30 17:08:42",
         "iteration": 2,
         "score_info": {
-          "last": 315.5,
-          "mom_30m_pct": 0.35,
-          "intraday_pct": 0.35,
-          "rsi": 65.0,
-          "vol_factor": 2.0,
-          "score": 1.63
+          "last": 1224.9,
+          "mom_30m_pct": 1.778,
+          "intraday_pct": -0.008,
+          "rsi": 72.5,
+          "vol_factor": 0.96,
+          "score": 2.622
         }
       },
       {
-        "symbol": "TRENT",
-        "qty": 1,
-        "buy_price": 3253.7,
-        "buy_time": "2026-12-29 22:19:27",
+        "symbol": "BPCL",
+        "qty": 20,
+        "buy_price": 295.0,
+        "buy_time": "2026-12-30 17:08:42",
         "iteration": 2,
         "score_info": {
-          "last": 3253.7,
-          "mom_30m_pct": 0.259,
-          "intraday_pct": 1.374,
-          "rsi": 55.4,
-          "vol_factor": 1.73,
-          "score": 1.531
-        }
-      },
-      {
-        "symbol": "HAVELLS",
-        "qty": 3,
-        "buy_price": 1027.0,
-        "buy_time": "2026-12-29 22:19:27",
-        "iteration": 2,
-        "score_info": {
-          "last": 1027.0,
-          "mom_30m_pct": 0.254,
-          "intraday_pct": 0.362,
-          "rsi": 59.1,
+          "last": 295.0,
+          "mom_30m_pct": 0.717,
+          "intraday_pct": -0.085,
+          "rsi": 68.1,
           "vol_factor": 2.0,
-          "score": 1.489
-        }
-      },
-      {
-        "symbol": "TATAPOWER",
-        "qty": 9,
-        "buy_price": 315.5,
-        "buy_time": "2026-12-29 22:54:21",
-        "iteration": 3,
-        "score_info": {
-          "last": 315.5,
-          "mom_30m_pct": 0.35,
-          "intraday_pct": 0.35,
-          "rsi": 65.0,
-          "vol_factor": 2.0,
-          "score": 1.63
-        }
-      },
-      {
-        "symbol": "HAVELLS",
-        "qty": 5,
-        "buy_price": 1027.0,
-        "buy_time": "2026-12-29 22:54:21",
-        "iteration": 3,
-        "score_info": {
-          "last": 1027.0,
-          "mom_30m_pct": 0.254,
-          "intraday_pct": 0.362,
-          "rsi": 59.1,
-          "vol_factor": 2.0,
-          "score": 1.489
-        }
-      },
-      {
-        "symbol": "TATAPOWER",
-        "qty": 9,
-        "buy_price": 315.5,
-        "buy_time": "2026-12-29 23:05:57",
-        "iteration": 4,
-        "score_info": {
-          "last": 315.5,
-          "mom_30m_pct": 0.35,
-          "intraday_pct": 0.35,
-          "rsi": 65.0,
-          "vol_factor": 2.0,
-          "score": 1.63
-        }
-      },
-      {
-        "symbol": "HAVELLS",
-        "qty": 5,
-        "buy_price": 1027.0,
-        "buy_time": "2026-12-29 23:05:57",
-        "iteration": 4,
-        "score_info": {
-          "last": 1027.0,
-          "mom_30m_pct": 0.254,
-          "intraday_pct": 0.362,
-          "rsi": 59.1,
-          "vol_factor": 2.0,
-          "score": 1.489
+          "score": 2.05
         }
       }
     ],
     "trades": [
       {
-        "time": "2026-12-29 22:04:36",
+        "time": "2026-12-30 16:48:01",
         "iteration": 1,
         "action": "BUY",
-        "symbol": "TATAPOWER",
-        "qty": 8,
-        "price": 315.5,
-        "cost": 2524.0,
-        "score": {
-          "last": 315.5,
-          "mom_30m_pct": 0.35,
-          "intraday_pct": 0.35,
-          "rsi": 65.0,
-          "vol_factor": 2.0,
-          "score": 1.63
-        }
-      },
-      {
-        "time": "2026-12-29 22:04:36",
-        "iteration": 1,
-        "action": "BUY",
-        "symbol": "HAVELLS",
+        "symbol": "RELIANCE",
         "qty": 2,
-        "price": 1027.0,
-        "cost": 2054.0,
+        "price": 1224.9,
+        "cost": 2449.8,
         "score": {
-          "last": 1027.0,
-          "mom_30m_pct": 0.254,
-          "intraday_pct": 0.362,
-          "rsi": 59.1,
-          "vol_factor": 2.0,
-          "score": 1.489
+          "last": 1224.9,
+          "mom_30m_pct": 1.778,
+          "intraday_pct": -0.008,
+          "rsi": 72.5,
+          "vol_factor": 0.96,
+          "score": 2.622
         }
       },
       {
-        "time": "2026-12-29 22:19:27",
+        "time": "2026-12-30 16:48:01",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "BPCL",
+        "qty": 19,
+        "price": 295.0,
+        "cost": 5605.0,
+        "score": {
+          "last": 295.0,
+          "mom_30m_pct": 0.717,
+          "intraday_pct": -0.085,
+          "rsi": 68.1,
+          "vol_factor": 2.0,
+          "score": 2.05
+        }
+      },
+      {
+        "time": "2026-12-30 17:08:42",
         "iteration": 2,
         "action": "BUY",
-        "symbol": "TATAPOWER",
-        "qty": 9,
-        "price": 315.5,
-        "cost": 2839.5,
+        "symbol": "RELIANCE",
+        "qty": 2,
+        "price": 1224.9,
+        "cost": 2449.8,
         "score": {
-          "last": 315.5,
-          "mom_30m_pct": 0.35,
-          "intraday_pct": 0.35,
-          "rsi": 65.0,
-          "vol_factor": 2.0,
-          "score": 1.63
+          "last": 1224.9,
+          "mom_30m_pct": 1.778,
+          "intraday_pct": -0.008,
+          "rsi": 72.5,
+          "vol_factor": 0.96,
+          "score": 2.622
         }
       },
       {
-        "time": "2026-12-29 22:19:27",
+        "time": "2026-12-30 17:08:42",
         "iteration": 2,
         "action": "BUY",
-        "symbol": "TRENT",
-        "qty": 1,
-        "price": 3253.7,
-        "cost": 3253.7,
+        "symbol": "BPCL",
+        "qty": 20,
+        "price": 295.0,
+        "cost": 5900.0,
         "score": {
-          "last": 3253.7,
-          "mom_30m_pct": 0.259,
-          "intraday_pct": 1.374,
-          "rsi": 55.4,
-          "vol_factor": 1.73,
-          "score": 1.531
-        }
-      },
-      {
-        "time": "2026-12-29 22:19:27",
-        "iteration": 2,
-        "action": "BUY",
-        "symbol": "HAVELLS",
-        "qty": 3,
-        "price": 1027.0,
-        "cost": 3081.0,
-        "score": {
-          "last": 1027.0,
-          "mom_30m_pct": 0.254,
-          "intraday_pct": 0.362,
-          "rsi": 59.1,
+          "last": 295.0,
+          "mom_30m_pct": 0.717,
+          "intraday_pct": -0.085,
+          "rsi": 68.1,
           "vol_factor": 2.0,
-          "score": 1.489
-        }
-      },
-      {
-        "time": "2026-12-29 22:54:21",
-        "iteration": 3,
-        "action": "BUY",
-        "symbol": "TATAPOWER",
-        "qty": 9,
-        "price": 315.5,
-        "cost": 2839.5,
-        "score": {
-          "last": 315.5,
-          "mom_30m_pct": 0.35,
-          "intraday_pct": 0.35,
-          "rsi": 65.0,
-          "vol_factor": 2.0,
-          "score": 1.63
-        }
-      },
-      {
-        "time": "2026-12-29 22:54:21",
-        "iteration": 3,
-        "action": "BUY",
-        "symbol": "HAVELLS",
-        "qty": 5,
-        "price": 1027.0,
-        "cost": 5135.0,
-        "score": {
-          "last": 1027.0,
-          "mom_30m_pct": 0.254,
-          "intraday_pct": 0.362,
-          "rsi": 59.1,
-          "vol_factor": 2.0,
-          "score": 1.489
-        }
-      },
-      {
-        "time": "2026-12-29 23:05:57",
-        "iteration": 4,
-        "action": "BUY",
-        "symbol": "TATAPOWER",
-        "qty": 9,
-        "price": 315.5,
-        "cost": 2839.5,
-        "score": {
-          "last": 315.5,
-          "mom_30m_pct": 0.35,
-          "intraday_pct": 0.35,
-          "rsi": 65.0,
-          "vol_factor": 2.0,
-          "score": 1.63
-        }
-      },
-      {
-        "time": "2026-12-29 23:05:57",
-        "iteration": 4,
-        "action": "BUY",
-        "symbol": "HAVELLS",
-        "qty": 5,
-        "price": 1027.0,
-        "cost": 5135.0,
-        "score": {
-          "last": 1027.0,
-          "mom_30m_pct": 0.254,
-          "intraday_pct": 0.362,
-          "rsi": 59.1,
-          "vol_factor": 2.0,
-          "score": 1.489
+          "score": 2.05
         }
       }
     ],
@@ -127366,20 +127188,290 @@
       "n_sells": 25,
       "feedback": "Day P&L \u20b9-139 on \u20b999533 deployed (-0.14%). Worst trade: POWERGRID (P&L \u20b9-39, -0.58%). Consider tighter stop on entries with weaker momentum scores. 25 EOD force-sells contributed \u20b9-140. Earlier intraday exits (lower take-profit threshold) might have preserved capital.",
       "profitable": false
+    },
+    {
+      "date": "2026-12-29",
+      "iterations_run": 4,
+      "invested": 29701.2,
+      "realized_pnl": 0.0,
+      "pnl_pct": 0.0,
+      "trades": [
+        {
+          "time": "2026-12-29 22:04:36",
+          "iteration": 1,
+          "action": "BUY",
+          "symbol": "TATAPOWER",
+          "qty": 8,
+          "price": 315.5,
+          "cost": 2524.0,
+          "score": {
+            "last": 315.5,
+            "mom_30m_pct": 0.35,
+            "intraday_pct": 0.35,
+            "rsi": 65.0,
+            "vol_factor": 2.0,
+            "score": 1.63
+          }
+        },
+        {
+          "time": "2026-12-29 22:04:36",
+          "iteration": 1,
+          "action": "BUY",
+          "symbol": "HAVELLS",
+          "qty": 2,
+          "price": 1027.0,
+          "cost": 2054.0,
+          "score": {
+            "last": 1027.0,
+            "mom_30m_pct": 0.254,
+            "intraday_pct": 0.362,
+            "rsi": 59.1,
+            "vol_factor": 2.0,
+            "score": 1.489
+          }
+        },
+        {
+          "time": "2026-12-29 22:19:27",
+          "iteration": 2,
+          "action": "BUY",
+          "symbol": "TATAPOWER",
+          "qty": 9,
+          "price": 315.5,
+          "cost": 2839.5,
+          "score": {
+            "last": 315.5,
+            "mom_30m_pct": 0.35,
+            "intraday_pct": 0.35,
+            "rsi": 65.0,
+            "vol_factor": 2.0,
+            "score": 1.63
+          }
+        },
+        {
+          "time": "2026-12-29 22:19:27",
+          "iteration": 2,
+          "action": "BUY",
+          "symbol": "TRENT",
+          "qty": 1,
+          "price": 3253.7,
+          "cost": 3253.7,
+          "score": {
+            "last": 3253.7,
+            "mom_30m_pct": 0.259,
+            "intraday_pct": 1.374,
+            "rsi": 55.4,
+            "vol_factor": 1.73,
+            "score": 1.531
+          }
+        },
+        {
+          "time": "2026-12-29 22:19:27",
+          "iteration": 2,
+          "action": "BUY",
+          "symbol": "HAVELLS",
+          "qty": 3,
+          "price": 1027.0,
+          "cost": 3081.0,
+          "score": {
+            "last": 1027.0,
+            "mom_30m_pct": 0.254,
+            "intraday_pct": 0.362,
+            "rsi": 59.1,
+            "vol_factor": 2.0,
+            "score": 1.489
+          }
+        },
+        {
+          "time": "2026-12-29 22:54:21",
+          "iteration": 3,
+          "action": "BUY",
+          "symbol": "TATAPOWER",
+          "qty": 9,
+          "price": 315.5,
+          "cost": 2839.5,
+          "score": {
+            "last": 315.5,
+            "mom_30m_pct": 0.35,
+            "intraday_pct": 0.35,
+            "rsi": 65.0,
+            "vol_factor": 2.0,
+            "score": 1.63
+          }
+        },
+        {
+          "time": "2026-12-29 22:54:21",
+          "iteration": 3,
+          "action": "BUY",
+          "symbol": "HAVELLS",
+          "qty": 5,
+          "price": 1027.0,
+          "cost": 5135.0,
+          "score": {
+            "last": 1027.0,
+            "mom_30m_pct": 0.254,
+            "intraday_pct": 0.362,
+            "rsi": 59.1,
+            "vol_factor": 2.0,
+            "score": 1.489
+          }
+        },
+        {
+          "time": "2026-12-29 23:05:57",
+          "iteration": 4,
+          "action": "BUY",
+          "symbol": "TATAPOWER",
+          "qty": 9,
+          "price": 315.5,
+          "cost": 2839.5,
+          "score": {
+            "last": 315.5,
+            "mom_30m_pct": 0.35,
+            "intraday_pct": 0.35,
+            "rsi": 65.0,
+            "vol_factor": 2.0,
+            "score": 1.63
+          }
+        },
+        {
+          "time": "2026-12-29 23:05:57",
+          "iteration": 4,
+          "action": "BUY",
+          "symbol": "HAVELLS",
+          "qty": 5,
+          "price": 1027.0,
+          "cost": 5135.0,
+          "score": {
+            "last": 1027.0,
+            "mom_30m_pct": 0.254,
+            "intraday_pct": 0.362,
+            "rsi": 59.1,
+            "vol_factor": 2.0,
+            "score": 1.489
+          }
+        },
+        {
+          "time": "2026-12-30 16:47:54",
+          "iteration": 5,
+          "action": "SELL",
+          "symbol": "TATAPOWER",
+          "qty": 8,
+          "price": 315.5,
+          "buy_price": 315.5,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-30 16:47:54",
+          "iteration": 5,
+          "action": "SELL",
+          "symbol": "HAVELLS",
+          "qty": 2,
+          "price": 1027.0,
+          "buy_price": 1027.0,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-30 16:47:54",
+          "iteration": 5,
+          "action": "SELL",
+          "symbol": "TATAPOWER",
+          "qty": 9,
+          "price": 315.5,
+          "buy_price": 315.5,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-30 16:47:54",
+          "iteration": 5,
+          "action": "SELL",
+          "symbol": "TRENT",
+          "qty": 1,
+          "price": 3253.7,
+          "buy_price": 3253.7,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-30 16:47:54",
+          "iteration": 5,
+          "action": "SELL",
+          "symbol": "HAVELLS",
+          "qty": 3,
+          "price": 1027.0,
+          "buy_price": 1027.0,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-30 16:47:54",
+          "iteration": 5,
+          "action": "SELL",
+          "symbol": "TATAPOWER",
+          "qty": 9,
+          "price": 315.5,
+          "buy_price": 315.5,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-30 16:47:54",
+          "iteration": 5,
+          "action": "SELL",
+          "symbol": "HAVELLS",
+          "qty": 5,
+          "price": 1027.0,
+          "buy_price": 1027.0,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-30 16:47:54",
+          "iteration": 5,
+          "action": "SELL",
+          "symbol": "TATAPOWER",
+          "qty": 9,
+          "price": 315.5,
+          "buy_price": 315.5,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        },
+        {
+          "time": "2026-12-30 16:47:54",
+          "iteration": 5,
+          "action": "SELL",
+          "symbol": "HAVELLS",
+          "qty": 5,
+          "price": 1027.0,
+          "buy_price": 1027.0,
+          "pnl": 0.0,
+          "pnl_pct": 0.0,
+          "reason": "STALE_DAY_FORCE_CLOSE"
+        }
+      ],
+      "n_buys": 9,
+      "n_sells": 9,
+      "feedback": "Day P&L \u20b90 on \u20b929701 deployed (0.00%). Profitable day \u2014 keep current parameters.",
+      "profitable": false
     }
   ],
   "stats": {
-    "total_days": 168,
+    "total_days": 169,
     "winning_days": 72,
     "losing_days": 59,
     "total_realized_pnl": 2087.37,
     "best_day_pnl": 958.05,
     "worst_day_pnl": -905.05,
     "feedback_notes": [
-      {
-        "date": "2026-11-26",
-        "note": "Day P&L \u20b90 on \u20b96889 deployed (0.00%). Profitable day \u2014 keep current parameters."
-      },
       {
         "date": "2026-11-27",
         "note": "Day P&L \u20b9-444 on \u20b999862 deployed (-0.44%). Worst trade: HCLTECH (P&L \u20b9-89, -3.03%). Consider tighter stop on entries with weaker momentum scores. 30 EOD force-sells contributed \u20b9-18. Earlier intraday exits (lower take-profit threshold) might have preserved capital. More losing trades than winners \u2014 picks may have been chasing overbought stocks; tighten RSI filter (<70) for next day."
@@ -127495,6 +127587,10 @@
       {
         "date": "2026-12-29",
         "note": "Day P&L \u20b9-139 on \u20b999533 deployed (-0.14%). Worst trade: POWERGRID (P&L \u20b9-39, -0.58%). Consider tighter stop on entries with weaker momentum scores. 25 EOD force-sells contributed \u20b9-140. Earlier intraday exits (lower take-profit threshold) might have preserved capital."
+      },
+      {
+        "date": "2026-12-29",
+        "note": "Day P&L \u20b90 on \u20b929701 deployed (0.00%). Profitable day \u2014 keep current parameters."
       }
     ]
   }
