@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-30",
     "total_iterations": 14,
-    "iterations_run": 5,
+    "iterations_run": 6,
     "iteration_log": [
       {
         "iteration": 1,
@@ -48,9 +48,18 @@
         "invested_today_after": 41013.1,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 11
+      },
+      {
+        "iteration": 6,
+        "time": "2026-12-30 18:37:06",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 49362.9,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 13
       }
     ],
-    "invested_today": 41013.100341796875,
+    "invested_today": 49362.900390625,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -209,6 +218,36 @@
         "buy_price": 295.0,
         "buy_time": "2026-12-30 18:14:35",
         "iteration": 5,
+        "score_info": {
+          "last": 295.0,
+          "mom_30m_pct": 0.717,
+          "intraday_pct": -0.085,
+          "rsi": 68.1,
+          "vol_factor": 2.0,
+          "score": 2.05
+        }
+      },
+      {
+        "symbol": "RELIANCE",
+        "qty": 2,
+        "buy_price": 1224.9,
+        "buy_time": "2026-12-30 18:37:06",
+        "iteration": 6,
+        "score_info": {
+          "last": 1224.9,
+          "mom_30m_pct": 1.778,
+          "intraday_pct": -0.008,
+          "rsi": 72.5,
+          "vol_factor": 0.96,
+          "score": 2.622
+        }
+      },
+      {
+        "symbol": "BPCL",
+        "qty": 20,
+        "buy_price": 295.0,
+        "buy_time": "2026-12-30 18:37:06",
+        "iteration": 6,
         "score_info": {
           "last": 295.0,
           "mom_30m_pct": 0.717,
@@ -393,6 +432,40 @@
       {
         "time": "2026-12-30 18:14:35",
         "iteration": 5,
+        "action": "BUY",
+        "symbol": "BPCL",
+        "qty": 20,
+        "price": 295.0,
+        "cost": 5900.0,
+        "score": {
+          "last": 295.0,
+          "mom_30m_pct": 0.717,
+          "intraday_pct": -0.085,
+          "rsi": 68.1,
+          "vol_factor": 2.0,
+          "score": 2.05
+        }
+      },
+      {
+        "time": "2026-12-30 18:37:06",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "RELIANCE",
+        "qty": 2,
+        "price": 1224.9,
+        "cost": 2449.8,
+        "score": {
+          "last": 1224.9,
+          "mom_30m_pct": 1.778,
+          "intraday_pct": -0.008,
+          "rsi": 72.5,
+          "vol_factor": 0.96,
+          "score": 2.622
+        }
+      },
+      {
+        "time": "2026-12-30 18:37:06",
+        "iteration": 6,
         "action": "BUY",
         "symbol": "BPCL",
         "qty": 20,
