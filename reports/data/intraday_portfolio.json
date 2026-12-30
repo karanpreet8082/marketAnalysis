@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-30",
     "total_iterations": 14,
-    "iterations_run": 12,
+    "iterations_run": 13,
     "iteration_log": [
       {
         "iteration": 1,
@@ -111,9 +111,18 @@
         "invested_today_after": 99464.9,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 27
+      },
+      {
+        "iteration": 13,
+        "time": "2026-12-30 22:38:43",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 99759.9,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 28
       }
     ],
-    "invested_today": 99464.90087890625,
+    "invested_today": 99759.90087890625,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -519,6 +528,21 @@
           "rsi": 68.0,
           "vol_factor": 2.0,
           "score": 1.741
+        }
+      },
+      {
+        "symbol": "BPCL",
+        "qty": 1,
+        "buy_price": 295.0,
+        "buy_time": "2026-12-30 22:38:43",
+        "iteration": 13,
+        "score_info": {
+          "last": 295.0,
+          "mom_30m_pct": 0.717,
+          "intraday_pct": -0.085,
+          "rsi": 68.1,
+          "vol_factor": 2.0,
+          "score": 2.05
         }
       }
     ],
@@ -980,6 +1004,23 @@
           "rsi": 68.0,
           "vol_factor": 2.0,
           "score": 1.741
+        }
+      },
+      {
+        "time": "2026-12-30 22:38:43",
+        "iteration": 13,
+        "action": "BUY",
+        "symbol": "BPCL",
+        "qty": 1,
+        "price": 295.0,
+        "cost": 295.0,
+        "score": {
+          "last": 295.0,
+          "mom_30m_pct": 0.717,
+          "intraday_pct": -0.085,
+          "rsi": 68.1,
+          "vol_factor": 2.0,
+          "score": 2.05
         }
       }
     ],
