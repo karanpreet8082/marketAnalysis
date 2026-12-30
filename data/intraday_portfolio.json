@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-30",
     "total_iterations": 14,
-    "iterations_run": 4,
+    "iterations_run": 3,
     "iteration_log": [
       {
         "iteration": 1,
@@ -30,18 +30,9 @@
         "invested_today_after": 24754.4,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 6
-      },
-      {
-        "iteration": 4,
-        "time": "2026-12-30 17:48:50",
-        "n_bought": 3,
-        "n_sold": 0,
-        "invested_today_after": 32663.3,
-        "realized_pnl_today_after": 0.0,
-        "open_positions_after": 9
       }
     ],
-    "invested_today": 32663.30029296875,
+    "invested_today": 24754.400146484375,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -132,51 +123,6 @@
           "rsi": 68.1,
           "vol_factor": 2.0,
           "score": 2.05
-        }
-      },
-      {
-        "symbol": "RELIANCE",
-        "qty": 2,
-        "buy_price": 1224.9,
-        "buy_time": "2026-12-30 17:48:50",
-        "iteration": 4,
-        "score_info": {
-          "last": 1224.9,
-          "mom_30m_pct": 1.778,
-          "intraday_pct": -0.008,
-          "rsi": 72.5,
-          "vol_factor": 0.96,
-          "score": 2.622
-        }
-      },
-      {
-        "symbol": "BPCL",
-        "qty": 10,
-        "buy_price": 295.0,
-        "buy_time": "2026-12-30 17:48:50",
-        "iteration": 4,
-        "score_info": {
-          "last": 295.0,
-          "mom_30m_pct": 0.717,
-          "intraday_pct": -0.085,
-          "rsi": 68.1,
-          "vol_factor": 2.0,
-          "score": 2.05
-        }
-      },
-      {
-        "symbol": "TCS",
-        "qty": 1,
-        "buy_price": 2509.1,
-        "buy_time": "2026-12-30 17:48:50",
-        "iteration": 4,
-        "score_info": {
-          "last": 2509.1,
-          "mom_30m_pct": 0.364,
-          "intraday_pct": 0.65,
-          "rsi": 68.0,
-          "vol_factor": 2.0,
-          "score": 1.741
         }
       }
     ],
@@ -281,57 +227,6 @@
           "rsi": 68.1,
           "vol_factor": 2.0,
           "score": 2.05
-        }
-      },
-      {
-        "time": "2026-12-30 17:48:50",
-        "iteration": 4,
-        "action": "BUY",
-        "symbol": "RELIANCE",
-        "qty": 2,
-        "price": 1224.9,
-        "cost": 2449.8,
-        "score": {
-          "last": 1224.9,
-          "mom_30m_pct": 1.778,
-          "intraday_pct": -0.008,
-          "rsi": 72.5,
-          "vol_factor": 0.96,
-          "score": 2.622
-        }
-      },
-      {
-        "time": "2026-12-30 17:48:50",
-        "iteration": 4,
-        "action": "BUY",
-        "symbol": "BPCL",
-        "qty": 10,
-        "price": 295.0,
-        "cost": 2950.0,
-        "score": {
-          "last": 295.0,
-          "mom_30m_pct": 0.717,
-          "intraday_pct": -0.085,
-          "rsi": 68.1,
-          "vol_factor": 2.0,
-          "score": 2.05
-        }
-      },
-      {
-        "time": "2026-12-30 17:48:50",
-        "iteration": 4,
-        "action": "BUY",
-        "symbol": "TCS",
-        "qty": 1,
-        "price": 2509.1,
-        "cost": 2509.1,
-        "score": {
-          "last": 2509.1,
-          "mom_30m_pct": 0.364,
-          "intraday_pct": 0.65,
-          "rsi": 68.0,
-          "vol_factor": 2.0,
-          "score": 1.741
         }
       }
     ],
