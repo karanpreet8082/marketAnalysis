@@ -1,5 +1,871 @@
 {
-  "current_day": null,
+  "current_day": {
+    "date": "2026-12-31",
+    "total_iterations": 14,
+    "iterations_run": 13,
+    "iteration_log": [
+      {
+        "iteration": 1,
+        "time": "2026-12-31 17:08:31",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 8201.5,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 2
+      },
+      {
+        "iteration": 2,
+        "time": "2026-12-31 17:29:29",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 16403.0,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 4
+      },
+      {
+        "iteration": 3,
+        "time": "2026-12-31 18:02:35",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 21889.5,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 5
+      },
+      {
+        "iteration": 4,
+        "time": "2026-12-31 18:14:35",
+        "n_bought": 1,
+        "n_sold": 0,
+        "invested_today_after": 27376.0,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 6
+      },
+      {
+        "iteration": 5,
+        "time": "2026-12-31 18:29:29",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 36198.6,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 9
+      },
+      {
+        "iteration": 6,
+        "time": "2026-12-31 18:56:58",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 45055.1,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 11
+      },
+      {
+        "iteration": 7,
+        "time": "2026-12-31 19:47:29",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 53911.6,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 13
+      },
+      {
+        "iteration": 8,
+        "time": "2026-12-31 20:18:55",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 62768.1,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 15
+      },
+      {
+        "iteration": 9,
+        "time": "2026-12-31 20:42:52",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 71624.6,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 17
+      },
+      {
+        "iteration": 10,
+        "time": "2026-12-31 21:14:48",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 80481.1,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 19
+      },
+      {
+        "iteration": 11,
+        "time": "2026-12-31 21:57:55",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 89337.6,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 21
+      },
+      {
+        "iteration": 12,
+        "time": "2026-12-31 22:19:23",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 99291.4,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 23
+      },
+      {
+        "iteration": 13,
+        "time": "2026-12-31 22:51:42",
+        "n_bought": 0,
+        "n_sold": 0,
+        "invested_today_after": 99291.4,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 23
+      }
+    ],
+    "invested_today": 99291.40283203125,
+    "realized_pnl_today": 0.0,
+    "open_positions": [
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 17:08:31",
+        "iteration": 1,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "buy_price": 271.5,
+        "buy_time": "2026-12-31 17:08:31",
+        "iteration": 1,
+        "score_info": {
+          "last": 271.5,
+          "mom_30m_pct": 0.574,
+          "intraday_pct": 1.023,
+          "rsi": 67.6,
+          "vol_factor": 2.0,
+          "score": 2.168
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 17:29:29",
+        "iteration": 2,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "buy_price": 271.5,
+        "buy_time": "2026-12-31 17:29:29",
+        "iteration": 2,
+        "score_info": {
+          "last": 271.5,
+          "mom_30m_pct": 0.574,
+          "intraday_pct": 1.023,
+          "rsi": 67.6,
+          "vol_factor": 2.0,
+          "score": 2.168
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 18:02:35",
+        "iteration": 3,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 18:14:35",
+        "iteration": 4,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 2,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 18:29:29",
+        "iteration": 5,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "TRENT",
+        "qty": 1,
+        "buy_price": 3370.0,
+        "buy_time": "2026-12-31 18:29:29",
+        "iteration": 5,
+        "score_info": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "symbol": "POWERGRID",
+        "qty": 12,
+        "buy_price": 271.5,
+        "buy_time": "2026-12-31 18:29:29",
+        "iteration": 5,
+        "score_info": {
+          "last": 271.5,
+          "mom_30m_pct": 0.574,
+          "intraday_pct": 1.023,
+          "rsi": 67.6,
+          "vol_factor": 2.0,
+          "score": 2.168
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 18:56:58",
+        "iteration": 6,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "TRENT",
+        "qty": 1,
+        "buy_price": 3370.0,
+        "buy_time": "2026-12-31 18:56:58",
+        "iteration": 6,
+        "score_info": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 19:47:29",
+        "iteration": 7,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "TRENT",
+        "qty": 1,
+        "buy_price": 3370.0,
+        "buy_time": "2026-12-31 19:47:29",
+        "iteration": 7,
+        "score_info": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 20:18:55",
+        "iteration": 8,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "TRENT",
+        "qty": 1,
+        "buy_price": 3370.0,
+        "buy_time": "2026-12-31 20:18:55",
+        "iteration": 8,
+        "score_info": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 20:42:52",
+        "iteration": 9,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "TRENT",
+        "qty": 1,
+        "buy_price": 3370.0,
+        "buy_time": "2026-12-31 20:42:52",
+        "iteration": 9,
+        "score_info": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 21:14:48",
+        "iteration": 10,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "TRENT",
+        "qty": 1,
+        "buy_price": 3370.0,
+        "buy_time": "2026-12-31 21:14:48",
+        "iteration": 10,
+        "score_info": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 21:57:55",
+        "iteration": 11,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "TRENT",
+        "qty": 1,
+        "buy_price": 3370.0,
+        "buy_time": "2026-12-31 21:57:55",
+        "iteration": 11,
+        "score_info": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 6,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 22:19:23",
+        "iteration": 12,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "TRENT",
+        "qty": 1,
+        "buy_price": 3370.0,
+        "buy_time": "2026-12-31 22:19:23",
+        "iteration": 12,
+        "score_info": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      }
+    ],
+    "trades": [
+      {
+        "time": "2026-12-31 17:08:31",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 17:08:31",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "price": 271.5,
+        "cost": 2715.0,
+        "score": {
+          "last": 271.5,
+          "mom_30m_pct": 0.574,
+          "intraday_pct": 1.023,
+          "rsi": 67.6,
+          "vol_factor": 2.0,
+          "score": 2.168
+        }
+      },
+      {
+        "time": "2026-12-31 17:29:29",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 17:29:29",
+        "iteration": 2,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "price": 271.5,
+        "cost": 2715.0,
+        "score": {
+          "last": 271.5,
+          "mom_30m_pct": 0.574,
+          "intraday_pct": 1.023,
+          "rsi": 67.6,
+          "vol_factor": 2.0,
+          "score": 2.168
+        }
+      },
+      {
+        "time": "2026-12-31 18:02:35",
+        "iteration": 3,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 18:14:35",
+        "iteration": 4,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 18:29:29",
+        "iteration": 5,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 2,
+        "price": 1097.3,
+        "cost": 2194.6,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 18:29:29",
+        "iteration": 5,
+        "action": "BUY",
+        "symbol": "TRENT",
+        "qty": 1,
+        "price": 3370.0,
+        "cost": 3370.0,
+        "score": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "time": "2026-12-31 18:29:29",
+        "iteration": 5,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 12,
+        "price": 271.5,
+        "cost": 3258.0,
+        "score": {
+          "last": 271.5,
+          "mom_30m_pct": 0.574,
+          "intraday_pct": 1.023,
+          "rsi": 67.6,
+          "vol_factor": 2.0,
+          "score": 2.168
+        }
+      },
+      {
+        "time": "2026-12-31 18:56:58",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 18:56:58",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "TRENT",
+        "qty": 1,
+        "price": 3370.0,
+        "cost": 3370.0,
+        "score": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "time": "2026-12-31 19:47:29",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 19:47:29",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "TRENT",
+        "qty": 1,
+        "price": 3370.0,
+        "cost": 3370.0,
+        "score": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "time": "2026-12-31 20:18:55",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 20:18:55",
+        "iteration": 8,
+        "action": "BUY",
+        "symbol": "TRENT",
+        "qty": 1,
+        "price": 3370.0,
+        "cost": 3370.0,
+        "score": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "time": "2026-12-31 20:42:52",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 20:42:52",
+        "iteration": 9,
+        "action": "BUY",
+        "symbol": "TRENT",
+        "qty": 1,
+        "price": 3370.0,
+        "cost": 3370.0,
+        "score": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "time": "2026-12-31 21:14:48",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 21:14:48",
+        "iteration": 10,
+        "action": "BUY",
+        "symbol": "TRENT",
+        "qty": 1,
+        "price": 3370.0,
+        "cost": 3370.0,
+        "score": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "time": "2026-12-31 21:57:55",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 21:57:55",
+        "iteration": 11,
+        "action": "BUY",
+        "symbol": "TRENT",
+        "qty": 1,
+        "price": 3370.0,
+        "cost": 3370.0,
+        "score": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "time": "2026-12-31 22:19:23",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 6,
+        "price": 1097.3,
+        "cost": 6583.8,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 22:19:23",
+        "iteration": 12,
+        "action": "BUY",
+        "symbol": "TRENT",
+        "qty": 1,
+        "price": 3370.0,
+        "cost": 3370.0,
+        "score": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      }
+    ],
+    "closed": false
+  },
   "history": [
     {
       "date": "2026-06-03",
@@ -128128,696 +128994,20 @@
       "n_sells": 28,
       "feedback": "Day P&L \u20b90 on \u20b999760 deployed (0.00%). Profitable day \u2014 keep current parameters.",
       "profitable": true
-    },
-    {
-      "date": "2026-12-31",
-      "iterations_run": 14,
-      "invested": 99291.4,
-      "realized_pnl": 0.0,
-      "pnl_pct": 0.0,
-      "trades": [
-        {
-          "time": "2026-12-31 17:08:31",
-          "iteration": 1,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "cost": 5486.5,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 17:08:31",
-          "iteration": 1,
-          "action": "BUY",
-          "symbol": "POWERGRID",
-          "qty": 10,
-          "price": 271.5,
-          "cost": 2715.0,
-          "score": {
-            "last": 271.5,
-            "mom_30m_pct": 0.574,
-            "intraday_pct": 1.023,
-            "rsi": 67.6,
-            "vol_factor": 2.0,
-            "score": 2.168
-          }
-        },
-        {
-          "time": "2026-12-31 17:29:29",
-          "iteration": 2,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "cost": 5486.5,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 17:29:29",
-          "iteration": 2,
-          "action": "BUY",
-          "symbol": "POWERGRID",
-          "qty": 10,
-          "price": 271.5,
-          "cost": 2715.0,
-          "score": {
-            "last": 271.5,
-            "mom_30m_pct": 0.574,
-            "intraday_pct": 1.023,
-            "rsi": 67.6,
-            "vol_factor": 2.0,
-            "score": 2.168
-          }
-        },
-        {
-          "time": "2026-12-31 18:02:35",
-          "iteration": 3,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "cost": 5486.5,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 18:14:35",
-          "iteration": 4,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "cost": 5486.5,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 18:29:29",
-          "iteration": 5,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 2,
-          "price": 1097.3,
-          "cost": 2194.6,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 18:29:29",
-          "iteration": 5,
-          "action": "BUY",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "cost": 3370.0,
-          "score": {
-            "last": 3370.0,
-            "mom_30m_pct": 0.292,
-            "intraday_pct": 2.563,
-            "rsi": 57.8,
-            "vol_factor": 2.0,
-            "score": 2.206
-          }
-        },
-        {
-          "time": "2026-12-31 18:29:29",
-          "iteration": 5,
-          "action": "BUY",
-          "symbol": "POWERGRID",
-          "qty": 12,
-          "price": 271.5,
-          "cost": 3258.0,
-          "score": {
-            "last": 271.5,
-            "mom_30m_pct": 0.574,
-            "intraday_pct": 1.023,
-            "rsi": 67.6,
-            "vol_factor": 2.0,
-            "score": 2.168
-          }
-        },
-        {
-          "time": "2026-12-31 18:56:58",
-          "iteration": 6,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "cost": 5486.5,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 18:56:58",
-          "iteration": 6,
-          "action": "BUY",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "cost": 3370.0,
-          "score": {
-            "last": 3370.0,
-            "mom_30m_pct": 0.292,
-            "intraday_pct": 2.563,
-            "rsi": 57.8,
-            "vol_factor": 2.0,
-            "score": 2.206
-          }
-        },
-        {
-          "time": "2026-12-31 19:47:29",
-          "iteration": 7,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "cost": 5486.5,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 19:47:29",
-          "iteration": 7,
-          "action": "BUY",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "cost": 3370.0,
-          "score": {
-            "last": 3370.0,
-            "mom_30m_pct": 0.292,
-            "intraday_pct": 2.563,
-            "rsi": 57.8,
-            "vol_factor": 2.0,
-            "score": 2.206
-          }
-        },
-        {
-          "time": "2026-12-31 20:18:55",
-          "iteration": 8,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "cost": 5486.5,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 20:18:55",
-          "iteration": 8,
-          "action": "BUY",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "cost": 3370.0,
-          "score": {
-            "last": 3370.0,
-            "mom_30m_pct": 0.292,
-            "intraday_pct": 2.563,
-            "rsi": 57.8,
-            "vol_factor": 2.0,
-            "score": 2.206
-          }
-        },
-        {
-          "time": "2026-12-31 20:42:52",
-          "iteration": 9,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "cost": 5486.5,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 20:42:52",
-          "iteration": 9,
-          "action": "BUY",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "cost": 3370.0,
-          "score": {
-            "last": 3370.0,
-            "mom_30m_pct": 0.292,
-            "intraday_pct": 2.563,
-            "rsi": 57.8,
-            "vol_factor": 2.0,
-            "score": 2.206
-          }
-        },
-        {
-          "time": "2026-12-31 21:14:48",
-          "iteration": 10,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "cost": 5486.5,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 21:14:48",
-          "iteration": 10,
-          "action": "BUY",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "cost": 3370.0,
-          "score": {
-            "last": 3370.0,
-            "mom_30m_pct": 0.292,
-            "intraday_pct": 2.563,
-            "rsi": 57.8,
-            "vol_factor": 2.0,
-            "score": 2.206
-          }
-        },
-        {
-          "time": "2026-12-31 21:57:55",
-          "iteration": 11,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "cost": 5486.5,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 21:57:55",
-          "iteration": 11,
-          "action": "BUY",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "cost": 3370.0,
-          "score": {
-            "last": 3370.0,
-            "mom_30m_pct": 0.292,
-            "intraday_pct": 2.563,
-            "rsi": 57.8,
-            "vol_factor": 2.0,
-            "score": 2.206
-          }
-        },
-        {
-          "time": "2026-12-31 22:19:23",
-          "iteration": 12,
-          "action": "BUY",
-          "symbol": "BAJFINANCE",
-          "qty": 6,
-          "price": 1097.3,
-          "cost": 6583.8,
-          "score": {
-            "last": 1097.3,
-            "mom_30m_pct": 0.568,
-            "intraday_pct": 1.555,
-            "rsi": 56.7,
-            "vol_factor": 1.91,
-            "score": 2.229
-          }
-        },
-        {
-          "time": "2026-12-31 22:19:23",
-          "iteration": 12,
-          "action": "BUY",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "cost": 3370.0,
-          "score": {
-            "last": 3370.0,
-            "mom_30m_pct": 0.292,
-            "intraday_pct": 2.563,
-            "rsi": 57.8,
-            "vol_factor": 2.0,
-            "score": 2.206
-          }
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "POWERGRID",
-          "qty": 10,
-          "price": 271.5,
-          "buy_price": 271.5,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "POWERGRID",
-          "qty": 10,
-          "price": 271.5,
-          "buy_price": 271.5,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 2,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "buy_price": 3370.0,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "POWERGRID",
-          "qty": 12,
-          "price": 271.5,
-          "buy_price": 271.5,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "buy_price": 3370.0,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "buy_price": 3370.0,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "buy_price": 3370.0,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "buy_price": 3370.0,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "buy_price": 3370.0,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 5,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "buy_price": 3370.0,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "BAJFINANCE",
-          "qty": 6,
-          "price": 1097.3,
-          "buy_price": 1097.3,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        },
-        {
-          "time": "2026-12-31 23:03:38",
-          "iteration": 14,
-          "action": "SELL",
-          "symbol": "TRENT",
-          "qty": 1,
-          "price": 3370.0,
-          "buy_price": 3370.0,
-          "pnl": 0.0,
-          "pnl_pct": 0.0,
-          "reason": "EOD_FORCE_SELL"
-        }
-      ],
-      "n_buys": 23,
-      "n_sells": 23,
-      "feedback": "Day P&L \u20b90 on \u20b999291 deployed (0.00%). Profitable day \u2014 keep current parameters.",
-      "profitable": true
     }
   ],
   "stats": {
-    "total_days": 171,
-    "winning_days": 74,
+    "total_days": 170,
+    "winning_days": 73,
     "losing_days": 59,
     "total_realized_pnl": 2087.37,
     "best_day_pnl": 958.05,
     "worst_day_pnl": -905.05,
     "feedback_notes": [
+      {
+        "date": "2026-11-27",
+        "note": "Day P&L \u20b90 on \u20b98175 deployed (0.00%). Profitable day \u2014 keep current parameters."
+      },
       {
         "date": "2026-11-28",
         "note": "Day P&L \u20b90 on \u20b915897 deployed (0.00%). Profitable day \u2014 keep current parameters."
@@ -128933,10 +129123,6 @@
       {
         "date": "2026-12-30",
         "note": "Day P&L \u20b90 on \u20b999760 deployed (0.00%). Profitable day \u2014 keep current parameters."
-      },
-      {
-        "date": "2026-12-31",
-        "note": "Day P&L \u20b90 on \u20b999291 deployed (0.00%). Profitable day \u2014 keep current parameters."
       }
     ]
   }
