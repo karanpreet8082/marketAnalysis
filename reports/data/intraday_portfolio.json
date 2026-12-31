@@ -1,5 +1,91 @@
 {
-  "current_day": null,
+  "current_day": {
+    "date": "2026-12-31",
+    "total_iterations": 14,
+    "iterations_run": 1,
+    "iteration_log": [
+      {
+        "iteration": 1,
+        "time": "2026-12-31 17:08:31",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 8201.5,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 2
+      }
+    ],
+    "invested_today": 8201.500244140625,
+    "realized_pnl_today": 0.0,
+    "open_positions": [
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 17:08:31",
+        "iteration": 1,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "buy_price": 271.5,
+        "buy_time": "2026-12-31 17:08:31",
+        "iteration": 1,
+        "score_info": {
+          "last": 271.5,
+          "mom_30m_pct": 0.574,
+          "intraday_pct": 1.023,
+          "rsi": 67.6,
+          "vol_factor": 2.0,
+          "score": 2.168
+        }
+      }
+    ],
+    "trades": [
+      {
+        "time": "2026-12-31 17:08:31",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 17:08:31",
+        "iteration": 1,
+        "action": "BUY",
+        "symbol": "POWERGRID",
+        "qty": 10,
+        "price": 271.5,
+        "cost": 2715.0,
+        "score": {
+          "last": 271.5,
+          "mom_30m_pct": 0.574,
+          "intraday_pct": 1.023,
+          "rsi": 67.6,
+          "vol_factor": 2.0,
+          "score": 2.168
+        }
+      }
+    ],
+    "closed": false
+  },
   "history": [
     {
       "date": "2026-06-03",
