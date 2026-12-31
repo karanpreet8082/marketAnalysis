@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2026-12-31",
     "total_iterations": 14,
-    "iterations_run": 6,
+    "iterations_run": 7,
     "iteration_log": [
       {
         "iteration": 1,
@@ -57,9 +57,18 @@
         "invested_today_after": 45055.1,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 11
+      },
+      {
+        "iteration": 7,
+        "time": "2026-12-31 19:47:29",
+        "n_bought": 2,
+        "n_sold": 0,
+        "invested_today_after": 53911.6,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 13
       }
     ],
-    "invested_today": 45055.101318359375,
+    "invested_today": 53911.6015625,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -218,6 +227,36 @@
         "buy_price": 3370.0,
         "buy_time": "2026-12-31 18:56:58",
         "iteration": 6,
+        "score_info": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "buy_price": 1097.3,
+        "buy_time": "2026-12-31 19:47:29",
+        "iteration": 7,
+        "score_info": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "symbol": "TRENT",
+        "qty": 1,
+        "buy_price": 3370.0,
+        "buy_time": "2026-12-31 19:47:29",
+        "iteration": 7,
         "score_info": {
           "last": 3370.0,
           "mom_30m_pct": 0.292,
@@ -402,6 +441,40 @@
       {
         "time": "2026-12-31 18:56:58",
         "iteration": 6,
+        "action": "BUY",
+        "symbol": "TRENT",
+        "qty": 1,
+        "price": 3370.0,
+        "cost": 3370.0,
+        "score": {
+          "last": 3370.0,
+          "mom_30m_pct": 0.292,
+          "intraday_pct": 2.563,
+          "rsi": 57.8,
+          "vol_factor": 2.0,
+          "score": 2.206
+        }
+      },
+      {
+        "time": "2026-12-31 19:47:29",
+        "iteration": 7,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 5,
+        "price": 1097.3,
+        "cost": 5486.5,
+        "score": {
+          "last": 1097.3,
+          "mom_30m_pct": 0.568,
+          "intraday_pct": 1.555,
+          "rsi": 56.7,
+          "vol_factor": 1.91,
+          "score": 2.229
+        }
+      },
+      {
+        "time": "2026-12-31 19:47:29",
+        "iteration": 7,
         "action": "BUY",
         "symbol": "TRENT",
         "qty": 1,
