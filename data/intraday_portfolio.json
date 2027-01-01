@@ -2,7 +2,7 @@
   "current_day": {
     "date": "2027-01-01",
     "total_iterations": 14,
-    "iterations_run": 5,
+    "iterations_run": 6,
     "iteration_log": [
       {
         "iteration": 1,
@@ -48,9 +48,18 @@
         "invested_today_after": 39060.0,
         "realized_pnl_today_after": 0.0,
         "open_positions_after": 15
+      },
+      {
+        "iteration": 6,
+        "time": "2027-01-01 19:25:41",
+        "n_bought": 3,
+        "n_sold": 0,
+        "invested_today_after": 46872.0,
+        "realized_pnl_today_after": 0.0,
+        "open_positions_after": 18
       }
     ],
-    "invested_today": 39060.0,
+    "invested_today": 46872.0,
     "realized_pnl_today": 0.0,
     "open_positions": [
       {
@@ -269,6 +278,51 @@
         "buy_price": 1814.0,
         "buy_time": "2027-01-01 19:03:02",
         "iteration": 5,
+        "score_info": {
+          "last": 1814.0,
+          "mom_30m_pct": 0.177,
+          "intraday_pct": 0.055,
+          "rsi": 57.1,
+          "vol_factor": 2.0,
+          "score": 1.282
+        }
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "qty": 2,
+        "buy_price": 1105.0,
+        "buy_time": "2027-01-01 19:25:41",
+        "iteration": 6,
+        "score_info": {
+          "last": 1105.0,
+          "mom_30m_pct": 0.3,
+          "intraday_pct": 1.126,
+          "rsi": 58.0,
+          "vol_factor": 2.0,
+          "score": 1.787
+        }
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "qty": 1,
+        "buy_price": 1974.0,
+        "buy_time": "2027-01-01 19:25:41",
+        "iteration": 6,
+        "score_info": {
+          "last": 1974.0,
+          "mom_30m_pct": 0.056,
+          "intraday_pct": 0.771,
+          "rsi": 61.0,
+          "vol_factor": 2.0,
+          "score": 1.315
+        }
+      },
+      {
+        "symbol": "BAJAJFINSV",
+        "qty": 2,
+        "buy_price": 1814.0,
+        "buy_time": "2027-01-01 19:25:41",
+        "iteration": 6,
         "score_info": {
           "last": 1814.0,
           "mom_30m_pct": 0.177,
@@ -521,6 +575,57 @@
       {
         "time": "2027-01-01 19:03:02",
         "iteration": 5,
+        "action": "BUY",
+        "symbol": "BAJAJFINSV",
+        "qty": 2,
+        "price": 1814.0,
+        "cost": 3628.0,
+        "score": {
+          "last": 1814.0,
+          "mom_30m_pct": 0.177,
+          "intraday_pct": 0.055,
+          "rsi": 57.1,
+          "vol_factor": 2.0,
+          "score": 1.282
+        }
+      },
+      {
+        "time": "2027-01-01 19:25:41",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "BAJFINANCE",
+        "qty": 2,
+        "price": 1105.0,
+        "cost": 2210.0,
+        "score": {
+          "last": 1105.0,
+          "mom_30m_pct": 0.3,
+          "intraday_pct": 1.126,
+          "rsi": 58.0,
+          "vol_factor": 2.0,
+          "score": 1.787
+        }
+      },
+      {
+        "time": "2027-01-01 19:25:41",
+        "iteration": 6,
+        "action": "BUY",
+        "symbol": "BHARTIARTL",
+        "qty": 1,
+        "price": 1974.0,
+        "cost": 1974.0,
+        "score": {
+          "last": 1974.0,
+          "mom_30m_pct": 0.056,
+          "intraday_pct": 0.771,
+          "rsi": 61.0,
+          "vol_factor": 2.0,
+          "score": 1.315
+        }
+      },
+      {
+        "time": "2027-01-01 19:25:41",
+        "iteration": 6,
         "action": "BUY",
         "symbol": "BAJAJFINSV",
         "qty": 2,
